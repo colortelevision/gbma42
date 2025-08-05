@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "4d0e68c4-27d5-46e3-bc3e-40c81c501c5f",
+  "name": "anime poster pixel art",
+  "symbol": "sprite_anime_poster_pixel_a",
+  "states": [
+    {
+      "id": "d3e2de3d-510e-4417-8ebf-47b956e269d3",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "917f3e62-abf0-4de8-bdec-7db7365c8b2b",
+          "frames": [
+            {
+              "id": "e714af19-21ab-406b-86b6-183f9cb1bbec",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "6d4048c5-2d91-4a63-8b80-1f32cbfea82a",
+          "frames": [
+            {
+              "id": "6cbfc92f-4d16-4c75-81b2-e58b405c9d08",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "f8d0c0b2-15f0-4272-8093-39e17433a659",
+          "frames": [
+            {
+              "id": "23b11923-36ad-4a94-85ae-c5dcd1896231",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "6d0f00be-19ec-46c7-a24d-89d49cdeb084",
+          "frames": [
+            {
+              "id": "9dd57747-bc60-4bf9-9f0a-d430674fce03",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "74cdf95f-7f89-4ba5-ac0e-edd6be4f66fb",
+          "frames": [
+            {
+              "id": "0ed4dd18-d760-42ed-a53b-120b41fbd9ab",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "b734051b-78a3-40ce-9026-52ccbe8291ae",
+          "frames": [
+            {
+              "id": "638119e8-7672-433e-b8de-84ede205af3c",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "6fb05ffa-725e-42c8-b375-02ec8887e625",
+          "frames": [
+            {
+              "id": "cb6a3a85-565e-4a3b-ae16-3c3bdabab829",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "cc503132-fb7a-4228-9325-8be9ea614f45",
+          "frames": [
+            {
+              "id": "10edd59b-008c-43f9-913a-9d427b6f579b",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "anime poster pixel art.png",
+  "width": 94,
+  "height": 144,
+  "checksum": "94a27c3b00072ff0397585026d67709590ced6c9"
+}

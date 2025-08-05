@@ -1,0 +1,12 @@
+{
+  "_resourceType": "background",
+  "id": "2c7cb477-52a6-40da-bcf8-c4afb03f97d6",
+  "name": "ruy",
+  "symbol": "bg_ruy",
+  "tileColors": "",
+  "filename": "ruy.png",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144
+}

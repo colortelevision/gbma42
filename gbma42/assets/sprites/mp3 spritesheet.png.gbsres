@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "40e03095-1cde-44ca-80fb-781ab8c944ad",
+  "name": "mp3 spritesheet",
+  "symbol": "sprite_mp3_spritesheet",
+  "states": [
+    {
+      "id": "c14a9cae-24b1-4647-bcd3-b3e18b7cffbe",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "809ec5b9-d550-4a45-993e-1c74aa20285e",
+          "frames": [
+            {
+              "id": "034622dd-9e44-4de7-9064-c7f1235a246c",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "a1082568-7125-44b5-95eb-e24b986da576",
+          "frames": [
+            {
+              "id": "178715d8-4921-46d2-8fc8-413a37db92fd",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "034add5a-d853-4f27-be06-92af75b4fe5b",
+          "frames": [
+            {
+              "id": "0f5dccce-3981-4435-86f5-d51beedb657a",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "9be8160d-c2ff-4d39-b70d-40144304883e",
+          "frames": [
+            {
+              "id": "87fdbc6b-63e5-451d-9b32-c1e65c9c40cf",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "fe350252-da55-4ba3-9217-cfd0122383bd",
+          "frames": [
+            {
+              "id": "df1222f2-a49d-4c29-a2ea-5f8d50d8d164",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "6dbaec0e-3e6a-472d-931a-feccc1f5e722",
+          "frames": [
+            {
+              "id": "ddcc41ef-f008-492f-b224-18a71493353d",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "8e7a3e6f-1a06-4298-b0c9-d80903cdf0fe",
+          "frames": [
+            {
+              "id": "98ffd9e6-3fdd-4e61-9738-8db83e7beebb",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "5d162fd4-d894-466b-b48c-70719a0f7641",
+          "frames": [
+            {
+              "id": "852c28f2-1b64-4eb4-8620-eb58c9c4c2a6",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "mp3 spritesheet.png",
+  "width": 16,
+  "height": 64,
+  "checksum": "e7afbe0faa796ebd879ebf502f519073a2296723"
+}

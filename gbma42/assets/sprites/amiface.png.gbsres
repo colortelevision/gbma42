@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "6e99856e-7755-49fd-836e-6b6420d9aace",
+  "name": "amiface",
+  "symbol": "sprite_amiface",
+  "states": [
+    {
+      "id": "c38ec00d-a722-4550-85b3-913064a43c94",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "a8a87a90-c1d4-4664-bb96-b9016225c84e",
+          "frames": [
+            {
+              "id": "27800175-9d41-4895-b7ca-b7df4ef33324",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "15d7bf2d-4de9-445d-83c6-719b286d0756",
+          "frames": [
+            {
+              "id": "4043c82d-915a-46f7-a737-7eaf75b4d262",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "add13485-47ad-4a8c-8f23-5ea753d7ef01",
+          "frames": [
+            {
+              "id": "3605fd6a-1cf6-44e6-9be7-ca76d22b873b",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "5d90ee37-b277-4294-8bef-9662fe58189a",
+          "frames": [
+            {
+              "id": "e3c1c334-53cb-4cd1-9f77-88104350122a",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "c91fd480-1ba5-4312-89c1-60fe502058bd",
+          "frames": [
+            {
+              "id": "1dd05dc8-c0a1-417d-b12a-5905b542386b",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "80327619-a0dc-43b5-80b2-d233aeb082ca",
+          "frames": [
+            {
+              "id": "685e20d2-ec82-4848-92d9-7914c9941312",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "79301ad9-3491-4b93-9a7b-432766d4ce1d",
+          "frames": [
+            {
+              "id": "4e666b2d-4e78-4900-89ed-2ff7a919f922",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "9496a6a1-b1f7-49f6-83da-8bbe5825eb0b",
+          "frames": [
+            {
+              "id": "39bcabb1-2465-440d-9ab9-ed3713fcc6c4",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "amiface.png",
+  "width": 160,
+  "height": 88,
+  "checksum": "c80f2cfabd1c95b7b59ec63a73d3033b8b07d7a2"
+}

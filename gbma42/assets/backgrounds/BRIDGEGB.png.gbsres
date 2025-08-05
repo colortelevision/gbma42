@@ -1,0 +1,12 @@
+{
+  "_resourceType": "background",
+  "id": "a3e1f0b2-3397-4ae8-a418-696baf192343",
+  "name": "BRIDGEGB",
+  "symbol": "bg_bridgegb",
+  "tileColors": "",
+  "filename": "BRIDGEGB.png",
+  "width": 64,
+  "height": 64,
+  "imageWidth": 512,
+  "imageHeight": 512
+}

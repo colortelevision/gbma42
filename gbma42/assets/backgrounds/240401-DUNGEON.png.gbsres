@@ -1,0 +1,12 @@
+{
+  "_resourceType": "background",
+  "id": "8e76d058-2135-4167-b3d9-6ddf6c42e2f2",
+  "name": "240401-DUNGEON",
+  "symbol": "bg_240401_dungeon",
+  "tileColors": "",
+  "filename": "240401-DUNGEON.png",
+  "width": 28,
+  "height": 32,
+  "imageWidth": 224,
+  "imageHeight": 256
+}

@@ -1,0 +1,127 @@
+{
+  "_resourceType": "sprite",
+  "id": "e059f5c4-ee1f-455c-a410-7ff5ac3583ae",
+  "name": "signpost",
+  "symbol": "sprite_signpost",
+  "states": [
+    {
+      "id": "b394d41c-4432-4186-a840-9fbb16cd9d51",
+      "name": "",
+      "animationType": "fixed",
+      "flipLeft": false,
+      "animations": [
+        {
+          "id": "9015a6fd-b9ff-427f-ae79-ea0d0519e212",
+          "frames": [
+            {
+              "id": "58bb7e10-c661-4d7a-b923-01b0ed2a6a7c",
+              "tiles": [
+                {
+                  "id": "673acb0c-f2d7-414c-954f-ff805659e392",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 0,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "d001b7f9-0dbf-4f11-949b-aacc706b848c",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 8,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "2db53c1e-f7db-47a2-b208-69356cf72adf",
+          "frames": [
+            {
+              "id": "bb279db0-e850-4233-a54b-004896ae8fa4",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "e2c6c960-06c7-4678-b725-b0f9b5489904",
+          "frames": [
+            {
+              "id": "9a55a331-4e66-4485-b351-6e54d3ff2d27",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "63c206f7-6b4f-4cf7-83f2-ab68a1d9f5f5",
+          "frames": [
+            {
+              "id": "039a40f8-6025-4470-8527-838e8e27d7be",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "065ae08c-c179-4ffa-8e97-842384ce269c",
+          "frames": [
+            {
+              "id": "42351c6c-7176-4f6d-bf88-b91a10aa8a07",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "f80a3cd7-320c-4d32-8167-25781a0d5d23",
+          "frames": [
+            {
+              "id": "384f29af-be1c-48ec-b73c-01902d9b0102",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "3354a000-a745-453a-b216-faa717cc3785",
+          "frames": [
+            {
+              "id": "a68866b4-bdcc-4aa7-ba24-68a1629fbb55",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "58d78962-d054-418f-a711-8f987ca26ff0",
+          "frames": [
+            {
+              "id": "0ef49b8e-374b-4331-bb96-0187de1a3749",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 2,
+  "canvasWidth": 16,
+  "canvasHeight": 16,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "signpost.png",
+  "width": 16,
+  "height": 16,
+  "checksum": "3e8fb04c9e760bdfe7c161503a208c39c80c3811"
+}

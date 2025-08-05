@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "0ee15a56-d372-4333-b372-610c6f328ea0",
+  "name": "25tagz/giovanni (2)",
+  "symbol": "sprite_25tagz_giovanni_2_",
+  "states": [
+    {
+      "id": "6f394738-8f78-4e84-b397-efa60a02cbe9",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "fa9289e3-7d21-4865-85e8-94220a448abb",
+          "frames": [
+            {
+              "id": "8f1ca64d-b406-4aca-91d7-915fcf257645",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "8378a17f-db59-4589-9aa2-646239d38ad5",
+          "frames": [
+            {
+              "id": "0edc1942-78f4-4f1c-b590-50e836d13cfb",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "eafff8bc-c379-43a2-80f2-32bbe5bed02b",
+          "frames": [
+            {
+              "id": "480c777a-d4cb-46ba-92b2-3e793237f3c1",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "96470dbe-198d-4054-b602-9938563b2812",
+          "frames": [
+            {
+              "id": "2769b930-f227-40ef-a1f9-24c1455c7784",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "496546d5-2b2f-441b-beaa-ff98e15e239c",
+          "frames": [
+            {
+              "id": "8012a9dd-4df5-4b3f-b191-5230f00ba738",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "9edbe2de-db9c-4aae-a517-db6c7d3c39b8",
+          "frames": [
+            {
+              "id": "aa57e7cd-4352-4970-a010-b81e5182e978",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "819009cb-5c04-45af-9320-da315bd5824c",
+          "frames": [
+            {
+              "id": "a8d272bc-980b-4ef7-9928-fa012816522e",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "7c0d99d9-df22-4c92-bccd-37e9e14a76d9",
+          "frames": [
+            {
+              "id": "aba0ec73-3485-4633-9017-68c8da7e9d1e",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "25tagz/giovanni (2).png",
+  "width": 56,
+  "height": 56,
+  "checksum": "35a38702655c1383fb3ef5a5227231970ceaa2c7"
+}

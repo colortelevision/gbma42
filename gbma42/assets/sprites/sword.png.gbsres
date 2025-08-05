@@ -1,0 +1,158 @@
+{
+  "_resourceType": "sprite",
+  "id": "b59e8d1f-8ae3-4870-b3fe-581ea188e976",
+  "name": "sword",
+  "symbol": "sprite_sword",
+  "states": [
+    {
+      "id": "8aef9075-3d06-4237-be34-7c4be3a2212e",
+      "name": "",
+      "animationType": "fixed",
+      "flipLeft": false,
+      "animations": [
+        {
+          "id": "a47db1bb-f704-449b-93b5-08115a3cf227",
+          "frames": [
+            {
+              "id": "05cfadf0-0883-44cc-9bad-196a28627bca",
+              "tiles": [
+                {
+                  "id": "4842ee9b-37ab-429f-90fe-11acce3c2bac",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 0,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "e9e8f443-dba7-44aa-ace2-b4cf2de99278",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 8,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            },
+            {
+              "id": "a3bff99c-d9fc-4cf9-82b4-19997aef603a",
+              "tiles": [
+                {
+                  "id": "46aecf9e-3816-43c7-9219-bb68b8d90941",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 16,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "26944db4-40de-428e-83cc-157118d1e25e",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 24,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "917c45b9-52b4-45b9-91f1-d0dac6d95b82",
+          "frames": [
+            {
+              "id": "7e59ee29-7fee-422b-8fae-fa01a37b3956",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "e9f2bc12-236f-403c-bdcc-aa131e7b3b80",
+          "frames": [
+            {
+              "id": "41e1a09d-7fd2-4dda-8c7a-0e202769b1e1",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "3ea716ec-1b15-4ef2-976a-6d742859eadb",
+          "frames": [
+            {
+              "id": "7b2f3227-db07-4e9a-bb59-367b20453de1",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "6e7d83af-af38-4f69-a8c1-d00082224710",
+          "frames": [
+            {
+              "id": "6f70eb08-cc1a-480a-8f82-41973cd18d53",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "c8e1080f-8f4b-47da-91b3-1031d9d5b0f1",
+          "frames": [
+            {
+              "id": "2a633d9f-d80f-477f-9bba-c40299a6b790",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "e3340ffb-fe7a-45ae-817c-913d1f4a3d7c",
+          "frames": [
+            {
+              "id": "c1359a00-f85a-4d4e-bff9-a52497e4932a",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "6d9e7b16-bb11-45e1-9609-22e390d9a063",
+          "frames": [
+            {
+              "id": "168947ea-c718-4751-aa4f-2a66d8b1f26d",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 4,
+  "canvasWidth": 16,
+  "canvasHeight": 16,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "sword.png",
+  "width": 32,
+  "height": 16,
+  "checksum": "cce70fe59cd21483251fb5c384db099e09792ca1"
+}

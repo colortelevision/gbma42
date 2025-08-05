@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "9fa8f557-c848-42e8-aab1-52a40cc0d27e",
+  "name": "25tagz/nurse",
+  "symbol": "sprite_25tagz_nurse",
+  "states": [
+    {
+      "id": "1b6d7300-7aad-4897-a9bb-aa9c6f254075",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "145748c2-9a60-4bbb-bf2c-c2507f3e5e1a",
+          "frames": [
+            {
+              "id": "6d10011e-df5c-4e6f-8188-11677cdb0894",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "dfeb3c9f-5206-4780-ae3d-907a8202a834",
+          "frames": [
+            {
+              "id": "97d089c4-c516-4ab8-8b0f-c67f5033a1fe",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "66a084be-9a3b-4c07-9919-a5e36e5f7ac7",
+          "frames": [
+            {
+              "id": "5cdfc7ce-6ee5-4ee5-bb57-d1e0f15becdc",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "5c835547-deb7-4e0f-ad3d-7a3c81a01012",
+          "frames": [
+            {
+              "id": "2130f2fc-fb0d-4f9a-aee7-b71c0829b9c8",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "b80e82a7-170b-4c3a-8402-08a97fba8fbc",
+          "frames": [
+            {
+              "id": "05733732-ca42-4115-a9fe-13a977965da4",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "41334fcd-f8c1-4ffe-b73c-843c99b7b91b",
+          "frames": [
+            {
+              "id": "25c9a686-d5a3-4c6a-a764-646f93a1c3e5",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "a6ed469b-fa49-4003-a1ae-e50b692bd54c",
+          "frames": [
+            {
+              "id": "50faee5b-99db-4bea-9dbb-aa79ef1f5c71",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "54f49269-f203-41cd-ad5e-3197d7a292c0",
+          "frames": [
+            {
+              "id": "75bfbf2c-f384-4a5e-add8-c8d3c31bb810",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "25tagz/nurse.png",
+  "width": 16,
+  "height": 48,
+  "checksum": "b0bbcf2b2a6e925c27730af5baf3fa20ceb64ecd"
+}

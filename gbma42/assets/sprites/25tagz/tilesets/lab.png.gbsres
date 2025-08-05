@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "f51bff60-e0a9-45da-8c5e-49f8d179c424",
+  "name": "25tagz/tilesets/lab",
+  "symbol": "sprite_25tagz_tilesets_lab",
+  "states": [
+    {
+      "id": "7c96ba2d-6659-42bf-96c1-cf78a84c0991",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "f82c5d3b-215e-463e-96a8-c7d02976c94d",
+          "frames": [
+            {
+              "id": "f04121db-677d-4c57-a89f-f57d703ea5cd",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "a0251cc7-d5ac-4666-bf29-7e2db0699a56",
+          "frames": [
+            {
+              "id": "e4946f40-46ca-49e8-875a-0c1aac8ca3f7",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "8284d4c1-3615-4586-967b-f744b2a54f9c",
+          "frames": [
+            {
+              "id": "6c1c7a53-cca0-437d-acb2-b1ca713f8a62",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "8e17f2ae-f7c8-40a0-b29c-f928fdca8edc",
+          "frames": [
+            {
+              "id": "6f0d8dbc-1e7a-4fdd-9a2d-9c8ecafc3431",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "9026b7f5-ab7d-4753-ba51-af6d9aa54b09",
+          "frames": [
+            {
+              "id": "f8b62039-233c-4f84-8af0-d948d2e7f806",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "6b35fe50-3ffe-4676-9e0c-2ca5236bc390",
+          "frames": [
+            {
+              "id": "e9476851-a41b-40f8-8b73-e0624b647d24",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "9db708a6-2ee2-4540-90ef-fc2968aefb99",
+          "frames": [
+            {
+              "id": "1fbe9eb1-eebb-458a-ac58-a959198f23fb",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "08e54b63-48a0-4f30-b577-08018931bee2",
+          "frames": [
+            {
+              "id": "2017b187-8f9c-4183-8bc9-43ad16288f5e",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "25tagz/tilesets/lab.png",
+  "width": 128,
+  "height": 48,
+  "checksum": "b280676392ef1990161a0ec02e648ce7d4e9f945"
+}

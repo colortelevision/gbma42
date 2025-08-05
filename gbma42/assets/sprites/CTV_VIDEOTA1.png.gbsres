@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "1e8aad16-28af-4a07-b2e9-f99cd12afc95",
+  "name": "CTV_VIDEOTA1",
+  "symbol": "sprite_ctv_videota1",
+  "states": [
+    {
+      "id": "f2934f48-58ba-47b8-996e-646cf513cb32",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "5236d11a-ea58-4529-84f3-476cccc2ebfa",
+          "frames": [
+            {
+              "id": "ba999b18-fb99-469a-89ae-20bc01e1e269",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "98f5be29-ae9f-4bc1-b304-532d68b64efa",
+          "frames": [
+            {
+              "id": "43284e5f-d3dc-4e10-b426-3fbbe1e54c86",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "c386837a-0729-4739-9978-5fea06ec8932",
+          "frames": [
+            {
+              "id": "7eae9be1-d88d-4b54-835c-3435d13fe106",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "c64921b4-65de-46e2-b216-0829d32625c4",
+          "frames": [
+            {
+              "id": "eabea6d4-d90c-47d2-b2bf-96c39d069f4f",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "5f20ca95-7004-4748-bac0-caabb95356ff",
+          "frames": [
+            {
+              "id": "d4164256-b678-4bc4-b5ae-c1fd8b95a952",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "5dc164a7-6bb3-42ba-8482-ebf7d90738a2",
+          "frames": [
+            {
+              "id": "f7b12110-a18c-4077-97f5-2f9962bdbd52",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "d028b1a6-abe9-40a5-bd8e-28c0a46aaaf1",
+          "frames": [
+            {
+              "id": "a8b2a4e1-4bc2-442c-bc83-1054bed4025c",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "11ef0c62-152b-467f-9105-a34a110cc197",
+          "frames": [
+            {
+              "id": "9390c7ee-8f22-466a-8753-62f795365674",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "CTV_VIDEOTA1.png",
+  "width": 180,
+  "height": 180,
+  "checksum": "62d29146e44ef1eacac3fa950a27d0a2d68fd38f"
+}

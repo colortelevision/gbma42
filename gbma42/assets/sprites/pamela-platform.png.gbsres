@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "e90a2d76-92fd-4f38-b126-97211fbc0ffd",
+  "name": "pamela-platform",
+  "symbol": "sprite_pamela_platform",
+  "states": [
+    {
+      "id": "b8d8a165-cdb6-4f0d-bb56-e4e0fad30e50",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "60b28731-26d2-4475-9882-e879ae1aa44f",
+          "frames": [
+            {
+              "id": "fd5e6f80-e9fa-40a7-aebd-ed1d0749542b",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "413d1d00-0c69-4f02-8466-b95459e2c9e7",
+          "frames": [
+            {
+              "id": "60088845-e66b-4d31-81fd-42f3e16d3def",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "d279ae12-585d-4b76-b544-96d49631829f",
+          "frames": [
+            {
+              "id": "664aa9ec-8bc1-41bc-9ef9-86eb674e9f38",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "0bb710fb-d32f-493d-a5a0-bc01714ada7c",
+          "frames": [
+            {
+              "id": "7c92976b-42f8-4090-a41b-4c0ab871a503",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "02df766e-2b30-494d-8946-d4344174291a",
+          "frames": [
+            {
+              "id": "05837649-fa60-46f9-9920-d1cba6eeda49",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "233518bf-1fe1-45a1-9b12-6f775aa07fe0",
+          "frames": [
+            {
+              "id": "1acbee7e-28e6-4235-a191-498c5623b384",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "28f05cff-7b17-44c5-b503-9e5c4ca04943",
+          "frames": [
+            {
+              "id": "c7b8a1a5-645a-4727-a476-7b7f1afe7554",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "d23905f7-7e39-4604-850c-04ac549995cf",
+          "frames": [
+            {
+              "id": "58f2c698-f5a4-4512-960b-906ef79c3c1e",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "pamela-platform.png",
+  "width": 88,
+  "height": 160,
+  "checksum": "85c100f4ce9f472946200ccb29315186650f0284"
+}

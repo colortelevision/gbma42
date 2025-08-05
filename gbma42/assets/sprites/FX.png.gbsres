@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "561d598f-9154-417a-b20f-ea82896bb3d2",
+  "name": "FX",
+  "symbol": "sprite_fx",
+  "states": [
+    {
+      "id": "856885a5-1649-4214-9377-620b606762cd",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "1534f85a-2b2a-4f39-a9f2-0d424cbbcd79",
+          "frames": [
+            {
+              "id": "959e237d-6359-4727-9525-94308e719e13",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "580394a8-6b4a-4eeb-892e-e895d32ed155",
+          "frames": [
+            {
+              "id": "49b8b8a6-44e5-4de8-aa2c-fff916d1c860",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "119d1070-9460-495d-a632-dc593d6ff10e",
+          "frames": [
+            {
+              "id": "68787e15-ea8b-48a8-acca-8fb387a15501",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "314b2b0a-3392-426a-a50a-b4f09cbc8837",
+          "frames": [
+            {
+              "id": "547b13ec-7474-4d91-b5e8-b766e7fb0d5c",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "6b693537-d510-46a1-a285-036c331d0fd2",
+          "frames": [
+            {
+              "id": "397c9fdd-8e26-4176-9ebb-9e25157e35c1",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "c6ada050-8f7c-4e7d-bf5f-25e803310269",
+          "frames": [
+            {
+              "id": "a71d679b-a5a2-4eff-b893-c6c5045efe07",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "cb23e733-53bd-4c5f-a712-d547dbe9f2c2",
+          "frames": [
+            {
+              "id": "5d536c51-e0cf-408c-a6d3-b26e32baee6a",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "c54f30d0-46cb-4de7-9193-8e30be452252",
+          "frames": [
+            {
+              "id": "fd5e096a-ca6c-473d-a9fb-badd6d75326b",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "FX.png",
+  "width": 96,
+  "height": 32,
+  "checksum": "11c931f21609ccc3844ab08d649f23559bc8f441"
+}

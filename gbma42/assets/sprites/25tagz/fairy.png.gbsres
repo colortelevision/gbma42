@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "c90e336b-655d-4524-9e94-62d184bcae05",
+  "name": "25tagz/fairy",
+  "symbol": "sprite_25tagz_fairy",
+  "states": [
+    {
+      "id": "1ae18be2-a56c-4b86-81c8-629faf212168",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "12f6cd23-b345-4696-bd3f-9f5882c89458",
+          "frames": [
+            {
+              "id": "57e492b8-aa58-4ddb-986e-63059ce0a605",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "430dcf76-c133-4903-9e48-3af3207d30d9",
+          "frames": [
+            {
+              "id": "f3693fd8-ba6a-497b-a994-0f19f5f3a4ec",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "cd9d0b8b-0078-4610-95b6-6392b36dcc29",
+          "frames": [
+            {
+              "id": "0dde6896-989c-4427-80cc-5b46f056de22",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "eb96ecdd-59ca-474a-a42a-ca7d4738725f",
+          "frames": [
+            {
+              "id": "cec336df-646f-43c2-b9b9-749768a021fe",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "65237aa7-9a69-4f14-af46-d5e479c10c41",
+          "frames": [
+            {
+              "id": "941204d2-114c-419b-abbb-cb41efa01abc",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "d5714280-a50b-42e7-817f-c4ea0a1eb8b0",
+          "frames": [
+            {
+              "id": "af849f01-ae31-4a0b-a1d6-f0147704eaea",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "8fab7ebb-6e42-4f6d-bb49-c28b0fdabcea",
+          "frames": [
+            {
+              "id": "685aed42-a025-4b70-ae95-7d4b84f182de",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "e870262f-ad87-4e87-aea6-c2819b7ac302",
+          "frames": [
+            {
+              "id": "a4a17587-8f20-4dff-b4c3-93d270898592",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "25tagz/fairy.png",
+  "width": 16,
+  "height": 96,
+  "checksum": "1165922c302a175250a73713bd61234068f03d73"
+}

@@ -1,0 +1,12 @@
+{
+  "_resourceType": "background",
+  "id": "9c8162fe-1525-43fc-b45a-50c64df5cb47",
+  "name": "mp3 spritesheet",
+  "symbol": "bg_mp3_spritesheet",
+  "tileColors": "",
+  "filename": "mp3 spritesheet.png",
+  "width": 2,
+  "height": 8,
+  "imageWidth": 16,
+  "imageHeight": 64
+}

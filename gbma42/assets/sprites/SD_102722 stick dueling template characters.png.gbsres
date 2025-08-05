@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "7020db9e-75d1-488d-8c83-cf23208d2b14",
+  "name": "SD_102722 stick dueling template characters",
+  "symbol": "sprite_sd_102722_stick_duel",
+  "states": [
+    {
+      "id": "8cd816b2-3a54-49a3-91ce-845be47a87de",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "8eac852c-be3c-4cc1-a10b-a56f2b3263c6",
+          "frames": [
+            {
+              "id": "47af59d8-4c1d-40e2-9147-0f31a0562bd0",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "a46d2b02-8858-4250-a770-6b8bafdfddb8",
+          "frames": [
+            {
+              "id": "bbbd12a0-86b8-489f-87c4-1e30eb172e60",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "ccfc3633-71f4-4c29-92d6-95ba15e4117a",
+          "frames": [
+            {
+              "id": "010a5432-18e0-4abe-a1d8-372e6ea875d4",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "1e3843ec-9dd8-4dd9-b034-b8cd776247a7",
+          "frames": [
+            {
+              "id": "9da0ee83-2533-4e71-ab26-9178895f965e",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "3aafd2d1-8860-469d-a0ff-81b901c766c7",
+          "frames": [
+            {
+              "id": "e126cf78-2224-486e-af73-4daa4c7ff866",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "6ca27ae8-5bb4-4eae-8484-9b100ca1e783",
+          "frames": [
+            {
+              "id": "298a7580-c6ea-49b3-87f0-25b114d420b0",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "9f50e63a-d81b-4657-8545-30c737b57bc6",
+          "frames": [
+            {
+              "id": "35790401-600f-48b3-9ec3-04a6a0670283",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "d5a74837-96cd-4c41-9e4e-93f4376993d6",
+          "frames": [
+            {
+              "id": "e97b90e2-eeb7-41cf-aa36-d3e713c64612",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "SD_102722 stick dueling template characters.png",
+  "width": 640,
+  "height": 96,
+  "checksum": "599543ebdd2b7a4fd1e53f50c44a53dca0fc4864"
+}

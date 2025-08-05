@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "cbd77f5d-c657-4d88-8e5b-1d46627a0c34",
+  "name": "230919-ishtargb",
+  "symbol": "sprite_230919_ishtargb",
+  "states": [
+    {
+      "id": "0efa4fe4-2e4f-4cd8-9000-acdf9d2ed57f",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "024ca469-98e4-4030-918c-4b7e58a6dd1c",
+          "frames": [
+            {
+              "id": "86c64bbb-5778-4be1-b26f-3007120c168a",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "e9b127c4-66a9-451b-87b3-3b701b800bd1",
+          "frames": [
+            {
+              "id": "3c92ba47-4eef-451f-9cc6-ef243855ef43",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "2f2f99b8-3063-495c-8868-989cd5eb3e1b",
+          "frames": [
+            {
+              "id": "b9bf453c-8df4-488f-af7a-d25e6440c436",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "51c65837-78ca-4142-9456-079d3dfcf05a",
+          "frames": [
+            {
+              "id": "dcaf7bea-ec63-48fa-82f6-19b70fa49068",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "fb90b7e4-c89c-4f7a-8b2b-02a8841a5cc4",
+          "frames": [
+            {
+              "id": "2ddf8fd1-242c-4c24-87e8-7350f14ad5d7",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "37a53c72-275a-48d3-a031-df557833301d",
+          "frames": [
+            {
+              "id": "4c3632be-fa03-4221-8df8-92f86a42f2de",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "272e3523-a0c3-4553-8197-55afb59f12bb",
+          "frames": [
+            {
+              "id": "4e822914-e6d5-43d0-a7c0-b0b46806b028",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "326398b2-21d4-4d73-ace0-0aa7f3b3f6e1",
+          "frames": [
+            {
+              "id": "919e3c4b-126d-4eec-a4ad-681adb2faeb5",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "230919-ishtargb.png",
+  "width": 16,
+  "height": 32,
+  "checksum": "a732440d166fe9011a809872ee1d952ab823b991"
+}

@@ -1,0 +1,12 @@
+{
+  "_resourceType": "background",
+  "id": "2df4df48-d126-44cf-a835-4212bf404437",
+  "name": "floor room",
+  "symbol": "bg_floor_room",
+  "tileColors": "",
+  "filename": "floor room.png",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144
+}

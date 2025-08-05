@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "3b60517c-a39d-4365-9949-5bbc4a7dc2db",
+  "name": "buck#1",
+  "symbol": "sprite_buck_1",
+  "states": [
+    {
+      "id": "330f4e1f-46bd-4bcf-936e-7cd8fb9f47eb",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "453c192d-0ab8-40a9-9e78-26155afaa46f",
+          "frames": [
+            {
+              "id": "d0df6761-8d68-442c-bc10-f11750d027a4",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "89efbe10-4e56-4712-8878-2f013ec9fcb3",
+          "frames": [
+            {
+              "id": "8f7f6a48-cc91-49a3-9116-74455e7a402c",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "57ecace3-ecd6-4bf1-a9cc-e578785d45dc",
+          "frames": [
+            {
+              "id": "30632168-d032-4911-89b3-a63d18bf39a5",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "746eec1b-2645-4ad1-b9b8-2341a60f8539",
+          "frames": [
+            {
+              "id": "558a34ad-a11c-48c9-a973-f3f76ecb160a",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "da0b3171-923c-4d79-bc88-429a3d2bc34e",
+          "frames": [
+            {
+              "id": "eb570ac3-b742-472b-9b0a-a3aacc9eb563",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "ab55691e-c3a0-43e8-b748-4215efa5ed0b",
+          "frames": [
+            {
+              "id": "ae6c9df2-9ea3-4fcc-a010-3e5ae1d63e85",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "260e7054-86b0-4254-afd6-ff17a7e3c712",
+          "frames": [
+            {
+              "id": "2527b64f-334a-4dc2-8597-5561608a60d4",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "4c430d4d-ef6c-4e16-a066-a6565217d358",
+          "frames": [
+            {
+              "id": "19dde32c-8b65-4051-b656-df16c0a3ac3e",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "buck#1.png",
+  "width": 16,
+  "height": 96,
+  "checksum": "7685d87db4b4565e88c277be9732aefac6245ab7"
+}

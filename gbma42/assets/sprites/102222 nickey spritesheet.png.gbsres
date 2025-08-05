@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "cc1dc6c8-0da6-4bb2-b165-2dfaf82e7c96",
+  "name": "102222 nickey spritesheet",
+  "symbol": "sprite_102222_nickey_sprite",
+  "states": [
+    {
+      "id": "b3a2bb6f-582e-4d22-8915-eed446b97d88",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "13806aec-142a-4bfd-a610-4aa20214fdcc",
+          "frames": [
+            {
+              "id": "34c77d98-444d-4fb8-99a0-94989c06a7fe",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "3f7c7562-bff3-4bd8-b448-6d981d8a5dc8",
+          "frames": [
+            {
+              "id": "5fb7b91c-74ee-401f-95a9-6f625262425a",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "f05acc15-a4c4-4980-a786-16a34c5e2129",
+          "frames": [
+            {
+              "id": "5ad7e153-fb28-4cc8-99d9-76ec491cbafc",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "75c0119f-ec1f-482b-a414-a0ff8086c1db",
+          "frames": [
+            {
+              "id": "c1608aa9-ada5-4f4b-8da9-b957f7124cb4",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "ffa5770d-f7a5-4335-aabf-abc98a5ca97e",
+          "frames": [
+            {
+              "id": "e7c1d409-da34-4fd0-b061-4aa586be4d82",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "3b230900-e3b4-428e-8d26-18b0e4e91cf7",
+          "frames": [
+            {
+              "id": "2f79abc5-a996-450f-ae9d-46bcaa04b172",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "a870f9d7-a6da-4793-ad0c-915d56cacf5b",
+          "frames": [
+            {
+              "id": "813270dd-3dbb-41c3-9470-ea3e05efa499",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "b2696d4e-1a42-476c-b53e-c6c3885ea75f",
+          "frames": [
+            {
+              "id": "28da3a55-9420-49db-a3eb-34e7fd3f29bc",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "102222 nickey spritesheet.png",
+  "width": 112,
+  "height": 32,
+  "checksum": "e00b5956d91734f4ad473006685569ff26ed02ad"
+}

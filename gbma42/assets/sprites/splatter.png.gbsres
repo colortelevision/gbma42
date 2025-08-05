@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "e110a86e-8425-42b8-804d-97ff7e0d1f2a",
+  "name": "splatter",
+  "symbol": "sprite_splatter",
+  "states": [
+    {
+      "id": "e1e8b533-e4e0-4b69-890a-91b4c39b81e8",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "44b82c0f-39bf-4f3a-bf87-a28e80b24953",
+          "frames": [
+            {
+              "id": "cb34e57f-d830-48fb-84c3-da60bea748fd",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "f3c0e35e-14e0-4d2e-a392-4e2ccdbeed77",
+          "frames": [
+            {
+              "id": "a125336e-1a00-4fcb-b602-3a066b5f9b04",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "22cfaeb7-2203-4acc-9acf-838f8ba50ea4",
+          "frames": [
+            {
+              "id": "9e075b17-055f-4cfb-9295-a82c4fed7916",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "71ce8d9a-d63a-4a6b-8efb-7fbbdaea518a",
+          "frames": [
+            {
+              "id": "00038c8f-d250-4939-9151-34ed6f41951b",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "1f042f5f-b778-4f1b-978b-e0c0419e7050",
+          "frames": [
+            {
+              "id": "09ecb043-cda3-4580-a756-0ae4782a7099",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "f9e1a28f-8aee-4059-af8e-23a101de2719",
+          "frames": [
+            {
+              "id": "2edd71d0-0be2-442a-bc6a-f9e1d933cb3e",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "77e546ac-b6f6-4bbb-80cb-ccb265f30e14",
+          "frames": [
+            {
+              "id": "6a9100e4-0354-4b20-92b4-6a60ab266f6a",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "04b38976-4194-485d-b507-4a6150eb9c56",
+          "frames": [
+            {
+              "id": "bfcd926e-95da-4616-be43-0967205b9e26",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "splatter.png",
+  "width": 16,
+  "height": 32,
+  "checksum": "65bfcac0afa54ea39cfa6be2f408d4f1f506b3b8"
+}

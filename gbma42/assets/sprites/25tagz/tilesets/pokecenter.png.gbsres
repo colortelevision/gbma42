@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "9e2f91fb-ff82-4c3f-b14f-223b130e95d9",
+  "name": "25tagz/tilesets/pokecenter",
+  "symbol": "sprite_25tagz_tilesets_poke",
+  "states": [
+    {
+      "id": "c8016f40-56e8-40f5-ba72-fe9e0d4e7b85",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "d91762c4-9d15-415f-9ddc-50366416831f",
+          "frames": [
+            {
+              "id": "6f4c2aa4-8140-46f7-b5f8-47a76d2de11f",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "4f17717e-aa82-4daf-84e9-1a061d72b806",
+          "frames": [
+            {
+              "id": "884565d8-66c8-4914-827a-ef5761d680a9",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "0d7b68fd-736c-4565-9c37-b1d839374c46",
+          "frames": [
+            {
+              "id": "8461cb59-7546-41d2-a5a4-653c24966541",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "32ae5ea6-bcd7-4c62-8c6a-a8ff4cb77bf0",
+          "frames": [
+            {
+              "id": "82b05a84-8f13-4c0e-b494-80c39f3c0213",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "8c867f4a-a0d4-4ddf-8bf1-aea0a40247e6",
+          "frames": [
+            {
+              "id": "d9e94481-6dd2-4dc8-b03b-e2b94f90d42d",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "a636500b-ee1c-4cdf-bd35-a864f2da27f3",
+          "frames": [
+            {
+              "id": "c825f5ee-1e81-4a37-b6e9-e8e9a5a2f83d",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "880a7d8f-31b3-4f96-97b5-f6db7df92749",
+          "frames": [
+            {
+              "id": "fc41cc0a-99be-4007-9700-d98f41a28a0e",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "0c55b8dc-79dd-47c6-9cbe-1c131964db6a",
+          "frames": [
+            {
+              "id": "00797e75-37b3-4ae6-b7ef-3d29e94bfc1f",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "25tagz/tilesets/pokecenter.png",
+  "width": 128,
+  "height": 48,
+  "checksum": "c761654a339b5109ded7275e06fffff91169b52a"
+}

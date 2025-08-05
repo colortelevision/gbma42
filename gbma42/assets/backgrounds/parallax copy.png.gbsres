@@ -1,0 +1,12 @@
+{
+  "_resourceType": "background",
+  "id": "21feed80-502a-449d-9c69-26c5719ee2e0",
+  "name": "parallax copy",
+  "symbol": "bg_parallax_copy",
+  "tileColors": "",
+  "filename": "parallax copy.png",
+  "width": 80,
+  "height": 18,
+  "imageWidth": 640,
+  "imageHeight": 144
+}

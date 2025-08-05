@@ -1,0 +1,12 @@
+{
+  "_resourceType": "background",
+  "id": "22da70aa-a8dc-4220-8e50-293b3629f8b9",
+  "name": "grl",
+  "symbol": "bg_grl",
+  "tileColors": "",
+  "filename": "grl.png",
+  "width": 64,
+  "height": 32,
+  "imageWidth": 512,
+  "imageHeight": 256
+}

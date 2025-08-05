@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "7d3b49d4-c07c-43c7-a7a4-56150dc09d0f",
+  "name": "25tagz/hiker",
+  "symbol": "sprite_25tagz_hiker",
+  "states": [
+    {
+      "id": "4123707b-91e3-4dce-8702-1761dc6c1e17",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "ea24f80d-4665-4b81-b8bd-f8570258e774",
+          "frames": [
+            {
+              "id": "bb669b75-f374-4769-ad1c-5a8f2cc615f6",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "18bbd5d5-f9d4-47cf-8428-ff92f4636336",
+          "frames": [
+            {
+              "id": "4dbd49e3-76b3-4deb-9e70-4e33cbebe4f2",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "cbcac4dd-9cb2-46e7-b445-d192632a9e38",
+          "frames": [
+            {
+              "id": "d21eb857-733c-4e16-9b1d-53930b4cc1ee",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "e73b684a-7a56-450a-80c4-cc3f824a78cd",
+          "frames": [
+            {
+              "id": "d93889c2-a52f-4518-9c78-e2d2eb8bc51f",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "f6e099b8-ebe8-40f7-895d-8baa6675c5bc",
+          "frames": [
+            {
+              "id": "2f62dced-28a8-4fee-bfd0-120d000eb1a2",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "88a6b860-5887-45fc-b63d-d531649a3928",
+          "frames": [
+            {
+              "id": "1c88bf5d-0976-4da1-a0b5-59e53ae940b5",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "723e0c99-19b7-4ec2-bb59-e966ba9a8bc0",
+          "frames": [
+            {
+              "id": "b57c2405-e77a-4ddf-a5c4-103346b8d222",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "1f79d0a8-e60d-4473-844a-db0e2372b8cf",
+          "frames": [
+            {
+              "id": "45b889bd-ac8b-4df4-9565-b0d592a036c2",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "25tagz/hiker.png",
+  "width": 16,
+  "height": 96,
+  "checksum": "b77c9fbc3639a0088b1c3085ed916e74a36f835f"
+}

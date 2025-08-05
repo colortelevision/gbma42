@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "fe279eb3-0cf6-4796-814f-822ed9cb3bcc",
+  "name": "GV_calm clam px gameboy",
+  "symbol": "sprite_gv_calm_clam_px_game",
+  "states": [
+    {
+      "id": "29cee0fe-45b8-4b53-8c5e-a3fc800e8162",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "195f11a7-4fc3-441a-b1d6-2f7ea8dcdfa6",
+          "frames": [
+            {
+              "id": "de0a529d-cdfa-4de2-8a72-6d65d8a46016",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "519474aa-160e-4a32-b5d1-1088415811fb",
+          "frames": [
+            {
+              "id": "5ce944f3-7e56-491f-a796-130749bb4dc7",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "c618d4f3-b547-459c-bc08-1711a6441922",
+          "frames": [
+            {
+              "id": "1374c18c-0b44-4bfd-a844-3900a3b8e8a8",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "12888e12-ab89-496f-9c88-aacf6f9c6858",
+          "frames": [
+            {
+              "id": "a65929d8-b9ec-4c37-a2bf-752c787e153f",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "f36e2782-9d0c-40e6-b907-d38e6864b6fa",
+          "frames": [
+            {
+              "id": "e75da4c1-401c-41dd-8820-53955da631e7",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "ae6a15ea-c4c9-4468-ba5f-40b6fbba341c",
+          "frames": [
+            {
+              "id": "be22cb84-f2b4-4ba9-b784-e8bade8a3aeb",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "a8bedbdf-d544-4f4e-a101-5d4033a2f4b3",
+          "frames": [
+            {
+              "id": "2befc5c1-bc73-44b7-a352-3903eac68c09",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "8976e3e4-d632-4025-a011-0923d7804add",
+          "frames": [
+            {
+              "id": "a010a2f8-35e6-4927-9d3c-1f4a47333f92",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "GV_calm clam px gameboy.png",
+  "width": 32,
+  "height": 30,
+  "checksum": "588ad10f1a68b1a63e29323729c51ba7b44fed83"
+}

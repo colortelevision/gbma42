@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "c7dfb6d4-efe0-4082-9493-c181f886da40",
+  "name": "25tagz/lt.surge",
+  "symbol": "sprite_25tagz_lt_surge",
+  "states": [
+    {
+      "id": "ef639744-5aa0-4a2f-b30c-0e1be74dabae",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "9a4b228d-d6b5-4aca-afb0-60b1071336d8",
+          "frames": [
+            {
+              "id": "fd503af8-025d-4e55-a5f9-28c6545a0c87",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "23f9fdca-fab3-48dd-afbc-f8e22b2f4b52",
+          "frames": [
+            {
+              "id": "daf76ec7-9a87-4518-94d2-342a18ec8d75",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "1f03fe5c-a693-4a68-933b-1403d815c5fd",
+          "frames": [
+            {
+              "id": "e10df73b-4cfa-434f-a76c-e56bd5585e6b",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "14cf7b4b-1153-4cfa-9652-a165234fc69d",
+          "frames": [
+            {
+              "id": "43295240-7a92-4d15-a23e-34a1b42bb039",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "d4c3db18-e329-4088-aedc-70f4650fb959",
+          "frames": [
+            {
+              "id": "b655f837-f54d-4247-b1cf-1a2cebcad681",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "07de6d49-d48e-418e-a29e-9b1fdd39eb0c",
+          "frames": [
+            {
+              "id": "8268c1d8-3b18-4d22-aa96-6a09e37ac45d",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "c587569d-d475-49f2-a5e2-632e32ce45bf",
+          "frames": [
+            {
+              "id": "5ad84475-5be2-4885-8111-d7b5599f5bae",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "bb3a1e83-2859-49a7-9ea8-97c5448d5763",
+          "frames": [
+            {
+              "id": "d2dc8075-e024-4859-bbef-5d6154ef3be1",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "25tagz/lt.surge.png",
+  "width": 56,
+  "height": 56,
+  "checksum": "c35c30cc175a9780786bee024e0a76ce5295caba"
+}

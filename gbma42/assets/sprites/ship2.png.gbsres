@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "9c2805be-61ed-4005-94b4-8cad79b503f4",
+  "name": "ship2",
+  "symbol": "sprite_ship2",
+  "states": [
+    {
+      "id": "a7af3989-3066-44a5-a2ce-754b839d196e",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "5957bfd8-0b3f-49ea-b270-06d43d353216",
+          "frames": [
+            {
+              "id": "538df992-3d12-4e3d-8749-f25318b97891",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "8d473166-b670-4346-9ccf-6a6310f4b2f4",
+          "frames": [
+            {
+              "id": "e62d7e8f-00c6-45ab-8771-6c496278c53b",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "3b070302-1c19-41d2-9f0d-013aab568d25",
+          "frames": [
+            {
+              "id": "ebec9b6d-e647-4dff-8d97-90ca3a3c6af1",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "9906fd72-6d01-4437-b8e2-718932afdf7b",
+          "frames": [
+            {
+              "id": "ba3155f1-c37c-4899-9408-e8791ce6d7eb",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "e8bee9aa-a5ee-40b3-9925-b2017749d221",
+          "frames": [
+            {
+              "id": "ceea8669-8066-4086-b7bf-50bd685a4a5b",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "5cea7531-3a95-4794-bf2c-9b04068db2a8",
+          "frames": [
+            {
+              "id": "af708936-84b0-484b-a2d1-f25b5330cd6b",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "a76be678-c374-4086-ad56-fcf1e22f3b50",
+          "frames": [
+            {
+              "id": "60877558-5148-4efe-8bcd-82804bb45590",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "7d2e6eb5-34f1-4f4e-a5e1-7f10dbc14f1d",
+          "frames": [
+            {
+              "id": "e443cda2-5aab-4205-80e8-c7516a1b409f",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "ship2.png",
+  "width": 32,
+  "height": 32,
+  "checksum": "2f32587c16d52b06943318fb9254c41947a7cdbd"
+}

@@ -1,0 +1,12 @@
+{
+  "_resourceType": "background",
+  "id": "e5ffa799-60ff-4d2b-8366-9a7bf7c305e1",
+  "name": "stars_wide",
+  "symbol": "bg_stars_wide",
+  "tileColors": "",
+  "filename": "stars_wide.png",
+  "width": 255,
+  "height": 18,
+  "imageWidth": 2040,
+  "imageHeight": 144
+}

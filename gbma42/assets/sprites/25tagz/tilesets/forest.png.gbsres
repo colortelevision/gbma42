@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "7d1c2e59-f4c7-4d3b-9002-2c97510c3cdb",
+  "name": "25tagz/tilesets/forest",
+  "symbol": "sprite_25tagz_tilesets_fore",
+  "states": [
+    {
+      "id": "5d578bde-df2e-4f2c-9345-7e24d424c323",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "6f9440f9-1352-4ec9-8269-e082e2bb0850",
+          "frames": [
+            {
+              "id": "1d8fce89-aaf0-4cac-bae3-8313f9b200ab",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "2b31a673-1c88-4b75-94d4-3f29a1b7777b",
+          "frames": [
+            {
+              "id": "60902f9c-4235-4451-b0b5-6728cad3958e",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "8bd77283-be4e-4da3-91b7-897b04f8fc12",
+          "frames": [
+            {
+              "id": "4583b73c-6b0b-4ba6-8382-202c63e857e8",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "ece19cad-4051-4179-8cbb-7f796dbd57a5",
+          "frames": [
+            {
+              "id": "aae51534-4cf3-49ba-831f-b504ea348914",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "b8a3daa9-349c-470d-b3d6-eceed28272f6",
+          "frames": [
+            {
+              "id": "d3260b9c-89ee-467c-9c80-1633cde2e690",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "908314a0-c830-47b9-abf5-062363445f57",
+          "frames": [
+            {
+              "id": "275972a9-c01b-4c0a-beb4-64a5b0c29f14",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "aac7d3f5-0021-44d8-a12f-e61b06e74bbb",
+          "frames": [
+            {
+              "id": "66e9b7fc-d5e9-43d8-b5b7-49bacee08080",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "0ad7437b-3428-4e71-a637-dd5994343feb",
+          "frames": [
+            {
+              "id": "ff17c879-6942-45f5-9d89-a58c17187760",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "25tagz/tilesets/forest.png",
+  "width": 128,
+  "height": 48,
+  "checksum": "94b50aca0b5ffd32e473af30e1283a6d371984fd"
+}

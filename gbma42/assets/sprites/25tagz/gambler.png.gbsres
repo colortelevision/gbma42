@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "8a666df9-a861-44de-b3b9-cdb6ae26c0bb",
+  "name": "25tagz/gambler",
+  "symbol": "sprite_25tagz_gambler",
+  "states": [
+    {
+      "id": "f27943d3-76c1-4243-b68a-d5b64ca7280f",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "baf7e4e3-8004-4ab8-b597-a1cda4cbf77e",
+          "frames": [
+            {
+              "id": "540f0f63-b19c-4fc1-8118-3dbacf40d4da",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "39a48031-7822-4270-beec-05cbb2138179",
+          "frames": [
+            {
+              "id": "ae51860d-d989-47a4-829b-6c459edbc369",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "940ae231-207e-415e-ba47-747bea8e6704",
+          "frames": [
+            {
+              "id": "fcb6ba50-7c98-43b7-9d96-1307712ee6b6",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "2cad1167-170a-439b-a498-0c137aac9fc3",
+          "frames": [
+            {
+              "id": "66affa33-3cf5-4c1d-bb35-21eb3c1e0998",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "bd150035-2e7a-44c5-9999-f7bdffa046fa",
+          "frames": [
+            {
+              "id": "8ad13fb1-dd2b-4a40-b33c-dbaaf63f785b",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "63364cfc-9530-4344-be0c-dd98a65c18a9",
+          "frames": [
+            {
+              "id": "60c6344e-50ea-4834-9dcb-d55e2b4ae161",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "e8723d57-1d44-4c03-9c98-05bdb844166c",
+          "frames": [
+            {
+              "id": "65d373d5-81af-49b1-94e1-b66f31250fa2",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "6938fe9f-5a2e-441f-a964-3e19fd27c4fd",
+          "frames": [
+            {
+              "id": "f361ec8b-3d2a-424f-8ae5-139e7afb5273",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "25tagz/gambler.png",
+  "width": 16,
+  "height": 96,
+  "checksum": "b64cc4fba94d54c8e44271b91925ea60a007938f"
+}

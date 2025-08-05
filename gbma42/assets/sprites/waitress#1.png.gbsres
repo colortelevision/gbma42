@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "29beed4f-78dd-45f4-b0b5-6146b13d67ce",
+  "name": "waitress#1",
+  "symbol": "sprite_waitress_1",
+  "states": [
+    {
+      "id": "d54f51fb-bc2c-48a4-9b50-1a8afb69aaa2",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "41a86b47-539f-4281-8dfd-98520934770e",
+          "frames": [
+            {
+              "id": "334ff64d-ec23-4e7c-9d0f-10920dbce7b5",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "92dbfed3-7207-4fc9-8446-947814336ce9",
+          "frames": [
+            {
+              "id": "20f0f37f-ccad-4b80-8cf7-6e07e7133df9",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "257bdcf2-3bbb-4b72-88d7-f46ac24f8ea9",
+          "frames": [
+            {
+              "id": "77d30dfe-11e0-4c71-b8fd-984a2576676a",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "3cc1d818-d8c1-4f55-ab4f-50f9f3bc782b",
+          "frames": [
+            {
+              "id": "90a93073-837f-435f-bdfd-adc447352906",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "66cc7a76-8667-4921-95f7-b06bcfe19b81",
+          "frames": [
+            {
+              "id": "6b0e0c22-41ed-48a9-80a5-14a0e41d8cfe",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "b4c4ca0a-cf03-4ef2-9c21-9e4da1c7e6c6",
+          "frames": [
+            {
+              "id": "7c518bb2-56a9-47be-a3c7-0ae9336c10ac",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "f58d1ae6-acd6-4b8a-a092-d41bffe7f5d0",
+          "frames": [
+            {
+              "id": "b85fc0ca-a690-43e8-8ad7-e9253e6febc2",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "af657b0c-33eb-479d-a1f4-c6a4ec86150e",
+          "frames": [
+            {
+              "id": "399cbc35-3755-4c96-b0ea-21555f155d71",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "waitress#1.png",
+  "width": 16,
+  "height": 96,
+  "checksum": "f4665638858c8b4a07d7b9a3d6f077d59324d924"
+}

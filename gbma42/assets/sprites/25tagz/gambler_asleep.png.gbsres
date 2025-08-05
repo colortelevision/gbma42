@@ -1,0 +1,127 @@
+{
+  "_resourceType": "sprite",
+  "id": "42cc18ff-df24-408d-a118-61d81b24e5a8",
+  "name": "25tagz/gambler_asleep",
+  "symbol": "sprite_25tagz_gambler_aslee",
+  "states": [
+    {
+      "id": "b9542a61-da79-466f-885e-565a514d7943",
+      "name": "",
+      "animationType": "fixed",
+      "flipLeft": false,
+      "animations": [
+        {
+          "id": "e7bb4575-8071-4910-948e-be9bd4901e00",
+          "frames": [
+            {
+              "id": "441438b0-4285-4ac4-bdce-92b03cbc8938",
+              "tiles": [
+                {
+                  "id": "0f8df59f-5d1c-4df5-b0ed-bad2e84442fe",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 0,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "27755ff1-6c37-488a-91df-dba7eb65ffff",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 8,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "753a659c-beb1-4ac3-a0f0-720e63d52a51",
+          "frames": [
+            {
+              "id": "405d89f6-a23f-4bbc-a1ca-123c5871157d",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "43cda48f-d080-4eb9-aece-36e67d04815f",
+          "frames": [
+            {
+              "id": "8c974be0-24de-4238-97f5-09e3bcfc61ed",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "506cbbee-76ec-452e-b69f-07e0cef83d2c",
+          "frames": [
+            {
+              "id": "75b3b874-612e-4d42-85de-fec336b8e643",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "afd2e28f-6483-42ac-a803-2aed89878afb",
+          "frames": [
+            {
+              "id": "69456f21-f8bd-4d33-bae2-fe1034ec30f6",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "dd179c41-dbaf-4887-a386-05fbc9c9759c",
+          "frames": [
+            {
+              "id": "6f2ec8e7-301f-4034-a8f3-c65e3d5ffcad",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "c8c67742-c37d-4dea-a365-c6e5df2049d3",
+          "frames": [
+            {
+              "id": "d7dc79dc-a694-455c-9b52-60063da7908d",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "83ccfc0b-3da0-4179-8563-686cb0056a5a",
+          "frames": [
+            {
+              "id": "75b41394-511e-461d-b773-19b967f0f9ea",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 2,
+  "canvasWidth": 16,
+  "canvasHeight": 16,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "25tagz/gambler_asleep.png",
+  "width": 16,
+  "height": 16,
+  "checksum": "988508c875372d24fad01705e1372f6b496d0b96"
+}

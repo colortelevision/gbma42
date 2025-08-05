@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "2c1086fd-ec7b-47f3-8a21-d9b5503cf17b",
+  "name": "scientist_f#1",
+  "symbol": "sprite_scientist_f_1",
+  "states": [
+    {
+      "id": "4b832aa2-70a8-4b1c-af63-f465cbe865ad",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "6d409ee0-52df-47da-94ac-bd1998e65059",
+          "frames": [
+            {
+              "id": "f1f47bef-8e33-4d3f-89e7-168110c2d91d",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "e5e03051-fc2f-4cc5-86ae-ee6b52176017",
+          "frames": [
+            {
+              "id": "5e289b6d-409e-48b0-aa5f-dde441f525ca",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "4d064250-1a74-4bc6-8e21-c48fad8bb79b",
+          "frames": [
+            {
+              "id": "2c8e345f-1df5-4db0-9496-235c60de1de8",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "cf7fda03-2df7-4aa4-86a9-c0d05be122e9",
+          "frames": [
+            {
+              "id": "52b8b7f1-38e4-42fc-86a2-e54a0289ae7f",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "fff5a21a-7a5b-48f6-835b-8ccf492b77f6",
+          "frames": [
+            {
+              "id": "abe7c794-bb6d-4f55-9d11-5cbd493441ab",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "eb2e5e4c-9e52-4e2b-95be-b985d45e117b",
+          "frames": [
+            {
+              "id": "acc7ba23-09cc-4d89-8131-d210316279ea",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "837f2fc6-f201-434e-96ce-f5a718e8e729",
+          "frames": [
+            {
+              "id": "66ef259f-5203-45f5-b81d-2ffeee17f16f",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "931e82d9-a5a0-44a6-8838-337c7d2afb9c",
+          "frames": [
+            {
+              "id": "89fe1e2b-c93e-45bc-b67e-d25bfd6c8094",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "scientist_f#1.png",
+  "width": 16,
+  "height": 96,
+  "checksum": "4d7b35d0a863a0fcaa24c5d7dd5a13841567c6fa"
+}

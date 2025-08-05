@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "2e178cd5-c61d-42d9-b14b-efec0ef21080",
+  "name": "kanto-cook",
+  "symbol": "sprite_kanto_cook",
+  "states": [
+    {
+      "id": "852d8ef6-0571-4b16-aed5-c3e28b5c5979",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "97410087-632f-4170-a075-5f6ebd018a65",
+          "frames": [
+            {
+              "id": "c9c35b15-8329-4c18-82c3-9ed925fea680",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "c7e10ba4-8e56-406b-9450-0b153e545d83",
+          "frames": [
+            {
+              "id": "524f4f1c-9f4c-4a1d-8d73-b70f7135af44",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "ec72ea2f-b0e8-44df-a8d8-69490b8adbb4",
+          "frames": [
+            {
+              "id": "276335a8-5d3f-4d69-8bc3-869e8654f99b",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "9e250949-cf40-4efb-ba1c-da052b39c16b",
+          "frames": [
+            {
+              "id": "2d2bfee1-23a0-4990-a752-181816c403aa",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "bc9fb00f-6f09-4687-a3e3-3b3d5166b950",
+          "frames": [
+            {
+              "id": "db28b87d-ae11-4e2f-a2a2-540f444c3ace",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "b442568e-9440-493b-ae9b-1e3eec494bc0",
+          "frames": [
+            {
+              "id": "563f29c5-5ed0-4e9a-b1c0-b73b14ac8c10",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "9ff91076-6e6d-45fe-9d58-bd6c569ce61d",
+          "frames": [
+            {
+              "id": "2649a2d1-6162-4759-b0bd-ea868bf48704",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "c80bd545-0751-49ee-ac90-3af149b14cad",
+          "frames": [
+            {
+              "id": "b2191686-bf7e-43bd-831b-72ce0e1e512b",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "kanto-cook.png",
+  "width": 16,
+  "height": 96,
+  "checksum": "e9a3ce73ce335954a657e3bdd9da5166457f94ee"
+}

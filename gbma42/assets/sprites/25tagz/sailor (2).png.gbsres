@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "875a0052-4cec-4190-87f7-9381a93f38c1",
+  "name": "25tagz/sailor (2)",
+  "symbol": "sprite_25tagz_sailor_2_",
+  "states": [
+    {
+      "id": "6a2f5b8d-6b93-4030-8988-84465d8c03cf",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "5b35d98a-171c-419a-ad53-9e9d9262d728",
+          "frames": [
+            {
+              "id": "46374dca-814f-4d1d-8fa3-fcbbb53737fd",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "6836689c-5ef1-4fff-aacb-9391b36b50b3",
+          "frames": [
+            {
+              "id": "b40f4bd0-287f-4bb5-aeec-08172ec7faf7",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "81d02dd8-e067-4dbd-9816-f32953400694",
+          "frames": [
+            {
+              "id": "e30fabdd-30a6-415a-9fdb-209d3185a83d",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "fd57308f-7e4d-41d1-af47-a99cb4bbe712",
+          "frames": [
+            {
+              "id": "5f879c81-d9aa-4b76-9a86-d6cfdacd51a5",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "04b2c49e-da7a-49d0-a05e-d074300f8cfa",
+          "frames": [
+            {
+              "id": "649836a5-ed1a-46e8-932b-5646a0f80412",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "fbca74df-0822-44ba-9b10-6d440031393e",
+          "frames": [
+            {
+              "id": "04ffb913-c535-4ee8-bb0a-06f939471392",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "3487b673-e196-48ea-a6e0-7d1de9f03694",
+          "frames": [
+            {
+              "id": "19769f19-d536-4d42-8aad-587f1c982cc3",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "bab2165d-4c24-4731-b849-2add4638087b",
+          "frames": [
+            {
+              "id": "99cde691-91c2-46a5-a38d-91a3c6dba6e6",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "25tagz/sailor (2).png",
+  "width": 56,
+  "height": 56,
+  "checksum": "80fcc44154699d86101edd57f1be0986564593cc"
+}

@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "41df5ada-e0b2-4240-8be5-ceec9be52aed",
+  "name": "BULBS",
+  "symbol": "sprite_bulbs",
+  "states": [
+    {
+      "id": "ca7cc6f6-8da8-401e-9be0-6bc75422bdcb",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "37d28d28-cf21-4239-94bd-31f5c7542ab4",
+          "frames": [
+            {
+              "id": "7a36735a-3aed-4821-a741-ba13ed9b4725",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "b8dd5300-6cbc-4cad-ac53-21ffaeca8f9b",
+          "frames": [
+            {
+              "id": "15bea5e0-e8ab-4cd9-afb5-0a844e2dd6e5",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "8d3fd6a8-55e9-4ca4-a79a-e0c26439f818",
+          "frames": [
+            {
+              "id": "a814aade-4222-4971-aed8-8ced39aea575",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "e99c84e3-e0f5-4c90-871e-71852be37e60",
+          "frames": [
+            {
+              "id": "d87654c4-2368-4db6-a4a9-9cacc9a62c71",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "38b669df-8b5f-4d99-9571-315a919b9802",
+          "frames": [
+            {
+              "id": "2df9458b-99b5-4f50-99b3-69b1de086cc4",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "d79a6a85-94e2-44c3-accc-d6560dc92714",
+          "frames": [
+            {
+              "id": "76957cfc-c446-43de-aa63-99fad8f6e368",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "af81075b-25d9-4d0c-a40e-eb4da6476cab",
+          "frames": [
+            {
+              "id": "3413cb40-ef6a-4fd0-aa0e-e8227bd5a05c",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "eaaefac1-38dd-4e12-a562-c8182bd34be7",
+          "frames": [
+            {
+              "id": "c88f7541-7be1-4f17-937a-caaddfc9bffe",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "BULBS.png",
+  "width": 112,
+  "height": 64,
+  "checksum": "9e1b537153664b62c8034ad82ea10ca4e79d7659"
+}

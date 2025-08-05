@@ -1,0 +1,12 @@
+{
+  "_resourceType": "background",
+  "id": "fd72d925-ea42-481d-9e24-4a7a85780829",
+  "name": "230311_PYRAMID_TILESET",
+  "symbol": "bg_230311_pyramid_tileset",
+  "tileColors": "",
+  "filename": "230311_PYRAMID_TILESET.png",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144
+}

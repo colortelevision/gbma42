@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "95a9e1f3-f52d-40a2-8f4c-64c0f7d4d007",
+  "name": "mattyuyu",
+  "symbol": "sprite_mattyuyu",
+  "states": [
+    {
+      "id": "3c983c0e-e136-4e61-bd08-5a448be0db33",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "ff03f009-a2ab-4649-ab64-337ae6f2e2fb",
+          "frames": [
+            {
+              "id": "8dec1956-6621-425c-b935-b7c78a91b851",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "e44ab6a0-c2a5-49a0-bc2d-3d71ac50c704",
+          "frames": [
+            {
+              "id": "5d59ff17-ecfa-422d-bbe0-1b35dc6e2dcb",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "3ce6a701-dc93-438c-98a5-cf2fc0ec953f",
+          "frames": [
+            {
+              "id": "7e03c8d9-29f9-49de-b426-852831017ba9",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "e3127868-7486-4f89-b5c4-dcd0d78681f5",
+          "frames": [
+            {
+              "id": "ffe11abc-f0f5-4c3d-947f-89ceb012868f",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "5cbc7df4-8f05-4c2a-8bb5-b6a03340f7e6",
+          "frames": [
+            {
+              "id": "7fbede3f-db20-422f-b13c-7391b7828612",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "9fe9c5d4-d33d-4790-9e09-acb6d9569088",
+          "frames": [
+            {
+              "id": "83c17d28-7613-41eb-a59d-ec888734face",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "2f7dc883-327d-43ce-a9fb-b6a7b3a19d91",
+          "frames": [
+            {
+              "id": "2701f9f3-c946-4497-a28c-4ee41a1f92c8",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "16caeb1c-5334-4810-9658-75c933ab56ad",
+          "frames": [
+            {
+              "id": "4e6aacce-a337-4494-afcb-2dd2f177e8f5",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "mattyuyu.png",
+  "width": 48,
+  "height": 48,
+  "checksum": "78f27ac40a95db6ec9f794d36003c51585c4373a"
+}

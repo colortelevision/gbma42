@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "5156141b-78a0-4c99-bfad-dbcf501eae11",
+  "name": "cow pixel",
+  "symbol": "sprite_cow_pixel",
+  "states": [
+    {
+      "id": "31fb2bc4-97a2-4769-b613-c37e7636c445",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "ae3d71ff-ca3b-4884-873b-186607f937b3",
+          "frames": [
+            {
+              "id": "961f4a56-5abd-41a8-8d4d-365cae2a7c0e",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "fbbadbc0-7a97-4763-8aea-50853e48139a",
+          "frames": [
+            {
+              "id": "c42ca092-853b-4d95-a0ee-977e324cc536",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "da052d0c-e582-4c67-a85d-333ed08ef211",
+          "frames": [
+            {
+              "id": "f621f6c2-2910-4882-951a-565eecb0d4e3",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "a5b6587b-80cd-46de-b56a-dc16c188556f",
+          "frames": [
+            {
+              "id": "11afd24a-4a63-4446-9d9c-562157a903a6",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "80ebb228-35e4-4cf2-a475-798e1a976659",
+          "frames": [
+            {
+              "id": "880d6308-90ca-4b33-b3dc-14b911b4da9e",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "0cdeb80e-2a28-47ad-b0c6-5bbe7d5fabc9",
+          "frames": [
+            {
+              "id": "d4bdcfb3-a59b-447d-bfb9-2e8214e5190c",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "22aa5922-8f22-46c5-a72e-dd8cb44b144f",
+          "frames": [
+            {
+              "id": "9e551e78-5c23-4fc5-94e4-6edf700dbdf0",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "ebfca91e-f17c-4a97-95fa-0a1f3034105e",
+          "frames": [
+            {
+              "id": "38e8fcf9-4806-4b87-bf9c-39d0dfcebe5b",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "cow pixel.png",
+  "width": 32,
+  "height": 32,
+  "checksum": "4e55a1ea7c680c0fa7f82b0b0f487e317fa1c9f5"
+}

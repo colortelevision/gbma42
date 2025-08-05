@@ -1,0 +1,12 @@
+{
+  "_resourceType": "background",
+  "id": "0ca5b710-673b-4ab5-90c4-16c4ac0845bb",
+  "name": "Chess_Map",
+  "symbol": "bg_chess_map",
+  "tileColors": "",
+  "filename": "Chess_Map.png",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144
+}

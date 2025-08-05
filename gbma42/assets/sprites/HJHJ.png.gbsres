@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "1ec36adf-7de2-4785-91ca-5faf8f1442eb",
+  "name": "HJHJ",
+  "symbol": "sprite_hjhj",
+  "states": [
+    {
+      "id": "41546cdf-85c4-4af6-9955-b2f6d872a2c8",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "6edbb5af-5816-4c20-95d1-e36c1fe270fe",
+          "frames": [
+            {
+              "id": "f828b2e6-3c29-494a-bc4a-0855404ddcf4",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "3f7b2f78-f1ea-4384-8058-d19d531938fb",
+          "frames": [
+            {
+              "id": "04df0031-5644-4064-97f8-70aa74024e7b",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "4e8ee63a-70ea-4c8c-833f-ef15a61d81c4",
+          "frames": [
+            {
+              "id": "381d82fd-6b3a-4707-8149-e2bf1e949ab3",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "c935f729-6f86-411f-bb0f-af10398c9ffc",
+          "frames": [
+            {
+              "id": "fe420be2-e007-4ead-9f48-45f4e29734e0",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "6d0b3d9c-fb6b-443c-9bb4-2c4347827951",
+          "frames": [
+            {
+              "id": "1bf44651-b87c-475a-9f56-3c353e29dd79",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "5be7bdd3-2330-4a01-8a26-b41973e2be54",
+          "frames": [
+            {
+              "id": "ca344223-f641-4711-a393-11fd1f342c55",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "42faff49-c9f9-46c9-8259-4e8037b9cb32",
+          "frames": [
+            {
+              "id": "20de7133-c62b-4caf-b62e-4a66635c67e8",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "b1896c2e-a71b-44aa-9da1-e64e1b31fdca",
+          "frames": [
+            {
+              "id": "71648525-59b5-417d-a5a7-75060bc63170",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "HJHJ.png",
+  "width": 22,
+  "height": 34,
+  "checksum": "7f357f5a3107aabf1cd123baa86b98ddb907f931"
+}

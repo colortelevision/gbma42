@@ -1,0 +1,220 @@
+{
+  "_resourceType": "sprite",
+  "id": "534f8ff2-57dc-4ddb-b1b4-87bdc2b7ac0c",
+  "name": "TWITTERCOUCH",
+  "symbol": "sprite_twittercouch",
+  "states": [
+    {
+      "id": "469a8e76-5ba6-4de6-b114-a29288d6f159",
+      "name": "",
+      "animationType": "fixed",
+      "flipLeft": false,
+      "animations": [
+        {
+          "id": "32246a49-e2a0-41e3-81e1-19745aad4cb7",
+          "frames": [
+            {
+              "id": "42d7569d-de59-4581-8f37-6edcae3115db",
+              "tiles": [
+                {
+                  "id": "d97bbdf9-bea1-4ddf-ab52-9df282a7bc44",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 0,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "2ee0e76b-cea8-450c-b998-fc5523e10068",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 8,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            },
+            {
+              "id": "9ad1fd8e-b76e-42e3-ad51-74f672577c44",
+              "tiles": [
+                {
+                  "id": "7a11b925-28ef-4311-9115-8a00804fa733",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 16,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "f3b33387-1df5-4cce-b4c1-7aae2f12e448",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 24,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            },
+            {
+              "id": "29ccd282-7fa2-4022-b036-8da970e169b1",
+              "tiles": [
+                {
+                  "id": "7c9e01f4-6dd8-4fd2-82f4-5813b23490ce",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 32,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "f913ba6a-5e4d-4349-92b3-4a8da80bd986",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 40,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            },
+            {
+              "id": "f72df025-2cad-4258-9d5e-e3b6748a8ca5",
+              "tiles": [
+                {
+                  "id": "1e088ab1-5d13-47c7-8635-c81b76b40405",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 48,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "a007d63c-222f-42b3-ae91-8923eb20a98e",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 56,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ca4bdda1-0608-4174-bba0-45983458292b",
+          "frames": [
+            {
+              "id": "5368f7ca-2e3f-4589-a8f7-75cf640bf536",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "0e3b2647-9070-4a9c-b204-b1c0ab38e5a1",
+          "frames": [
+            {
+              "id": "1ef0f7a0-4ac1-4596-852e-83823fe6243c",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "3bf342db-0a09-4099-9e9b-74bac4ee9a4d",
+          "frames": [
+            {
+              "id": "c2846ed7-8253-497d-bee8-e37f024f7a64",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "bddb1471-f109-4944-ac88-3217e2057776",
+          "frames": [
+            {
+              "id": "756c40fa-6d18-4225-bc39-5a5b8d9b9d2f",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "e9a41ae2-a897-457d-8708-e46a1abec82f",
+          "frames": [
+            {
+              "id": "55b5497a-f741-43f6-ba36-b8e354bfbf5f",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "dcab6fc1-2b53-4e3a-8cb1-bd199a4e2f14",
+          "frames": [
+            {
+              "id": "755df8a6-aaab-4c28-a9a9-b897e064b107",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "4466dc7d-3a6f-4025-859f-b5ab8e8eab60",
+          "frames": [
+            {
+              "id": "ddecf68e-d788-4084-86a4-333f8ef88b9b",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 8,
+  "canvasWidth": 16,
+  "canvasHeight": 16,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "TWITTERCOUCH.png",
+  "width": 64,
+  "height": 16,
+  "checksum": "d47182b8435391bcc0030c9e930853599cdd274b"
+}

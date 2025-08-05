@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "8b2de47a-bd3a-43c4-92be-c0bc87de3259",
+  "name": "25tagz/silph_worker",
+  "symbol": "sprite_25tagz_silph_worker",
+  "states": [
+    {
+      "id": "78b23d84-6feb-4ec7-9b4f-eea7546a5859",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "d4c46621-a785-4ea5-ae83-7e4c613cc681",
+          "frames": [
+            {
+              "id": "a31b62ea-5dbd-484d-bfaf-3316328e9d5a",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "6f7cc1e4-6a9b-4f6e-a0ac-515de0cf5f6b",
+          "frames": [
+            {
+              "id": "702bb496-31d0-4d6f-ab6c-a5c1d87d3e9c",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "ec23bb2f-987f-43de-935a-7d4234e84bc6",
+          "frames": [
+            {
+              "id": "ef455768-2bed-4cc6-9922-9e57be4d0592",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "05a2a6db-62db-4b70-ac28-dd16e835e089",
+          "frames": [
+            {
+              "id": "39ec9c48-e3d8-4f23-9614-09645594bfa0",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "916bc506-4ba2-4e33-9f2c-1a08433c5c86",
+          "frames": [
+            {
+              "id": "617f07f4-9cbc-4ca1-91db-a219e728124e",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "4a884e67-9407-4ddb-91ed-024971d0eca8",
+          "frames": [
+            {
+              "id": "60d95a4a-bccd-45ee-93ea-3cf5f35313e5",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "6c4fb6fc-0b70-4489-84b6-5d3e06c05a9b",
+          "frames": [
+            {
+              "id": "5d344fee-0f47-4ebf-8c42-4550fa4a2087",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "038b49a3-566c-4a41-88e2-21dd613b7722",
+          "frames": [
+            {
+              "id": "ba12d3fa-47bd-4958-ac1f-5821cac836e4",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "25tagz/silph_worker.png",
+  "width": 16,
+  "height": 48,
+  "checksum": "cef3a5076eae4a39fe97d8ccf8eea5c02d392fee"
+}

@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "51c63882-65f4-4b7e-99fb-7f25947cd2ad",
+  "name": "WFU_b12",
+  "symbol": "sprite_wfu_b12",
+  "states": [
+    {
+      "id": "e69f645c-0632-49b3-a2f6-0fcd023ae93f",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "41b70cae-30cc-4d22-9b1e-3cf9779aeec2",
+          "frames": [
+            {
+              "id": "408e2961-1330-4220-bc2d-f6b5a82d5742",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "8c70368a-4a49-4fac-8dae-0eefa6d6902a",
+          "frames": [
+            {
+              "id": "32caff6f-e579-4819-aef7-9409e0f60f29",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "25d6661d-eea5-4b25-85b2-ee9056d2b466",
+          "frames": [
+            {
+              "id": "a9ff4830-6dac-4737-a0c2-c6b2af61e9cb",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "ed79f440-3880-41c2-a1f5-3741ecd665f5",
+          "frames": [
+            {
+              "id": "40d0b06d-b022-476b-b9bd-0e732430e9f1",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "6c502fa5-f791-4764-a7be-6a2200fe1a78",
+          "frames": [
+            {
+              "id": "2ce5f2bb-7c5c-41dd-89ec-16c1b484efda",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "1b3560bc-a3d8-430c-b3d0-c596296709f1",
+          "frames": [
+            {
+              "id": "91d5e45e-dcfb-4bc2-b988-673d82aaf018",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "5bc99692-fb44-433a-a976-bf3b414dad70",
+          "frames": [
+            {
+              "id": "1379a600-f954-4745-93d5-2e0db5baae01",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "f0dd3319-ed20-4554-9b3e-9f604d3ef4c4",
+          "frames": [
+            {
+              "id": "20f06043-3f85-4487-9b5f-038235a5df06",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "WFU_b12.png",
+  "width": 80,
+  "height": 32,
+  "checksum": "cad562545bd29a80fe98e58833c89e427abf42a5"
+}

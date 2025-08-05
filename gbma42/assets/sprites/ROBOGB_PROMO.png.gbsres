@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "52b4f8fd-82e6-4546-9f04-2a3898cf9d48",
+  "name": "ROBOGB_PROMO",
+  "symbol": "sprite_robogb_promo",
+  "states": [
+    {
+      "id": "b0f35a21-3e43-4026-ae55-8e18db7e0530",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "ff1f1a06-3a1f-4dfc-9244-eac70b273635",
+          "frames": [
+            {
+              "id": "afbfacc5-3e91-4e95-802c-a35774ea6931",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "704302ae-d85d-404a-b746-9fe6b0611681",
+          "frames": [
+            {
+              "id": "f3a371c9-a853-4cf3-b683-db43247dbef4",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "146d6420-7c80-45a0-9849-91fedd5f8974",
+          "frames": [
+            {
+              "id": "75cb3015-626b-49da-9231-42b8d226bd7b",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "6032b009-c811-48a4-9238-244ceb6cd0e1",
+          "frames": [
+            {
+              "id": "7f3eafda-03fd-4d82-972f-ad5eb5d92093",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "4f29c44a-54d0-450a-8e4f-cfe8e6438101",
+          "frames": [
+            {
+              "id": "d6527014-2871-4430-ae36-37a6d49c87ae",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "3e724f82-c67f-4db9-b8c0-babea9ad4b20",
+          "frames": [
+            {
+              "id": "79ed1ff4-7023-4a6d-a323-d3e87e99e87f",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "1b13a912-c898-4f99-9920-eba9f825806a",
+          "frames": [
+            {
+              "id": "37d886dc-37ed-4940-94ca-5fd31595a730",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "3efe9696-14ff-48c5-be3a-8792ce39de27",
+          "frames": [
+            {
+              "id": "8caab621-7410-4019-b71e-bf5313b1e9e2",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "ROBOGB_PROMO.png",
+  "width": 160,
+  "height": 32,
+  "checksum": "791636653943828a50e5d77658d6cc2a4cd54ba3"
+}

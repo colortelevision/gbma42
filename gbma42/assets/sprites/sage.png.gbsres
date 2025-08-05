@@ -1,0 +1,127 @@
+{
+  "_resourceType": "sprite",
+  "id": "3505da7e-107b-4966-b5d7-1384bad82a09",
+  "name": "sage",
+  "symbol": "sprite_sage",
+  "states": [
+    {
+      "id": "6bcc941b-704a-411f-ab17-a5cf26788e26",
+      "name": "",
+      "animationType": "fixed",
+      "flipLeft": false,
+      "animations": [
+        {
+          "id": "f501b55a-cf54-432c-a679-5d88748334bf",
+          "frames": [
+            {
+              "id": "f6ce9e49-13a4-4245-ac48-bba49a8a1651",
+              "tiles": [
+                {
+                  "id": "a106db2a-8dd8-4125-ae6f-59ec39076402",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 0,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "4fdc4caa-3567-4023-bb37-7382652cd31d",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 8,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "3ab916bb-b9ca-4dff-9e5c-7fcb10ff139d",
+          "frames": [
+            {
+              "id": "4cd3305d-fd2b-42ce-ade0-88b4bbb52c96",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "a80718b0-fc56-464d-b711-67057c019e71",
+          "frames": [
+            {
+              "id": "83038e22-8d82-4fe7-9c00-46e04fed06e7",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "f30615df-1d13-47b0-89f3-9cdf6ec6dcec",
+          "frames": [
+            {
+              "id": "9dd42d2e-65f3-4625-a099-638ef4f2a3fe",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "6f1c60ae-1bfa-4d54-9599-065970857468",
+          "frames": [
+            {
+              "id": "957cc91c-9818-4a11-9ee4-642526b77d51",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "7a1f6067-62a6-4a76-8ef0-5808b064b0af",
+          "frames": [
+            {
+              "id": "b6b4e9fc-0349-44b0-b6e0-fdf2fac68879",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "a11827f1-cf32-47dd-b341-0cbec99128f1",
+          "frames": [
+            {
+              "id": "be6fda79-d8ca-4960-850d-6fa64c957541",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "69174ee2-6161-4f0d-8be4-81ad7a0f5e00",
+          "frames": [
+            {
+              "id": "1454706c-069b-482b-a72c-eadebe73b42d",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 2,
+  "canvasWidth": 16,
+  "canvasHeight": 16,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "sage.png",
+  "width": 16,
+  "height": 16,
+  "checksum": "0f0fec264c85a7572c4dc810b886ea4a2bf8a3f5"
+}

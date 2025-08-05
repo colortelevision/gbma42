@@ -1,0 +1,12 @@
+{
+  "_resourceType": "background",
+  "id": "daa1d12f-2652-49f5-937a-9118bacca522",
+  "name": "frame",
+  "symbol": "bg_frame",
+  "tileColors": "",
+  "filename": "frame.png",
+  "width": 3,
+  "height": 3,
+  "imageWidth": 24,
+  "imageHeight": 24
+}

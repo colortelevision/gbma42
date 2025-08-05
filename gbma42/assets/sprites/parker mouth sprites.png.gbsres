@@ -1,0 +1,181 @@
+{
+  "_resourceType": "sprite",
+  "id": "c99975b2-a561-4028-9199-a579ad825f16",
+  "name": "parker mouth sprites",
+  "symbol": "sprite_parker_mouth_sprites",
+  "states": [
+    {
+      "id": "2e2a163e-2868-4ea6-8c65-468ae7486f84",
+      "name": "",
+      "animationType": "multi",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "18769cfd-dfde-48c7-a095-0880fdb2c026",
+          "frames": [
+            {
+              "id": "59cec380-64b0-4484-b9e5-94affad635aa",
+              "tiles": [
+                {
+                  "id": "531e0ee1-c1b7-40d5-8cda-0c99d1ee452c",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 32,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "9fd3ad46-4cef-42d0-8323-2accba48a6eb",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 40,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "1dd30a10-f0d5-484c-a22f-214b99bb38ce",
+          "frames": [
+            {
+              "id": "6d38cdf2-3baf-4c2b-9cb8-8e1366957e61",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "7d5bc140-32ce-42f1-9647-86c7d79b444d",
+          "frames": [
+            {
+              "id": "2d65ae3b-d0ee-4ac5-b29b-11c3dbaeb15c",
+              "tiles": [
+                {
+                  "id": "62b0c3f7-0648-49c7-a161-9a72ea99b366",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 16,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "270e249f-7ab4-4050-92e7-3865573db7e6",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 24,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "5d82dfcb-f5d4-4fb1-8a33-c560f75c4431",
+          "frames": [
+            {
+              "id": "e6dc4ec0-7095-4728-950e-6c1393ca7178",
+              "tiles": [
+                {
+                  "id": "efc4373e-8d04-43c4-b412-77a7cc42ac2c",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 0,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "15b8d001-9bca-4260-8b7c-25db019557c3",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 8,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "4ec63ef2-167d-459b-abd1-373e4e3abf4f",
+          "frames": [
+            {
+              "id": "be7ad3d3-8dba-49e9-ac3d-756373895cf5",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "0456a9b5-5ea1-4430-bb3d-fa6edd6741e9",
+          "frames": [
+            {
+              "id": "277e67a9-1e94-4d19-bf94-1df277c9139e",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "61f4a76a-0347-4dd7-85a3-8b9e1ac1a04d",
+          "frames": [
+            {
+              "id": "69a6d491-b1c9-4d2e-8816-c313e84a44ec",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "9bfc0313-e1d8-4090-b1aa-398553171788",
+          "frames": [
+            {
+              "id": "5d00e512-3cc7-4898-a975-b7f99ea35997",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 6,
+  "canvasWidth": 16,
+  "canvasHeight": 16,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "parker mouth sprites.png",
+  "width": 48,
+  "height": 16,
+  "checksum": "f79567f751e20041e6fec8e1254f9af899f4873f"
+}

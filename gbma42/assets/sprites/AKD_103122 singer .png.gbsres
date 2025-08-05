@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "5306184b-e131-437f-9378-2b96790b7234",
+  "name": "AKD_103122 singer ",
+  "symbol": "sprite_akd_103122_singer_",
+  "states": [
+    {
+      "id": "482583e5-140b-4d98-9e17-771753878a36",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "46f4eec4-a48c-444c-a57f-d5e9656d5051",
+          "frames": [
+            {
+              "id": "d327756b-4d9b-4c59-b49c-dab69eebf1c1",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "131abb5d-4620-4b36-9bb9-26799f4f0b9f",
+          "frames": [
+            {
+              "id": "cbb8f4f7-7de2-46c3-9b3e-90496fa5261a",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "beba4c26-d081-4ab0-9060-5d6efb633e67",
+          "frames": [
+            {
+              "id": "65e25468-9914-4c3c-9693-122682100437",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "50ff84c7-0aab-48b1-966d-5dc091b99958",
+          "frames": [
+            {
+              "id": "874cd3e5-75b4-440b-8499-bd5d9429a821",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "fdb38d68-7b77-4947-a710-2c2383619c91",
+          "frames": [
+            {
+              "id": "0e50a669-26e4-4464-aee0-b1b22542bbed",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "3ebf292c-364e-478a-815a-0727244b3581",
+          "frames": [
+            {
+              "id": "ad63b519-2ebe-47e4-bb88-99f14393f686",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "5b216c1d-016a-45f9-a0ba-336c4380f6d8",
+          "frames": [
+            {
+              "id": "aa46cf1e-bf4f-4e68-9719-409aff44dbcf",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "10823d63-4ac4-4b08-b9e7-976d956144a5",
+          "frames": [
+            {
+              "id": "4f55a35d-0da8-4c58-8557-908e7fa96b54",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "AKD_103122 singer .png",
+  "width": 36,
+  "height": 64,
+  "checksum": "dc719a5a00e8cb2492508fac235f15825c8de598"
+}

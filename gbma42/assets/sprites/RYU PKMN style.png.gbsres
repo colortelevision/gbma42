@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "d6163941-28c4-40b2-a5a5-b1bb88cb24ea",
+  "name": "RYU PKMN style",
+  "symbol": "sprite_ryu_pkmn_style",
+  "states": [
+    {
+      "id": "acdb7435-d7df-43f4-a88e-a86d704788ad",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "8c30cbb5-0a2f-43d2-92e6-ac32f2c49b2f",
+          "frames": [
+            {
+              "id": "145a9bd0-c91a-491d-9049-a07bc6e27329",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "34eb5b57-6db6-4ca1-a922-3a97da550cf8",
+          "frames": [
+            {
+              "id": "6f60dc40-d9c7-4ff1-b282-9394caaab662",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "9383c330-b439-462a-ba6b-ab780a4d9699",
+          "frames": [
+            {
+              "id": "63be413f-7b3e-432f-bb5b-014748c605ee",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "910f8f3c-ce55-4870-bc0d-b367cb7d6d5f",
+          "frames": [
+            {
+              "id": "2d016c28-317a-4c25-84c3-268991366291",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "66a862df-1dbd-40dc-be2f-f603b0915f9c",
+          "frames": [
+            {
+              "id": "e947de6a-fa3d-45f6-9c88-f5e57f916f7e",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "23217271-be3a-45f2-b848-7e1c0bf32226",
+          "frames": [
+            {
+              "id": "63572304-9da8-473c-a3e4-24be6e4c1d70",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "01dcc35d-5eac-4d6a-96b8-9f2480cb5590",
+          "frames": [
+            {
+              "id": "6ba8e5a8-75b1-40a4-b5d6-4aa20abb2525",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "415f4402-fa8f-4bbf-be14-04e86bb8b959",
+          "frames": [
+            {
+              "id": "ee1197dc-c287-4588-aa75-cbffaf1d79b9",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "RYU PKMN style.png",
+  "width": 43,
+  "height": 56,
+  "checksum": "c5b0fd145c0b20b51e2bd624327cdbb564d7c100"
+}

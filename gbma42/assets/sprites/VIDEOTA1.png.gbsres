@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "d4513dde-4843-4022-83a4-139278040888",
+  "name": "VIDEOTA1",
+  "symbol": "sprite_videota1",
+  "states": [
+    {
+      "id": "b78ea11e-a7f0-401a-8dea-9cc49886d4c8",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "c2dedaeb-3ff0-412e-88f7-46d4dddc1433",
+          "frames": [
+            {
+              "id": "097509f0-d658-47d5-b23a-62ee2be84936",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "36e74ad3-3db1-4d1a-842d-07273a5c4f87",
+          "frames": [
+            {
+              "id": "b720a888-9ace-4c4e-8ead-c00198e8b48f",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "f83fa39e-a4df-41fa-b1b4-38885202b774",
+          "frames": [
+            {
+              "id": "557247cd-b792-4d64-a3fb-a2be220942ed",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "43861411-e5f8-4dcd-830c-8c6b258971be",
+          "frames": [
+            {
+              "id": "04329264-b5c0-4c85-ae94-7bd9ef8ed2a0",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "6929ee70-77ee-4b87-8a55-40e3b540bff7",
+          "frames": [
+            {
+              "id": "0e8f2755-6008-4bb6-b106-bc249b732515",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "11adff6b-eb1a-4e12-8da3-5ea25bc96b7e",
+          "frames": [
+            {
+              "id": "59ebc7ad-3849-4518-af97-4456d5e21164",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "c3b82f43-60d4-4119-a845-2f71e9d01cfe",
+          "frames": [
+            {
+              "id": "4d312aa1-b11f-4fb0-86c2-c5456caaf17f",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "737268ec-1e8b-40f9-83fc-e10a2d09fd79",
+          "frames": [
+            {
+              "id": "0e8190fc-41f3-4af8-8030-c9ffa420665e",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "VIDEOTA1.png",
+  "width": 180,
+  "height": 180,
+  "checksum": "62d29146e44ef1eacac3fa950a27d0a2d68fd38f"
+}

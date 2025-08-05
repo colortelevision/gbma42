@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "4cb5b42c-d378-430b-ad68-8d2609faf152",
+  "name": "UNT_CONNER_PLATFORMER",
+  "symbol": "sprite_unt_conner_platforme_0",
+  "states": [
+    {
+      "id": "5c5e6358-ea7c-4d95-8cce-9bc1b59744e0",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "978e63c0-1c9f-424e-b37d-08a0b8224c52",
+          "frames": [
+            {
+              "id": "75917710-55a1-4a5f-8911-ad02cc340bbf",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "1805a33c-8a98-4b69-900c-423c142c3b61",
+          "frames": [
+            {
+              "id": "63128ac9-d5cf-4be5-830c-a6818731b977",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "43a03713-8a5b-464d-afe2-4e6d1bf775d2",
+          "frames": [
+            {
+              "id": "58ce74ee-b63a-4d15-8f3f-5847d5780cef",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "69e3a7f8-a8d9-40ff-988c-ffede813719a",
+          "frames": [
+            {
+              "id": "151e5c49-99ae-4de3-83da-dc6d19e7300a",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "5a01a13e-e118-4b8e-a296-a4032edcdb72",
+          "frames": [
+            {
+              "id": "5dad8c07-c4e0-4a8d-85e6-13ae97164135",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "ba7586f2-cada-4065-8fff-a580e47173d1",
+          "frames": [
+            {
+              "id": "248f6fda-8c95-40ed-a483-61af619e2ee2",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "f4abd6cf-9ba3-405b-b999-71113cb8447a",
+          "frames": [
+            {
+              "id": "b9eeb1aa-8485-4148-8ca0-449921ce8f2a",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "9406c1dc-1503-4dc9-ad60-4cdb591dc383",
+          "frames": [
+            {
+              "id": "0c5c0ddb-0867-46e1-972b-3f68f658d56c",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "UNT_CONNER_PLATFORMER.png",
+  "width": 88,
+  "height": 160,
+  "checksum": "d7cb10df6575a126dfae118b3d52318534742be2"
+}

@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "b8f1c6df-557f-4a91-af39-386524f9ee7d",
+  "name": "UNT_CTV_1",
+  "symbol": "sprite_unt_ctv_1",
+  "states": [
+    {
+      "id": "207ebeb7-0e4f-479d-8a4f-b97b36b86832",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "8f5c1581-37d8-46f4-adae-03b8bb69b996",
+          "frames": [
+            {
+              "id": "e2add3ef-65be-4bed-ad6a-9332e7814607",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "17dc0492-eab4-478c-a6ee-b66d7ceba12f",
+          "frames": [
+            {
+              "id": "e90b01b3-d4c5-40e5-add3-20ce45ba72c2",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "0760be48-f2ae-4d59-8851-fbfeebcd0f05",
+          "frames": [
+            {
+              "id": "ece3f501-c587-496c-af63-fe384564a003",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "3fc7e994-ac37-4f2e-a3ed-e29d4fe3c98a",
+          "frames": [
+            {
+              "id": "4798db9c-6e24-4385-afc6-8d16a225cb91",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "71ddfea9-e17e-4eed-9ddf-1a8fbf935679",
+          "frames": [
+            {
+              "id": "97395186-39de-41c8-8bee-eb96374ac69c",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "09e31ec1-19ec-44ed-bc16-c4d7d136f559",
+          "frames": [
+            {
+              "id": "0c6a3d77-4359-48a7-a784-412ba887b84f",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "94107513-df96-4f72-8929-5800aaf96c52",
+          "frames": [
+            {
+              "id": "10e0fec3-71d4-492d-85fb-66a02abe95bf",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "c8512a43-15f7-4c16-99f0-bedb1a65e395",
+          "frames": [
+            {
+              "id": "d60b9f9b-29d7-44f6-88d6-b5144d6eada3",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "UNT_CTV_1.png",
+  "width": 16,
+  "height": 32,
+  "checksum": "0cd48fd34825c73d14adc19cb93ffc7c181b25a6"
+}

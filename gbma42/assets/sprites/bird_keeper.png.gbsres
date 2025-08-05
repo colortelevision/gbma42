@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "0bfcdf80-c3e0-4a47-a791-b653040c607a",
+  "name": "bird_keeper",
+  "symbol": "sprite_bird_keeper",
+  "states": [
+    {
+      "id": "71cecbb2-0382-4193-9cbb-75bd32172ce3",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "d01e7868-ffe7-44d4-a6cd-db77f0d3b4cc",
+          "frames": [
+            {
+              "id": "a00dc338-28d2-4290-9274-e66434c90df0",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "b2baf363-cb3b-4975-838b-7ae1bd24fcb4",
+          "frames": [
+            {
+              "id": "2694c0b3-aa3f-4f7c-b33c-ce500068f7c8",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "0e9e9345-79da-4b38-be73-cdbfff229e53",
+          "frames": [
+            {
+              "id": "32ac8a65-3456-40f1-8a44-58c128fa2315",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "6bb0e198-b526-43c8-b28e-bce2fa670023",
+          "frames": [
+            {
+              "id": "f7e5a22d-e76a-4bdb-a229-82b6fe29883e",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "5accafdb-1629-45a2-af81-6ddf8a5e6932",
+          "frames": [
+            {
+              "id": "5afbedea-c613-4c56-9062-4f4822495ada",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "9fa8475b-0e34-46c3-93e0-28f560aa18c1",
+          "frames": [
+            {
+              "id": "d198ef61-3556-4483-8760-32ad4fbeb612",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "b98c5bef-32e9-437e-8c51-c99ea2584418",
+          "frames": [
+            {
+              "id": "e793fc39-60cc-4952-a9fe-9aef928c41c2",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "4ad7fb3e-cdf4-4ba9-8446-9c2db5c66e3e",
+          "frames": [
+            {
+              "id": "ed6f5e97-83e1-4b03-8ec6-aa63cdf1ee3a",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "bird_keeper.png",
+  "width": 16,
+  "height": 96,
+  "checksum": "9dbd34e26a3d68ed98ac1b5e5cc686b1062c3fc4"
+}

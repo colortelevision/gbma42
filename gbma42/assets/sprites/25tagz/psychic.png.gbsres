@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "16a73c11-98f9-4977-8387-a471a0d2b58b",
+  "name": "25tagz/psychic",
+  "symbol": "sprite_25tagz_psychic",
+  "states": [
+    {
+      "id": "8ca6ddd4-02fb-41cd-9d73-74e479784202",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "9acff49b-19cf-453c-88f9-8c2a02037fec",
+          "frames": [
+            {
+              "id": "b25e660f-ed59-4113-9f5b-e7137a5a375c",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "9bc24a21-52f5-41dd-9e2f-64230064e6a5",
+          "frames": [
+            {
+              "id": "61d7350a-f8c3-4373-857c-01556b6a1829",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "8e5da2ad-f7fe-474d-8be6-4f8cc8da6d9a",
+          "frames": [
+            {
+              "id": "0f99b8f0-8b49-4d6a-ba29-4388d9a5bce0",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "5276411c-d811-41b2-9a81-6a4ae51e4028",
+          "frames": [
+            {
+              "id": "e89e9351-4424-40ef-89c0-85c4e3681a2e",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "c5442cdf-1815-4f76-9056-49861d0a1a55",
+          "frames": [
+            {
+              "id": "0290d7b4-7306-4060-8a3d-1af2acda3351",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "9696b118-8111-472a-9627-7eff9c54ae7b",
+          "frames": [
+            {
+              "id": "b263cfa2-b48a-4371-bce2-c2273b9f4861",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "2d567acd-b8c8-4132-8202-5c5be1822149",
+          "frames": [
+            {
+              "id": "00d0d32e-98d8-4e16-8412-1e29a9373e23",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "baa26bdc-72ac-44f7-a85e-73b974cc1f06",
+          "frames": [
+            {
+              "id": "6e6d5c30-b62b-4b3a-94cc-b95964b8f7c3",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "25tagz/psychic.png",
+  "width": 56,
+  "height": 56,
+  "checksum": "8641c2a1dcf3eaef1bc6a92b5e6162db376d52c3"
+}

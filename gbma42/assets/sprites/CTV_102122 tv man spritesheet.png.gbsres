@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "34dbac12-04e3-4593-94fb-cc3841bf2418",
+  "name": "CTV_102122 tv man spritesheet",
+  "symbol": "sprite_ctv_102122_tv_man_sp",
+  "states": [
+    {
+      "id": "5daf84ea-3ff6-49a8-9912-c3fc3685f5b5",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "d77b42d6-bfac-447e-a420-e74b4ca9bc63",
+          "frames": [
+            {
+              "id": "bbf9739e-5101-43f7-b02c-2bb07b402187",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "e1098996-2673-425b-8597-b75d6372b8fb",
+          "frames": [
+            {
+              "id": "73d01cc8-0064-4a25-a39d-26b3e915951a",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "a7a3d3e9-ad1a-48f2-b3a4-7b0e0fdcfb08",
+          "frames": [
+            {
+              "id": "aa2c6013-5649-4e5c-8d3a-c96b6179a7c9",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "7bce3344-a912-4ca0-b149-16fc261d0805",
+          "frames": [
+            {
+              "id": "53108eda-9225-4dad-aacb-b0e76eaf16de",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "b008b08e-e27f-44db-b1dc-f5fd7766e37d",
+          "frames": [
+            {
+              "id": "2714a2ec-78df-4944-8d01-e1d8b20a4ec1",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "00c5d347-48b6-423e-9170-24f6b6595ee7",
+          "frames": [
+            {
+              "id": "726e9f60-3ebf-4ea7-848b-486ecab4aa61",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "a703ec52-e5d3-46ac-a08a-ebc029e89a14",
+          "frames": [
+            {
+              "id": "84e99d97-de8c-44fd-b251-6ff6212044a5",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "51a025d7-f230-4c1b-8761-15e676f4d5db",
+          "frames": [
+            {
+              "id": "bb64ed61-dd80-40e7-b325-a7ede5d5d98e",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "CTV_102122 tv man spritesheet.png",
+  "width": 64,
+  "height": 64,
+  "checksum": "38b9ff2462ed36493da692ddb70587be0a6994c7"
+}

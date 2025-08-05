@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "501dadae-fe49-495b-819a-0d8fe19696ec",
+  "name": "241130-bitmapguest02",
+  "symbol": "sprite_241130_bitmapguest02",
+  "states": [
+    {
+      "id": "0eeb2da6-af81-4504-abf1-2461d86bbf40",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "d16a5e8c-61a0-4e1a-8d44-7074e13131ab",
+          "frames": [
+            {
+              "id": "ca31034d-ba67-4809-89f5-85763d314ecc",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "4e996e56-3309-4c72-91c4-21906b4886ff",
+          "frames": [
+            {
+              "id": "fdf9b2e8-3b2f-47d7-a3fb-700de61efce5",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "b1f9ef6a-857f-403d-b31a-f2fe379d3304",
+          "frames": [
+            {
+              "id": "a9c45910-f642-4670-94e3-3dd11238b402",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "c5b1d123-0799-46a8-93b0-fa5f43c41acd",
+          "frames": [
+            {
+              "id": "78e73276-3925-4232-a62d-46a451970d31",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "c7e2aec2-3a39-4cf2-8c81-f84ebfb5ca2f",
+          "frames": [
+            {
+              "id": "1f24e82f-ff0d-4ec4-9c05-51655c563bbf",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "c2afaac0-269a-48ab-aa7e-b5894db2802a",
+          "frames": [
+            {
+              "id": "9e3844ba-1372-4c36-8fa7-d0af83e40d53",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "6074372e-4913-4952-b2c2-fd989834084b",
+          "frames": [
+            {
+              "id": "f37a2995-e5bd-4a19-980c-a1916e2c44f3",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "d74ab84b-20a3-45a2-8a36-a6bdf3549a13",
+          "frames": [
+            {
+              "id": "181e2e7b-c133-4d15-af5e-5ea3fed54df2",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "241130-bitmapguest02.png",
+  "width": 64,
+  "height": 32,
+  "checksum": "32f5ae8a3a7fe75d4b22d386cfdada61a5576e7d"
+}

@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "7da48899-8072-458c-b596-7f2fc49594d7",
+  "name": "25tagz/swimmer",
+  "symbol": "sprite_25tagz_swimmer",
+  "states": [
+    {
+      "id": "c1662be6-01f5-4caf-8eb7-574d68038204",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "38f2a0f6-4977-4523-8efb-22f9f96b8801",
+          "frames": [
+            {
+              "id": "a2edf79a-ae0a-4a49-961e-8b32a92b3154",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "b43f5347-bd14-4973-8550-9a86bf87f692",
+          "frames": [
+            {
+              "id": "efd6cfa1-9ad5-4ef8-a0e2-f9efb4df9b4a",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "c862f64f-1159-4b4d-be45-5a0baf54c01c",
+          "frames": [
+            {
+              "id": "93a3972c-cb87-4203-87e3-69895d100d90",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "b4b6350a-68ae-44c5-bd05-86d6d53e9463",
+          "frames": [
+            {
+              "id": "310afef7-2725-4696-abdf-672a7fee6450",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "9b6d073e-d042-4513-a0c0-79363d18e76c",
+          "frames": [
+            {
+              "id": "53b9aa72-6fe3-4f1b-95ce-d3a9127cb473",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "b4960636-45b9-47de-8e0f-bb6839c01d46",
+          "frames": [
+            {
+              "id": "1039b3cd-a572-4f58-82b6-8e32b2dc2bc7",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "1f7833d4-1e6f-49c4-98df-c42179a79c9f",
+          "frames": [
+            {
+              "id": "dd223bd9-ddc1-428e-b539-c7f44c0e6070",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "a2bbae84-469f-4a79-9dc6-f15606403743",
+          "frames": [
+            {
+              "id": "272efe80-1499-480b-a9f5-0b88b44070c7",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "25tagz/swimmer.png",
+  "width": 16,
+  "height": 96,
+  "checksum": "0af2351ac433e86c40de149df934ea4ae8ee3f9c"
+}

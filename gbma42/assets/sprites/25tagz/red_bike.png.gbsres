@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "91632c23-b697-4864-b3a6-c133cce1392a",
+  "name": "25tagz/red_bike",
+  "symbol": "sprite_25tagz_red_bike",
+  "states": [
+    {
+      "id": "86bebb6c-214c-480f-b2d1-2eb62a0cb713",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "6072a716-fe11-48ea-b152-82afba1b1b51",
+          "frames": [
+            {
+              "id": "d97d4421-f9f7-4dba-a7c3-ea21512f4a56",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "da8f1b1f-2e76-4558-ba24-ae4b16627dbe",
+          "frames": [
+            {
+              "id": "fe0a5d4e-eb0c-4ca4-8497-e4892722eb78",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "ef1f0ba9-66fa-4b9a-9713-f3eed9d31156",
+          "frames": [
+            {
+              "id": "b2859be0-bbb1-471a-af01-f708fdf6d4fb",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "b32fcf97-6cc6-43c5-b782-af7d948aeafd",
+          "frames": [
+            {
+              "id": "0809e943-c895-486b-86d0-6af45e6d82c3",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "a6f98e8e-6f71-46a6-b1d2-f6197f2963fe",
+          "frames": [
+            {
+              "id": "bb4ed097-f094-44c2-824c-10f7032cbf99",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "f5b81b91-2785-4b95-9faf-bec1592065f9",
+          "frames": [
+            {
+              "id": "e61392d9-16d3-4c77-a6ab-7aa121bb8f87",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "81aac86f-0113-4844-9b57-52bfafc2344f",
+          "frames": [
+            {
+              "id": "766f23fa-aac7-43ec-b091-f6360d37e295",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "0a06412d-a1cd-4f7a-802c-1cfe21f3c2db",
+          "frames": [
+            {
+              "id": "5685ffaf-5e60-48da-8979-81694d495f21",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "25tagz/red_bike.png",
+  "width": 16,
+  "height": 96,
+  "checksum": "374db4e94247edbe67b32ffb081bf38d8eb8a643"
+}

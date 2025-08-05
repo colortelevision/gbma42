@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "dad42593-ccef-4126-a32d-fb34544dc706",
+  "name": "SD_110722 cricket",
+  "symbol": "sprite_sd_110722_cricket",
+  "states": [
+    {
+      "id": "53dbfc5d-c097-4b60-8b37-8b01e2922881",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "78a3f494-c5bb-4fb6-a698-c29453ab6069",
+          "frames": [
+            {
+              "id": "ce38c9e4-90a8-4546-b7f2-2645c4a5fc67",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "73f1e279-5e33-4fa2-a160-e6d97aa41ece",
+          "frames": [
+            {
+              "id": "633a7c83-31d7-445e-8e08-874cd703dda2",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "47a94be2-9663-45cc-b220-d88935253813",
+          "frames": [
+            {
+              "id": "ec1437fe-e651-4f02-8a86-a25e15b90073",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "7599288a-cab2-438a-a640-4c7a142c476a",
+          "frames": [
+            {
+              "id": "18116357-c719-4b37-a02c-50da738ee7c3",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "713fd30c-388f-4471-8668-1315ead51775",
+          "frames": [
+            {
+              "id": "fc5905d2-3481-4aba-9fea-365598db6fe3",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "d991803d-3724-4ff8-b38f-2a30ce31f104",
+          "frames": [
+            {
+              "id": "c9a05c17-896e-4522-83eb-2ca87b82e090",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "b2511636-5919-4e08-9053-fa01356a459e",
+          "frames": [
+            {
+              "id": "e3d2d62e-0b9e-4bf0-ac02-fa474e6b6476",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "018c8809-584a-4e00-bbcd-8d39c42ece88",
+          "frames": [
+            {
+              "id": "3da5d677-c37a-4bbc-a7d1-f22a5a4fd2b6",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "SD_110722 cricket.png",
+  "width": 85,
+  "height": 80,
+  "checksum": "3b3b0c64ae2bfae8059a5d0b69b1a8d283b367d6"
+}

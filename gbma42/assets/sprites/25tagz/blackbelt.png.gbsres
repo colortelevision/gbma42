@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "4b41b255-678e-4cec-8c0f-7def0fcb5195",
+  "name": "25tagz/blackbelt",
+  "symbol": "sprite_25tagz_blackbelt",
+  "states": [
+    {
+      "id": "b93cd287-5de3-4b26-9000-6af06e6aa0a0",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "939fda0c-cafc-4344-875a-7ac446a5bc9f",
+          "frames": [
+            {
+              "id": "9d089bf2-6d7b-494b-be6b-7e4a4aa4c0ba",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "aa10e1c5-5d04-41c8-9cf3-567dbcff55e8",
+          "frames": [
+            {
+              "id": "80f9c31e-706c-4e23-a16d-5efeed3739b5",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "ae04efb9-2904-4c27-a683-7ea76558673c",
+          "frames": [
+            {
+              "id": "9dcf85f6-036b-41b2-ab44-a5082f82b3bd",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "14634a1c-614e-4aef-88fa-aa2098a22f2b",
+          "frames": [
+            {
+              "id": "5b5d8d9e-3933-41c9-89fd-a0399a938cc9",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "fdb2b036-6125-453e-a6c3-ab8f79bcf57b",
+          "frames": [
+            {
+              "id": "6668e668-f5ed-4223-97eb-81d7a2c8fd88",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "b1c083d3-53a5-47f9-b4e6-76db8492d969",
+          "frames": [
+            {
+              "id": "20ce75c9-4123-4e04-a831-a7c9421f448e",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "d77c7ae9-1dd8-45bd-ab79-5a45a5b56cc2",
+          "frames": [
+            {
+              "id": "cc124421-5ebc-446d-b49d-83bdffc2cfdd",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "9566e683-c8a4-49fc-b07b-6248b1f6541e",
+          "frames": [
+            {
+              "id": "40f4228d-0bef-4013-8929-2a040bab1d55",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "25tagz/blackbelt.png",
+  "width": 56,
+  "height": 56,
+  "checksum": "99b400614628f2ff081c7ea837f3728aae954ce6"
+}

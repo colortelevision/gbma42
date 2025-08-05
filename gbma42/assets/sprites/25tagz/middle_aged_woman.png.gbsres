@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "7bd0fac1-5f21-4637-b52c-4a7095522c25",
+  "name": "25tagz/middle_aged_woman",
+  "symbol": "sprite_25tagz_middle_aged_w",
+  "states": [
+    {
+      "id": "d044d21a-a3b8-46d2-9eb2-2dc016e5f38d",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "cb9f3f0f-1369-4bf9-90c1-f2adf8cb3a5c",
+          "frames": [
+            {
+              "id": "8342d98c-7512-445a-b4b9-58b08ea89436",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "e74372cf-4b3f-4f05-b2f7-f72c37f61300",
+          "frames": [
+            {
+              "id": "dd6eba37-688d-483f-9a57-1e860fe550f6",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "6ad1d7cf-2b20-4568-a122-989626ec9313",
+          "frames": [
+            {
+              "id": "17b9ed4e-3f6a-459a-9b14-9f287d8084db",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "3a1cb368-e126-4c8f-83a1-32b77bb127d1",
+          "frames": [
+            {
+              "id": "ec7979c9-5994-48d2-bc50-d2509d4dca5d",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "612b57d1-38ae-4a1f-8be9-9aa0608d3405",
+          "frames": [
+            {
+              "id": "9caf2a2f-89f9-45e2-9011-c166de19a5a7",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "ded4fd28-2de7-42c3-a742-d4ac25327e09",
+          "frames": [
+            {
+              "id": "950857dd-7a33-4140-ac13-19072955f02e",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "154c87db-da34-4cc0-b443-83ea43b135e7",
+          "frames": [
+            {
+              "id": "1038fa82-099e-4124-9e5c-cf7d7427604c",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "52c06296-476b-42ef-980a-33595eb97001",
+          "frames": [
+            {
+              "id": "87532681-824d-4864-ac2f-638dca5c1257",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "25tagz/middle_aged_woman.png",
+  "width": 16,
+  "height": 96,
+  "checksum": "b7cd33afa4610a9531f32826cd2bbebd993b8de5"
+}

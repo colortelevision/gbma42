@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "7efd7cb7-028d-4c7e-9fdf-6703ab166b5e",
+  "name": "092222 8bit matt",
+  "symbol": "sprite_092222_8bit_matt",
+  "states": [
+    {
+      "id": "50e1ac15-e77b-4ef7-a998-d8de22a4e37b",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "e7eed69b-c0ee-4124-8691-2feeb0c7bce7",
+          "frames": [
+            {
+              "id": "e227b890-f100-4f4a-999a-d2ea983f97ab",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "784c33a0-9f67-46d2-8494-db268171d655",
+          "frames": [
+            {
+              "id": "5869b206-2cbd-4375-8350-31dcdde359a3",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "f4f1ab5b-4013-43fd-9f92-48ca96f9310c",
+          "frames": [
+            {
+              "id": "66d6cece-9ed9-419d-ae37-e9217ad802af",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "c0576fa8-cea5-4e2e-8127-78df2ff5d637",
+          "frames": [
+            {
+              "id": "b6e5469f-b3ba-4012-b1f4-0d0c48bd302e",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "0f553d99-a375-4406-9e83-0d83bab1e33d",
+          "frames": [
+            {
+              "id": "a5103f87-a468-49e3-8287-63c29a1f973e",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "eea9c892-095f-4ad8-a9aa-fe669339c955",
+          "frames": [
+            {
+              "id": "fbc09935-06fb-4ca3-a410-a17d3c59d0b6",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "795c1925-aca9-4372-8b9e-d657c62dc966",
+          "frames": [
+            {
+              "id": "6466fdf1-292a-4abe-abca-2113415412ce",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "5043e102-c57e-4b44-9cd9-11b6fe05e05f",
+          "frames": [
+            {
+              "id": "f63b270b-45ca-4d68-be84-53132cebd73d",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "092222 8bit matt.png",
+  "width": 612,
+  "height": 612,
+  "checksum": "2e8173ccd0f40bd25bb6dfd7cdc2fdd337150af4"
+}

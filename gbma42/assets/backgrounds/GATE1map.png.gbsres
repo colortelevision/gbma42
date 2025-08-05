@@ -1,0 +1,12 @@
+{
+  "_resourceType": "background",
+  "id": "6502e221-4f7c-47b9-a0cc-f42be9a8037f",
+  "name": "GATE1map",
+  "symbol": "bg_gate1map",
+  "tileColors": "",
+  "filename": "GATE1map.png",
+  "width": 20,
+  "height": 48,
+  "imageWidth": 160,
+  "imageHeight": 384
+}

@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "e0ece963-ad39-4ca8-bd87-f0208e0484ce",
+  "name": "Pixilart Sprite Sheet (1)",
+  "symbol": "sprite_pixilart_sprite_shee_0",
+  "states": [
+    {
+      "id": "14976fe3-cb95-48ec-9ce3-325f62fc0deb",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "baa83240-83fc-45ef-bcfc-b25dfdffca6f",
+          "frames": [
+            {
+              "id": "78725ba6-2fcc-4a89-8910-2fb5eaba0295",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "cedceb68-81eb-49bd-b4f2-af66c9249066",
+          "frames": [
+            {
+              "id": "fba9ecee-4015-4b2c-b494-9fca8e5d4630",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "430d72fc-8e86-4bfb-b0f0-66f030f25e26",
+          "frames": [
+            {
+              "id": "396800c7-d09b-4666-aa58-34f9ceef1fdf",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "2c04270b-3829-4ab4-8fb6-1f055c4cfb7f",
+          "frames": [
+            {
+              "id": "60e07d53-e607-4158-9400-2c04340a8388",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "ee136260-898b-44cf-9929-09c17ff63cbf",
+          "frames": [
+            {
+              "id": "42bd6909-57ed-416a-ac89-785050926d67",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "f9c4a090-ae28-46b8-a34e-7be98bcee083",
+          "frames": [
+            {
+              "id": "827ca6f1-2799-4805-bc16-0cf06f2b324f",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "8a48795e-6080-48b9-bd45-1a7c8bc71ce5",
+          "frames": [
+            {
+              "id": "0b786ec0-fbd8-42d2-8f8a-c03ff51d544e",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "a67aca5a-2053-4251-afd7-8d57b5b80dcd",
+          "frames": [
+            {
+              "id": "2944c0b1-60ff-4508-a713-4617d3c982f4",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "Pixilart Sprite Sheet (1).png",
+  "width": 11520,
+  "height": 320,
+  "checksum": "6b51e9641808d8bf1ba4f113bea10bc1fc00c9af"
+}

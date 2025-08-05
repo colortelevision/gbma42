@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "25b132c5-8f19-48fd-8c76-457965f2073d",
+  "name": "25tagz/pokemaniac",
+  "symbol": "sprite_25tagz_pokemaniac",
+  "states": [
+    {
+      "id": "a14a33b7-d9e9-4d50-b699-3e4fce0b494f",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "7e1ba516-6236-4ef2-938d-4483de7df3ca",
+          "frames": [
+            {
+              "id": "8cbdd1b9-964a-4f7f-9235-b2097eb2ae4b",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "9324fe6a-2f8d-49f8-af01-fd798e3ccaea",
+          "frames": [
+            {
+              "id": "ce4ec63a-862e-4e80-893d-c5f75200cb5e",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "6486c7d3-7248-42fe-b400-de193a7335dd",
+          "frames": [
+            {
+              "id": "d3881203-8805-4fe2-8e80-cf518aba97d2",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "f8d68a75-8671-49e1-920c-eed697a5ed98",
+          "frames": [
+            {
+              "id": "eab6ea0b-f44c-4ea0-989d-a04496ebc758",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "b69e7d84-42e8-4fcd-bc42-5c8dbe1e03a1",
+          "frames": [
+            {
+              "id": "af82c953-2f22-4015-b207-b20152ffdac4",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "0480be58-2422-41a0-af5c-d61bdbcea3a3",
+          "frames": [
+            {
+              "id": "6767c90f-da34-4bc1-a11d-cbc351c0a3ed",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "ecdca118-2b97-4a86-8cd5-4e5936fd82ae",
+          "frames": [
+            {
+              "id": "2f8fed28-41d3-4b48-891b-b72fbd73cc38",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "962f13ae-e8f2-44e5-9006-12c1814b0124",
+          "frames": [
+            {
+              "id": "7693ddee-8a5d-4bab-8d8d-e8bee7a074bf",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "25tagz/pokemaniac.png",
+  "width": 56,
+  "height": 56,
+  "checksum": "6a34ea1ea57f5fcbc0cc5e92da7204480a7d06ad"
+}

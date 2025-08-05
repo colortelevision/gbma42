@@ -1,0 +1,12 @@
+{
+  "_resourceType": "background",
+  "id": "fc041cc2-fd6b-4b53-9f1b-88560ba4758e",
+  "name": "djadventures",
+  "symbol": "bg_djadventures",
+  "tileColors": "",
+  "filename": "djadventures.png",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144
+}

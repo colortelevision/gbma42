@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "81d1e9ee-9fa1-40f2-9288-4c26d2862791",
+  "name": "ami dev",
+  "symbol": "sprite_ami_dev",
+  "states": [
+    {
+      "id": "fa15bcaa-d4c7-44a9-883b-38b9a6a42188",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "eab856cf-5762-4b4c-a12f-f0087f52cbe3",
+          "frames": [
+            {
+              "id": "de2576cc-aa04-4d10-b1ed-21e4d77847d3",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "ebec40c3-237d-4b78-8f2d-d650adf9ab31",
+          "frames": [
+            {
+              "id": "1e786fdd-9d95-4c6d-a939-9e08eef43439",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "310a0c8e-95cf-4584-874c-beba858194fc",
+          "frames": [
+            {
+              "id": "57cad31a-6ca1-4ab7-82b5-3fa25a0bce39",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "47cc6ec9-5539-4c7d-aa2c-57a97a47ce1c",
+          "frames": [
+            {
+              "id": "fd1f7faa-36b6-4fe3-8044-a4e2fe594da2",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "fef04efe-c926-46d2-9aad-1e9b529bb006",
+          "frames": [
+            {
+              "id": "d3b4295c-2d84-49c2-bbec-f84af600a2f9",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "4960bd21-280b-4958-a531-691724fc455e",
+          "frames": [
+            {
+              "id": "8ec092ad-1cb0-4c96-84fb-bfbc630cfe88",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "27f1a824-a6b9-486c-ad25-d06fe2a114d7",
+          "frames": [
+            {
+              "id": "12dd5c94-ccae-47ac-a7b9-c5e5a65417f9",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "f811af56-7768-49fd-9601-0a834092e104",
+          "frames": [
+            {
+              "id": "4e0c5eeb-794b-4350-a50d-a938b6bf1efb",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "ami dev.png",
+  "width": 29,
+  "height": 51,
+  "checksum": "ac0a393243e2713ebf466916db19aa8e673686e8"
+}

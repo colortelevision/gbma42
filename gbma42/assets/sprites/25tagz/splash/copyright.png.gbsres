@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "b31af379-e2fc-41bd-b386-d6d65f5f41f9",
+  "name": "25tagz/splash/copyright",
+  "symbol": "sprite_25tagz_splash_copyri",
+  "states": [
+    {
+      "id": "06af4506-5f06-4614-bdd5-09d308463111",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "e08245c6-383f-44e9-9c35-be03f222034c",
+          "frames": [
+            {
+              "id": "41bcf3c8-3bca-43c8-a05b-3c5cb7525a43",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "990de8fd-36f1-4ee1-8f98-317c67272f4f",
+          "frames": [
+            {
+              "id": "35005383-eeba-4f90-9c70-a1637fb701cd",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "318bfbe8-03c6-4979-9d90-7360f0f26ac2",
+          "frames": [
+            {
+              "id": "ccf0de06-e399-4c69-ac29-83f3804558c0",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "155145a4-916c-4e38-930d-867f813d862a",
+          "frames": [
+            {
+              "id": "e6569f1e-9f34-4235-8571-9d26a106f874",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "a35b7bb0-5502-4346-8fa1-0620217e0f5e",
+          "frames": [
+            {
+              "id": "6755edad-1a38-4f3d-baac-d1b24190b106",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "c5faea62-14d6-499a-9c77-3b03bc249f0b",
+          "frames": [
+            {
+              "id": "ede002e6-f29a-4444-98fa-cb6f8046bb6e",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "56649297-3469-4cc7-85b2-94eb2b10c788",
+          "frames": [
+            {
+              "id": "063e168e-551d-4f12-80ea-dccf7e7f90b5",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "5f090c88-71ef-42e5-a6fe-76870f5b2f5f",
+          "frames": [
+            {
+              "id": "3f5923ed-6b72-4dee-9e35-7f935cbc6cf1",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "25tagz/splash/copyright.png",
+  "width": 152,
+  "height": 8,
+  "checksum": "17f7f86c1fe0d03c3386f0cfc257fd1923863ed7"
+}

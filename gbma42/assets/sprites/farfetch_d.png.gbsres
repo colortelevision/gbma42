@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "eaa2928c-0d57-43a2-bc9f-b5fca34b979b",
+  "name": "farfetch_d",
+  "symbol": "sprite_farfetch_d",
+  "states": [
+    {
+      "id": "f86fc65d-dce3-43f4-b929-eb929f71a592",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "ce06488b-da0a-4b99-88fa-c7612fad896d",
+          "frames": [
+            {
+              "id": "d4839ed9-7a90-42b2-8a09-375432d8476d",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "af31345d-afb7-4abd-9e88-36c4af71a9d2",
+          "frames": [
+            {
+              "id": "23182324-02ca-4ed1-8802-09fed4143625",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "bf653047-2e46-4469-a8b7-ed3ec5b19274",
+          "frames": [
+            {
+              "id": "4ed891b6-590c-4e97-a542-dd40e41ca643",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "1304540a-3d31-4fd4-a9b1-2dce6a064e4e",
+          "frames": [
+            {
+              "id": "85083b34-1411-4a21-bbb3-f8c540cbc450",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "b4f3dea4-326f-48d2-b020-07ab2a64f7d3",
+          "frames": [
+            {
+              "id": "a315c511-91d5-4d8a-a030-2915ff317fb9",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "6039f6b9-af03-460b-bca9-e02dd743c3ef",
+          "frames": [
+            {
+              "id": "d617eec8-95c6-41f7-ba84-5c6786e9d6a9",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "57c7e0c5-af08-4b7a-b41c-077e7bbccad4",
+          "frames": [
+            {
+              "id": "75e63885-0944-49c5-9ab4-bed9da4d078c",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "eacddaba-a066-485d-b85c-376c313cfd95",
+          "frames": [
+            {
+              "id": "bb3b17e2-fe25-411f-b591-e8861633c8cf",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "farfetch_d.png",
+  "width": 16,
+  "height": 96,
+  "checksum": "29f1c539679782ba999a874dc1573e5dc1ec27cc"
+}

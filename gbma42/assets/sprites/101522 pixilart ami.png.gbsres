@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "e9ec24ac-a526-4ab1-abd7-65c3889da3d6",
+  "name": "101522 pixilart ami",
+  "symbol": "sprite_101522_pixilart_ami",
+  "states": [
+    {
+      "id": "536c216f-a530-4061-9ce1-a20078b81741",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "49d4dd41-d473-4304-8743-150152cbfc5c",
+          "frames": [
+            {
+              "id": "9aee8004-2de5-4c10-902b-cbb24594cef1",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "42029a82-c5b9-4a8f-9ac1-dec28420afb2",
+          "frames": [
+            {
+              "id": "03f7d870-448e-435b-a0d7-90977d838a4b",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "0e05a5cb-aa93-4ab3-8d6a-bf2803ade82b",
+          "frames": [
+            {
+              "id": "91f091c8-86aa-4d0d-a9b8-b83daf034479",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "524e21f0-c860-460a-8291-f6b0fa9d5b80",
+          "frames": [
+            {
+              "id": "48f08d4c-18e2-43c3-9df8-64b673b0aaed",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "6e6b866b-de83-4a92-8b9a-032caee6a024",
+          "frames": [
+            {
+              "id": "f89c5595-89b0-476e-94fe-7124febc785c",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "5b46bb5d-4302-48fa-83d7-d0a14b38efa8",
+          "frames": [
+            {
+              "id": "0e0e14e4-eaed-408a-8f69-7ba04fcf638b",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "1582ab88-226c-4fd0-aef7-dbd7fd562ab0",
+          "frames": [
+            {
+              "id": "7b0f6c2e-89fb-4f6b-b265-6ad1a1c63afb",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "b11127b1-fc48-4c05-bc24-a30b6767c087",
+          "frames": [
+            {
+              "id": "502d96b2-252c-4eba-b710-7176e06e41c7",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "101522 pixilart ami.png",
+  "width": 640,
+  "height": 640,
+  "checksum": "c89b501d535fe60b4dcf307602ae840c9e5ca769"
+}

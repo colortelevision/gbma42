@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "3e8c7710-d78b-4a03-8dac-08e73abc498a",
+  "name": "UNT_ami dev style",
+  "symbol": "sprite_unt_ami_dev_style",
+  "states": [
+    {
+      "id": "56cc5821-80f3-49a6-bf7a-325ee00e0e05",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "e938a312-7d4e-4ff2-8712-cd6c1556508b",
+          "frames": [
+            {
+              "id": "a22b5270-b4ae-4473-85ca-f036daa18fe4",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "7a5681ce-94bd-48fc-b66c-ca36debe33fa",
+          "frames": [
+            {
+              "id": "9e8c44b6-7135-4d04-a20b-69acd118702b",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "3f6fdfb1-a1c1-42b3-b8ca-635ad12a2273",
+          "frames": [
+            {
+              "id": "5128c041-32d6-4521-b359-9304c3592cfa",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "4d358e17-99b3-46ae-9a13-16c1e1b12837",
+          "frames": [
+            {
+              "id": "df7f79e4-f6f1-4feb-8697-249e147a8f66",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "f13c126f-c5b5-493f-a120-6501dd5b2b7a",
+          "frames": [
+            {
+              "id": "d87811e0-97b5-41e9-bb75-b889dc91255d",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "5fa8c5e7-4d8c-4610-81e5-962cb8b32ec2",
+          "frames": [
+            {
+              "id": "9c6f88eb-3bbf-4039-accd-ee05fc6d6c0b",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "ac1b2180-04ed-429f-93bc-cafae9d20087",
+          "frames": [
+            {
+              "id": "726fbcba-7b07-4f5b-9226-04ad4a38f027",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "410c6191-df06-49bf-ac72-29bdffa01a24",
+          "frames": [
+            {
+              "id": "396db458-7e95-455f-8b63-c7e0a11f4bf4",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "UNT_ami dev style.png",
+  "width": 32,
+  "height": 56,
+  "checksum": "41f7f364a2d2ee8163577a2f0813dd3de8d07d42"
+}

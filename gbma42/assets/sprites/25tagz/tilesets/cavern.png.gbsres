@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "16314dcd-c2b8-4bc2-b268-02391c7c0057",
+  "name": "25tagz/tilesets/cavern",
+  "symbol": "sprite_25tagz_tilesets_cave",
+  "states": [
+    {
+      "id": "a2688bfb-136a-4485-8c37-168463b0e5cb",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "fbfb7bb3-7b7f-40c4-9a27-1ae3853177c4",
+          "frames": [
+            {
+              "id": "89c9637e-5ea5-4566-b9c3-b53e0b973034",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "5b44dbe0-d3a5-4b35-a735-0e4e5e7bd6ac",
+          "frames": [
+            {
+              "id": "2677448a-0cec-4a1b-8295-1c3c5637ac26",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "44ed2ea8-30d9-47d5-a2ad-fa7fd369ab73",
+          "frames": [
+            {
+              "id": "9c070e61-f2e1-4aed-937b-07ed35dd0f6a",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "cd7fbfd8-66d9-47c0-bac6-5a053deb047a",
+          "frames": [
+            {
+              "id": "4c7fd7b5-11fa-4f79-a66b-5b6045978f40",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "1dccac48-4cbd-4aca-b2ba-d7bf98c72344",
+          "frames": [
+            {
+              "id": "07e49f4f-2d20-4fb6-b95c-09d690ed77e4",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "97e31c3a-1fe1-4edd-88ae-e4bc122640a0",
+          "frames": [
+            {
+              "id": "20b867c9-ebe9-4f6b-a6fa-6100757288cb",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "5104b31e-1a23-445a-b15e-c17691305c0d",
+          "frames": [
+            {
+              "id": "8b001fb4-f40a-4959-a6ed-366e288a9a39",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "8b911940-c89a-4459-a2bb-9f4254bacefb",
+          "frames": [
+            {
+              "id": "fba6acc8-7f95-4177-bfb0-9dfc247b8e0e",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "25tagz/tilesets/cavern.png",
+  "width": 128,
+  "height": 40,
+  "checksum": "1b879b59f272704af3c0757f7815af031830f7a7"
+}

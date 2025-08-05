@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "1e1d0b65-a5aa-43fd-9a42-36e294d14df9",
+  "name": "SHURIKEN",
+  "symbol": "sprite_shuriken",
+  "states": [
+    {
+      "id": "32a220b2-6985-4ef7-8b00-8037aa408b7f",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "d692a47f-265d-4302-9356-b79626c46d77",
+          "frames": [
+            {
+              "id": "398ae9c1-3f98-4f7f-8da3-e9d85a35e0ce",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "01317a75-eea4-48e6-995f-2dc9daa52f12",
+          "frames": [
+            {
+              "id": "1300131e-00eb-4e83-b047-c10686fa85c3",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "da6f1d3e-0df1-45e1-af90-bf3d2e7bf2f7",
+          "frames": [
+            {
+              "id": "1252e1e1-d9d9-443d-ac8c-4f834b2aa4f0",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "b9707a01-03fd-4c3a-9a19-d358ae8bce9f",
+          "frames": [
+            {
+              "id": "57d0e124-2f37-4ed6-9def-94dc73cb686e",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "8814e306-8207-4cc4-831c-b65e2b184754",
+          "frames": [
+            {
+              "id": "b39d2937-f168-47f4-9a5b-9172b92dac29",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "6620e9ba-1798-487c-8ad6-53b4b2e1ce59",
+          "frames": [
+            {
+              "id": "027524e8-952b-42fc-9a0e-8fe4f1c5c616",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "26e2a924-3bc2-44b5-a883-01b6135eeede",
+          "frames": [
+            {
+              "id": "8f54bfa8-8f76-4450-8736-124653a21a46",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "69ca48f1-88df-428a-b8b6-a1076506bb45",
+          "frames": [
+            {
+              "id": "0c6c15df-75f1-455b-8344-2876b2f6c8fe",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "SHURIKEN.png",
+  "width": 16,
+  "height": 32,
+  "checksum": "27fd654a3208426f9b46340a2c64adb70ae4dfcd"
+}

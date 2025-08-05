@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "394ad4b5-aba4-47a7-9929-9a6fd49cfb31",
+  "name": "DJdance",
+  "symbol": "sprite_djdance",
+  "states": [
+    {
+      "id": "02d5ce96-bf8a-44e4-a376-e7e9f9f707fb",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "aa735329-1d7d-46d9-aff5-e59f92c3e465",
+          "frames": [
+            {
+              "id": "a40b7012-6344-4281-b3b5-6e292f956909",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "aacdfef0-1cb4-4053-90ff-d43f7acb4da2",
+          "frames": [
+            {
+              "id": "3ebc52cd-d574-4aa9-9115-4f020ec329ab",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "82216f53-8e75-47c2-89c1-5f4d994af61e",
+          "frames": [
+            {
+              "id": "19050e2d-c703-4e1b-bb62-8be3d9acf63b",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "e0433156-4383-409d-aa63-68bfb7b657d0",
+          "frames": [
+            {
+              "id": "6532afaa-eb16-49e4-9d5b-27bf7daca491",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "7bc85168-0a0c-4acc-827e-2b9e4a4d4572",
+          "frames": [
+            {
+              "id": "a867b855-f4ab-4a08-a623-17d8ed4edcb4",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "0c7f550e-0684-4bb4-842b-95f16be57851",
+          "frames": [
+            {
+              "id": "db4204ae-692c-4edb-93e3-8d9a3d79fa81",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "20b492c0-d1bb-4fcf-bc6d-259c01bd076e",
+          "frames": [
+            {
+              "id": "08e3daff-8fe4-421a-b648-257c6fb2a5db",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "a0f84894-2799-4718-bc09-45802f0eabeb",
+          "frames": [
+            {
+              "id": "be5fcd5f-e281-4523-8b56-7f989d1526ef",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "DJdance.png",
+  "width": 96,
+  "height": 64,
+  "checksum": "007632b0b55170ab3bfb90182dc5cae510114cb5"
+}

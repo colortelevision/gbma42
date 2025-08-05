@@ -1,0 +1,12 @@
+{
+  "_resourceType": "background",
+  "id": "c300ab43-ed16-4220-a88a-891e43e3f051",
+  "name": "matt gameboy tile chk",
+  "symbol": "bg_matt_gameboy_tile_chk",
+  "tileColors": "",
+  "filename": "matt gameboy tile chk.png",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144
+}

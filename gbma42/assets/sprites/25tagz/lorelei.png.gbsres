@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "e6b8284b-5310-4e0d-ad3e-47ad9f8d51a5",
+  "name": "25tagz/lorelei",
+  "symbol": "sprite_25tagz_lorelei",
+  "states": [
+    {
+      "id": "7a4a06cb-f3fb-4e62-8026-7a15573633f8",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "75dfba08-c73a-49ff-a9c3-f6f7cff2fde0",
+          "frames": [
+            {
+              "id": "824967c2-93da-416e-b191-a08c02d50209",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "cf1ddbfd-6dc6-42c4-b2e2-b388bd1651d8",
+          "frames": [
+            {
+              "id": "04e1ac7c-b6ba-49bc-a9a7-ac9e0c120878",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "5708f2c0-c9af-4256-930c-c691957ab41b",
+          "frames": [
+            {
+              "id": "94c7203a-84ee-495c-93d9-bfde2d77ffb8",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "e03e4182-6446-4f5d-92eb-8d7c1bbb9696",
+          "frames": [
+            {
+              "id": "ed523717-1ac6-4be4-9f94-30d8fc19383a",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "503b7bac-c4e8-43d1-bff4-e722a6690813",
+          "frames": [
+            {
+              "id": "d61c7966-5535-4c93-999f-db292a2f639a",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "767bde4d-3104-40ee-88a7-4b6dbbe47d50",
+          "frames": [
+            {
+              "id": "a5d1f565-084f-4f2d-b5c9-91d3207c28d0",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "f69b7748-b408-4c2d-b7a2-aad354a546b9",
+          "frames": [
+            {
+              "id": "c95fac45-8036-4a0a-963e-4fde783e1b26",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "76f79ef7-b870-4026-86cb-c7349bd22138",
+          "frames": [
+            {
+              "id": "7122abbd-d482-41ff-aaf2-ac6e64fb0027",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "25tagz/lorelei.png",
+  "width": 16,
+  "height": 96,
+  "checksum": "27c824e18859ca1658413bb5256da19ba279c87e"
+}

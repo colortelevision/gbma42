@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "214696bf-09c8-4f36-8cfb-58b10856e8c7",
+  "name": "25tagz/tilesets/club",
+  "symbol": "sprite_25tagz_tilesets_club",
+  "states": [
+    {
+      "id": "709a47a3-c7b4-4707-89fd-870495c3ce3d",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "380d7755-3aa4-4cf5-abb1-ab8d5e3eab46",
+          "frames": [
+            {
+              "id": "b8e790be-d426-4e26-af52-55490c1d6e10",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "722ed1d0-bea7-4265-9b45-3fe75ace97de",
+          "frames": [
+            {
+              "id": "3719fa85-0b11-4d26-862f-bb2ded95a948",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "6af79143-b495-49d9-9a25-1b596cb4cfd3",
+          "frames": [
+            {
+              "id": "970a55eb-252f-4797-9ce3-4d6b49427560",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "2e6dc7d5-d9d1-46d4-83de-bde9199c76b4",
+          "frames": [
+            {
+              "id": "330f9bc4-b700-43bb-9283-9b611f341432",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "fdc36837-063b-436c-9a1a-ea43a08eecca",
+          "frames": [
+            {
+              "id": "8e2c8ace-a6a3-4844-bfe0-bfc81dce478c",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "71980a4c-a48e-4d8e-a442-f756b4d6a963",
+          "frames": [
+            {
+              "id": "9eea9a5b-df8f-4df0-8333-4755ff2f215d",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "2bffa4ed-f9f6-43c1-bd29-e78aa049ea99",
+          "frames": [
+            {
+              "id": "f85dccf6-c1dd-4e5b-b0b9-ed37b561b00c",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "117fc68b-067e-4992-8bb5-0384566cc079",
+          "frames": [
+            {
+              "id": "badc7f38-62ac-40f7-bc23-b63c1fc3fae6",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "25tagz/tilesets/club.png",
+  "width": 128,
+  "height": 40,
+  "checksum": "7dd30c67cf6c7abc34e9513f01a5a67736707411"
+}

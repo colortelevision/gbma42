@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "11668e59-fb9d-4478-8e3b-d8f0338d7139",
+  "name": "25tagz/splash/gamefreak_presents",
+  "symbol": "spritetagz_splash_gamefr_0",
+  "states": [
+    {
+      "id": "7b601b47-6fff-415e-b50c-24f144ae6951",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "43cfe81b-c612-4635-8c5f-405b34c76074",
+          "frames": [
+            {
+              "id": "a6e88460-d28e-402c-9e13-584847f8dc85",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "ee773001-092b-4bba-80cf-628d53137aec",
+          "frames": [
+            {
+              "id": "723be901-dcdb-4830-a2c7-125ad80fb1c6",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "530ad3c9-0ac0-4369-ad04-1cdf2df90b93",
+          "frames": [
+            {
+              "id": "57a3fb71-7263-45b8-95bb-1418e9b230e0",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "fb42a6d0-5f30-405c-bd82-e74158811de5",
+          "frames": [
+            {
+              "id": "d6cc0fec-e7cd-48d5-93da-09cb3bb23a18",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "a81dd97f-f26d-4145-9c88-7af05a51cd3e",
+          "frames": [
+            {
+              "id": "599bdb22-d5f0-427e-a210-b7e24c65e397",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "45b7c645-2360-41c3-b41e-150ce54436d9",
+          "frames": [
+            {
+              "id": "d7451a23-ed15-4bd9-8b32-fff172be4942",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "c306ff90-932f-4efe-b2e5-603d908d15f0",
+          "frames": [
+            {
+              "id": "8b63ddbb-98cd-4236-8861-af0c72e344ba",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "da04a493-392e-4898-ab9b-f2b7f48a9b91",
+          "frames": [
+            {
+              "id": "9959c6ba-719d-4b02-b7da-1e0a5958fcdb",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "25tagz/splash/gamefreak_presents.png",
+  "width": 104,
+  "height": 8,
+  "checksum": "77fdfaac9da97ca0f2acc82442a505bdbb570cdd"
+}

@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "3e3a373b-4d0a-44ba-8e81-72ed7e846fbc",
+  "name": "230311_CTV_YELLOW",
+  "symbol": "sprite_230311_ctv_yellow",
+  "states": [
+    {
+      "id": "b3fbc490-b9f1-4f39-88c3-5f9a9d8afdef",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "67e3a329-5448-4919-b589-cee5442202e6",
+          "frames": [
+            {
+              "id": "5da5f356-275e-445f-a4d7-6ec418c6c0dc",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "d5ea508d-3763-44ab-b87d-12c42d040763",
+          "frames": [
+            {
+              "id": "0cb10242-2390-4608-94ae-ee84cd165c91",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "1109abf0-d6ea-4283-99fd-246976cdc466",
+          "frames": [
+            {
+              "id": "8320d2fc-b4a1-4810-91ac-616fec95dc6c",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "51b07c62-5d32-4df1-aa01-b21b693e45df",
+          "frames": [
+            {
+              "id": "549b71f5-6d7f-4125-8a8a-cd7274e51978",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "e0871b36-9f8d-49f0-ac8f-89086cd145a8",
+          "frames": [
+            {
+              "id": "81499249-75e0-45d3-a483-2658bdf0eaa6",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "8193def6-ad03-4c95-beb5-f87f3174eb34",
+          "frames": [
+            {
+              "id": "c1a03610-0377-404d-8c7e-7ad675d70cb5",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "42a33f1a-17b7-4430-9e79-d41cbbe31063",
+          "frames": [
+            {
+              "id": "4f8f350b-31ca-4229-bb28-8963cf28a66d",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "ab8ccba8-92fc-4a42-a133-a00765dc3cab",
+          "frames": [
+            {
+              "id": "66a5f2df-eaad-4e03-a6c0-2056b40dfc3d",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "230311_CTV_YELLOW.png",
+  "width": 16,
+  "height": 96,
+  "checksum": "8671c02a7b82c51d2857ec4b73cf82abcf8fee6b"
+}

@@ -1,0 +1,12 @@
+{
+  "_resourceType": "background",
+  "id": "b9b5b0cc-8e08-4e17-8725-7c6e46eba140",
+  "name": "babylon-doormap",
+  "symbol": "bg_babylon_doormap",
+  "tileColors": "",
+  "filename": "babylon-doormap.png",
+  "width": 64,
+  "height": 18,
+  "imageWidth": 512,
+  "imageHeight": 144
+}

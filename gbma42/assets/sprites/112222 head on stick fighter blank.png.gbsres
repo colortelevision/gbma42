@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "a58a01a3-687d-4c60-b78e-4b887ceee524",
+  "name": "112222 head on stick fighter blank",
+  "symbol": "sprite_112222_head_on_stick",
+  "states": [
+    {
+      "id": "c8821710-91e6-462d-8602-c68d86eb3e00",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "95c8b144-416f-46b4-8e2d-033813dd40ba",
+          "frames": [
+            {
+              "id": "5cfcc978-5a3f-44da-9f11-2263ea0c07d1",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "94078a93-6d5c-4d49-8a86-4cf51fc39bf4",
+          "frames": [
+            {
+              "id": "4eb6d839-e0a0-483b-a663-014b47971512",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "925b46b7-d77c-4def-ab8c-a49c6ec18513",
+          "frames": [
+            {
+              "id": "e835b328-7ed8-462c-b847-7f243cf811b8",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "0779523a-e9c9-43c4-8444-5094850ebe99",
+          "frames": [
+            {
+              "id": "9cc4a03e-5e44-44db-a8ad-bb07d921a460",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "23083334-e7c8-403e-bbcd-5166028ed079",
+          "frames": [
+            {
+              "id": "3a4ebb8e-e6d6-40b6-a81e-ab4362e6361a",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "360719e6-3f9e-433b-a1f4-df6a19361107",
+          "frames": [
+            {
+              "id": "1ca1e9e6-8133-4114-8349-acdc5c9a15ed",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "de9d7076-2990-4bc0-b932-afb0026a3acf",
+          "frames": [
+            {
+              "id": "741c5f9a-34db-4933-a930-0f41c55ff474",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "d058d71c-4422-44fd-95ef-9df0a225d703",
+          "frames": [
+            {
+              "id": "43a1bcbf-dda6-4307-9187-ed758db30d90",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "112222 head on stick fighter blank.png",
+  "width": 32,
+  "height": 32,
+  "checksum": "4b7533d845b992bb58cbf26ae77ba19c4213f590"
+}

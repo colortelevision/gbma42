@@ -1,0 +1,12 @@
+{
+  "_resourceType": "background",
+  "id": "6a6a6d1a-a852-4a0e-bd20-f53adfc0e197",
+  "name": "PrinceOfPersia(GBC)-Level13",
+  "symbol": "bg_princeofpersia_gbc_level",
+  "tileColors": "",
+  "filename": "PrinceOfPersia(GBC)-Level13.png",
+  "width": 120,
+  "height": 15,
+  "imageWidth": 960,
+  "imageHeight": 125
+}

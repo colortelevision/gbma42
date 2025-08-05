@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "20bf6e03-2e84-4eb1-bbe0-06b6c4ad5748",
+  "name": "25tagz/cooltrainer_f",
+  "symbol": "sprite_25tagz_cooltrainer_f",
+  "states": [
+    {
+      "id": "29b6fe12-ea01-467d-82d3-9f9c56bf0e39",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "9e5545dc-c9fa-46e2-b04e-62fd75920e17",
+          "frames": [
+            {
+              "id": "e9badf8c-1ac3-4948-b727-4e7b82ea85ae",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "ab497a24-beac-4df1-941d-c268ceb3a248",
+          "frames": [
+            {
+              "id": "8aae6698-dd88-4b14-9a12-b475c75592a9",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "5ef6910b-2ef4-436a-a070-9c978f31c182",
+          "frames": [
+            {
+              "id": "6bc71dab-4265-4269-9868-82f1f4a26c02",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "743346f7-ed3c-40a8-bd70-b6f733df4010",
+          "frames": [
+            {
+              "id": "610ad685-2c44-4d0e-80a0-cd768ec9475d",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "68908934-0780-416d-9ca0-55d79a07ccea",
+          "frames": [
+            {
+              "id": "5e142312-18a3-4054-b60d-1d16a9e4d87d",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "ab894ec5-e5cf-4361-8cc4-4dd2ecb4f409",
+          "frames": [
+            {
+              "id": "b7b0eacf-65f8-4a35-981f-5e69e9df7f82",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "f44ddd83-00e1-4b53-9c84-43a30bd8abc6",
+          "frames": [
+            {
+              "id": "fa87c1a4-0145-4376-9d85-ea8120a202ef",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "a99367e0-45f2-435e-8905-6f5e3ca2c874",
+          "frames": [
+            {
+              "id": "83e6e0d8-0613-4e85-ac53-e894809f506c",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "25tagz/cooltrainer_f.png",
+  "width": 16,
+  "height": 96,
+  "checksum": "186c6540fe8d1bcc4cb92e80c455050a4605673e"
+}

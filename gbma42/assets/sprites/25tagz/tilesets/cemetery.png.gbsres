@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "d7f4ca16-9942-46e0-9d49-6a4f67c0d2c4",
+  "name": "25tagz/tilesets/cemetery",
+  "symbol": "sprite_25tagz_tilesets_ceme",
+  "states": [
+    {
+      "id": "590f7754-a4c1-4c10-ab4a-e36904021ced",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "3e80f021-63fe-4409-9893-abd6298428ec",
+          "frames": [
+            {
+              "id": "84a44f1c-2376-4bc8-9f7f-2722aeb08346",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "fa40b8c3-90b0-429b-8a55-dadb40e4903a",
+          "frames": [
+            {
+              "id": "dfb4ce90-b5e9-4010-86d5-64e3fe272147",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "4c6935ee-bea6-4a43-8a99-57b1218e53c3",
+          "frames": [
+            {
+              "id": "ca607afb-ca3a-4e92-a67e-f3765eb36286",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "90308df2-9b64-4883-aed6-d3fd6184f6c8",
+          "frames": [
+            {
+              "id": "c5a3772b-7daa-4729-b57b-f6ff8714f562",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "261c8453-0997-4ae6-bd7b-7ccbaae3c85d",
+          "frames": [
+            {
+              "id": "18913a48-993b-4bdb-87d0-a91764e239a6",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "abd3389b-48bb-4543-9115-b095a27998ce",
+          "frames": [
+            {
+              "id": "92838345-9b54-4f00-8d37-c6bc1f8438ad",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "e6927953-379f-464c-9e9c-c61d722e3c3d",
+          "frames": [
+            {
+              "id": "3bbb83f5-e20a-429d-8842-e8241bee2ebf",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "cc9b6208-f9fc-4fd8-8021-4ea98d2b60b5",
+          "frames": [
+            {
+              "id": "c2ac9148-e757-483f-838f-182297e7bcc7",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "25tagz/tilesets/cemetery.png",
+  "width": 128,
+  "height": 48,
+  "checksum": "0cf63485e5973e897bb373466a2e7c7f0fd1b775"
+}

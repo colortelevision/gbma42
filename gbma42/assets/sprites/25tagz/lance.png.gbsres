@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "d70d8491-f02f-4987-9d23-7671fb2b48d8",
+  "name": "25tagz/lance",
+  "symbol": "sprite_25tagz_lance",
+  "states": [
+    {
+      "id": "fd6d395c-4867-4080-a2ee-7528f536cd0a",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "0954f3ce-4fbb-407b-8251-d7d359d767d8",
+          "frames": [
+            {
+              "id": "a8a929a9-9da3-45dd-bfee-f76f51b1e61d",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "36be2d22-d33b-4caf-bcfb-fdbcdab77b8e",
+          "frames": [
+            {
+              "id": "c5dc8c34-a960-4620-b5c9-e0dd5d13e674",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "676fb92c-fb11-4134-9201-471f4cf64248",
+          "frames": [
+            {
+              "id": "bd30a40a-16e6-4478-96a8-d65ee0cf9b97",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "6cf74eee-bd7e-4158-b9f2-5882d25cdc32",
+          "frames": [
+            {
+              "id": "b071c45e-6a51-4e2b-9604-0c90ff218897",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "00d27842-88c6-4dbe-9e6e-8d80481e7e85",
+          "frames": [
+            {
+              "id": "408cfd00-8761-4c8d-8e80-b29efc2e16bd",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "be06b918-ac4b-47b1-a686-b18f8fec9847",
+          "frames": [
+            {
+              "id": "1736a4b8-b0d6-4745-94f0-b1fb84fe679c",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "b002b045-ca0f-4833-8fb1-20ae7b0127a9",
+          "frames": [
+            {
+              "id": "e75210d8-d7f8-4e64-b5e5-e8cf2e729be9",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "63c35969-3593-4ec4-931d-6cd70308ad22",
+          "frames": [
+            {
+              "id": "130a9a11-0065-4333-b620-6ce7c7a66fb7",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "25tagz/lance.png",
+  "width": 16,
+  "height": 96,
+  "checksum": "7a35f413ea9b046ba93a1f6a37e9511d4ffafe9c"
+}

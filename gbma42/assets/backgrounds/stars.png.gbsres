@@ -1,0 +1,12 @@
+{
+  "_resourceType": "background",
+  "id": "cde76659-071e-4faa-b338-39a02dbabe44",
+  "name": "stars",
+  "symbol": "bg_stars",
+  "tileColors": "",
+  "filename": "stars.png",
+  "width": 32,
+  "height": 32,
+  "imageWidth": 256,
+  "imageHeight": 256
+}

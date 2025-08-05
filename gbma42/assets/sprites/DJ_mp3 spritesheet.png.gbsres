@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "0eb2ef21-2508-49d8-9e91-44cbb22be500",
+  "name": "DJ_mp3 spritesheet",
+  "symbol": "sprite_dj_mp3_spritesheet",
+  "states": [
+    {
+      "id": "c85a2f05-7f90-4662-85e4-a13f01fe3a18",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "f4273ede-142c-41b4-9fb6-c8c4deb5ef49",
+          "frames": [
+            {
+              "id": "3cb3a646-22dd-4354-89e9-ada3e5800193",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "d4062239-f65b-432e-8317-a1c289510f7e",
+          "frames": [
+            {
+              "id": "98888aaa-8959-4f34-b0ca-7056cc1314b3",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "97657501-bbb3-4fa6-89f9-dfae4aaf8e03",
+          "frames": [
+            {
+              "id": "4088eb76-9c7b-4d13-8f70-3954f73da6c9",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "665e1044-1efa-4400-a86d-5fa509d202bd",
+          "frames": [
+            {
+              "id": "1b95a147-d0c9-44f1-a864-93eec600aa9d",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "432bb13a-1d4b-4295-a031-f8b2903e68c9",
+          "frames": [
+            {
+              "id": "6714b6ff-c8af-4ef5-a196-3d9f427d95a2",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "6a432a7d-f399-48c3-bf26-c7d160dca428",
+          "frames": [
+            {
+              "id": "c893c14c-47d3-42f7-85ae-f40f70dc5651",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "94882550-6603-450e-9f0b-db4390731350",
+          "frames": [
+            {
+              "id": "4973e217-42ec-4b14-b9df-2cdb955f527d",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "117eff14-7ae3-4c50-8c15-f46703417e7c",
+          "frames": [
+            {
+              "id": "92e399ac-95cd-4341-a363-085e52bb7199",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "DJ_mp3 spritesheet.png",
+  "width": 16,
+  "height": 64,
+  "checksum": "e7afbe0faa796ebd879ebf502f519073a2296723"
+}

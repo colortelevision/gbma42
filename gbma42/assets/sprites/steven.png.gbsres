@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "7aa7b363-9fd6-4fe9-8219-1590ba44920c",
+  "name": "steven",
+  "symbol": "sprite_steven",
+  "states": [
+    {
+      "id": "625d9196-f5a3-4d63-9af0-3acaf0dc5747",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "8a80196a-2bdc-445c-a3ee-b115a0527587",
+          "frames": [
+            {
+              "id": "52f95312-64b1-4a79-95bf-438a5cc2885a",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "45fcc6d4-43ba-447f-a899-a05243d46c66",
+          "frames": [
+            {
+              "id": "fd430c91-678a-47df-917c-b0ddf0e8b12f",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "7757c1cc-408d-4942-94f7-490a4a2ac515",
+          "frames": [
+            {
+              "id": "f5e6d493-7f91-450d-85d4-eda936fbd22f",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "40af2d21-7331-4ebe-9639-464b1de3e110",
+          "frames": [
+            {
+              "id": "83026c1e-4f66-4135-bf46-72912121007d",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "b268e867-93c4-4002-99f2-b7ecc6f3e314",
+          "frames": [
+            {
+              "id": "b953a496-e3bc-4d79-983d-efb649deb24c",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "f98489a7-8ac6-47c0-9676-550ba7290bc4",
+          "frames": [
+            {
+              "id": "2e36e255-44fc-4d3f-98c6-da038c172911",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "f4afb16b-611c-4f21-ac6c-1877e6e47550",
+          "frames": [
+            {
+              "id": "c81b8461-f075-4ced-b32d-4a99f1cfb69a",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "317061b9-52dd-484e-b770-fbd500ccac26",
+          "frames": [
+            {
+              "id": "818845f5-8bf6-4369-a572-c20abc661800",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "steven.png",
+  "width": 16,
+  "height": 96,
+  "checksum": "f931d514df471f2af5027109e337b1c108e732fc"
+}

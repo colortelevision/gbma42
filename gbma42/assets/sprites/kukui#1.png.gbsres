@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "8540cab2-92c3-45d5-b5a7-664c6459589d",
+  "name": "kukui#1",
+  "symbol": "sprite_kukui_1",
+  "states": [
+    {
+      "id": "5db6f2a0-07db-427c-8111-6e5dd4e6ae68",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "4c211635-9977-478d-a3e3-667238d03e43",
+          "frames": [
+            {
+              "id": "abeb90e5-be13-4567-9e5d-a9a767e474ba",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "b914dc5a-8cd7-4046-966a-a1a27dcae859",
+          "frames": [
+            {
+              "id": "e3e0c1b8-7c52-4507-933e-674748c6b74c",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "138fcc41-6f56-45dd-9260-47f8bcef1aa5",
+          "frames": [
+            {
+              "id": "27bef4d6-82e8-48a6-8c4d-ef50a6e16b30",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "ab85c0af-bb72-46c2-9814-354ba2274dfa",
+          "frames": [
+            {
+              "id": "bfea6709-0e2c-4c51-8553-d41f940c17fb",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "ec270fc0-c271-4c96-be84-e9ca8a147e73",
+          "frames": [
+            {
+              "id": "dfcc9179-d1ab-4df9-9009-9b5f2b9db314",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "58212a32-c604-49ff-a5bb-afd3d63d31e7",
+          "frames": [
+            {
+              "id": "dd7470da-4c28-42f3-a04c-f6fdca155c3c",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "148107d6-9f47-46e8-8361-0828ecd4edb9",
+          "frames": [
+            {
+              "id": "3ed8a250-f277-4bed-a758-3dfe2e90bacf",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "2edcf0d8-82fa-42b2-9486-48fd65ea0352",
+          "frames": [
+            {
+              "id": "0b9303a2-3773-413b-afe1-ab859e31bd71",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "kukui#1.png",
+  "width": 16,
+  "height": 48,
+  "checksum": "64e09d3cd807011a6b58216cdbbf14684f1be2c1"
+}

@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "bfcfe05d-eb78-42b6-8a51-f1697124dfd3",
+  "name": "25tagz/tilesets/lobby",
+  "symbol": "sprite_25tagz_tilesets_lobb",
+  "states": [
+    {
+      "id": "abc23b12-a665-4f82-9699-8dcfe627773e",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "096f2a04-26c2-4d3e-999f-dd95d4f1e8bd",
+          "frames": [
+            {
+              "id": "1a0437d7-33e5-4d97-b55f-5a3846b223ed",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "f3eb0005-fef7-4deb-adb2-334f660aa92d",
+          "frames": [
+            {
+              "id": "5af2da2d-7928-4736-9fe0-d41b1a689c08",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "fce2c14f-1a92-430d-93b0-6401ddf0055e",
+          "frames": [
+            {
+              "id": "4916fb5a-2cf0-4f31-97bd-aaee0d28f8f6",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "c35e0cfa-3012-482e-baf2-5a1fd369290c",
+          "frames": [
+            {
+              "id": "121536f7-843b-424b-84fa-a81fff6cf554",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "a062803f-e4e9-4565-8418-fc81874ba93b",
+          "frames": [
+            {
+              "id": "55db0770-b12b-47ee-9bba-6d9aee2c0a1e",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "18a527bf-6965-4ac3-b48b-2d450e946e83",
+          "frames": [
+            {
+              "id": "ec59f8c0-ed9d-465c-9f0b-0a0ba245bbe9",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "ea841143-a98d-4a2b-8ae3-7c3e56381458",
+          "frames": [
+            {
+              "id": "d45be6a8-c62d-4f5f-9ed8-1726e3145578",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "292b7b67-4f79-4feb-95b5-41c84a0d5af2",
+          "frames": [
+            {
+              "id": "b4e4ba87-6c0c-4087-93b3-aaa7e770f09d",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "25tagz/tilesets/lobby.png",
+  "width": 128,
+  "height": 48,
+  "checksum": "217057718244b64b015e6482854e07652aea01bc"
+}

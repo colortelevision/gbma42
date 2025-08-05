@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "166e6469-f659-40a7-aa8e-0e9616ef63d7",
+  "name": "ryu",
+  "symbol": "sprite_ryu",
+  "states": [
+    {
+      "id": "83fa9793-d0bc-41cc-94d8-48452c27de76",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "cb069db5-ded5-4a9f-a5be-091f4794baa0",
+          "frames": [
+            {
+              "id": "d7044659-4268-4aa1-b985-fc89d8e6294a",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "71b033f2-e06a-4fe8-ad99-a889fb19c273",
+          "frames": [
+            {
+              "id": "556ea900-370f-4b13-b16c-67e4d67725ea",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "406e89eb-9262-4d0b-9de1-886bb534ce6c",
+          "frames": [
+            {
+              "id": "d448e6f1-9517-4046-ae18-757660ad4a5e",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "5fb5aff3-5230-4443-b6b6-afbf3aaa5f77",
+          "frames": [
+            {
+              "id": "3626dbab-b2ac-4bf8-b5c6-c4b4265d0d04",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "a3734697-68c7-4bf8-8e60-57aa19bbfce3",
+          "frames": [
+            {
+              "id": "ea588e1f-d8ad-4f74-982e-c2086ef48b47",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "a4415696-a84b-477e-83de-2fb6102ce91d",
+          "frames": [
+            {
+              "id": "063b9470-1db2-4aac-ac6f-7005371fac83",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "182d1b94-c38a-4c32-8ba8-7b0ad8e5ae15",
+          "frames": [
+            {
+              "id": "9972e947-0894-46b6-91c1-3d5f50ded681",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "c7eec735-5fcf-46c1-8a58-f3164e528288",
+          "frames": [
+            {
+              "id": "8738a511-a2f5-4c4a-9b7d-3890e3763ef0",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "ryu.png",
+  "width": 43,
+  "height": 56,
+  "checksum": "c5b0fd145c0b20b51e2bd624327cdbb564d7c100"
+}

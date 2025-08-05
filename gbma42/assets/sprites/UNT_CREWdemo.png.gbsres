@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "14905164-9afc-4a38-9c69-c5fd036b45f1",
+  "name": "UNT_CREWdemo",
+  "symbol": "sprite_unt_crewdemo",
+  "states": [
+    {
+      "id": "be2321a6-6ce8-427b-a312-3c7fd78953c9",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "9941c160-ba4d-4a72-83c2-2c3a0eca0791",
+          "frames": [
+            {
+              "id": "3f500107-5674-433e-a5fc-69da0563035f",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "f1553c3f-93ee-4e41-a19e-2aaadf3bc403",
+          "frames": [
+            {
+              "id": "b0a32b11-8d9c-4bd8-b9e7-2ff18a8f3599",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "b22a54c8-1134-4738-9e59-b0abee4ec864",
+          "frames": [
+            {
+              "id": "30ec313b-1a3e-4a71-ab96-7b466118064b",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "4c66517a-2138-404c-8a79-ea3e3f516dbd",
+          "frames": [
+            {
+              "id": "a016f09c-8eea-40de-96ac-045e8b0094b4",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "99b393cb-d236-4646-8eef-22ff1c60368c",
+          "frames": [
+            {
+              "id": "94dba6f5-cf4f-473a-8446-adb545b6028e",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "f50bf18b-2844-4934-b0e9-1d42a6deed19",
+          "frames": [
+            {
+              "id": "048c1b88-fb66-446d-9f81-f38e0bc55598",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "278d1b4f-cf12-4147-a520-174212ca3ffe",
+          "frames": [
+            {
+              "id": "1ebd81e2-153a-4bf3-a780-04281a3ce55d",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "97377dc8-9a78-4a7b-94d2-6b6ff2b4fd3d",
+          "frames": [
+            {
+              "id": "0f6a0207-dd73-4d81-bfd7-e0fa87a7a366",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "UNT_CREWdemo.png",
+  "width": 160,
+  "height": 144,
+  "checksum": "4dfb241d796e65df001c61e074a093b16aa16c7e"
+}

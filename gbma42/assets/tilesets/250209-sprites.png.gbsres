@@ -1,0 +1,11 @@
+{
+  "_resourceType": "tileset",
+  "id": "4a7cd35f-6dc7-43ad-9b03-2e0b02c7e266",
+  "name": "250209-sprites",
+  "symbol": "tileset_250209_sprites",
+  "width": 12,
+  "height": 4,
+  "imageWidth": 96,
+  "imageHeight": 32,
+  "filename": "250209-sprites.png"
+}

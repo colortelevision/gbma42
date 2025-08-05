@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "e9498b9d-1017-45c5-ac08-8809cccb39ee",
+  "name": "25tagz/juggler",
+  "symbol": "sprite_25tagz_juggler",
+  "states": [
+    {
+      "id": "116e44d8-c8c9-40fe-9719-8dc5bb5c5614",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "42624d1d-da5e-46d5-b593-80611307e16d",
+          "frames": [
+            {
+              "id": "f298a3f2-071d-44f6-8e03-051495dcc599",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "eb1335a8-d31b-44fd-a074-96b76e19ef48",
+          "frames": [
+            {
+              "id": "9928b090-de1d-4bf6-843e-926d8bfc9560",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "7cb51648-523b-4ef7-ad67-d473bfbc4144",
+          "frames": [
+            {
+              "id": "32fe33be-6a44-42f4-bbc8-2311baba84d3",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "654a552f-b957-4bc6-866b-02c9688b6169",
+          "frames": [
+            {
+              "id": "12f6f9a7-97ce-481e-ad10-5d3640c28ad2",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "80042477-653d-4e69-b0f6-f459cfd515a7",
+          "frames": [
+            {
+              "id": "665e7092-7f5e-4157-8152-ddec62ddbb02",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "99d63c64-38a6-4061-948e-5ede1a281205",
+          "frames": [
+            {
+              "id": "3042ede2-fb96-4b47-87ef-e449abeed522",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "861f702d-07b0-4dae-b5ff-2403a851a6cf",
+          "frames": [
+            {
+              "id": "a670661c-7a83-4a9f-9ec0-4884b589b6d0",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "d2cf75fc-3fd4-466d-aeba-b6d1a330c515",
+          "frames": [
+            {
+              "id": "f55e56c5-9038-4a1b-8607-7541c02440d9",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "25tagz/juggler.png",
+  "width": 56,
+  "height": 56,
+  "checksum": "0efbf59be7547452a1b56cb106501f72f3be656c"
+}

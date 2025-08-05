@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "cfcb15be-95b6-4e06-ada1-b874a92a9ee2",
+  "name": "yellow",
+  "symbol": "sprite_yellow",
+  "states": [
+    {
+      "id": "560fbd31-d9ca-461f-b9f9-d45bed98309d",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "0ccd02e5-498b-41a6-8409-6e75f8365f41",
+          "frames": [
+            {
+              "id": "512afade-ac3d-4036-adbe-ce8f65beecec",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "bb436861-f094-4e55-9e81-0eab6766d14b",
+          "frames": [
+            {
+              "id": "17f6b40f-451d-420c-8276-a1747ca9cb8a",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "d4c546dd-1bda-43c7-9ae8-babdb003aa6f",
+          "frames": [
+            {
+              "id": "91b1dbb0-3f55-46f5-99ae-9a2d3303b473",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "0f4326a4-4af1-4597-9ef2-e15fbfa86f23",
+          "frames": [
+            {
+              "id": "0e4bb825-8ef6-46aa-9c5f-9761acdbac65",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "8c71e3c4-10a8-45d1-978a-4a0688e1e00b",
+          "frames": [
+            {
+              "id": "fa5b9f9d-60de-4f2c-b36c-187083e21fa1",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "3673e588-b811-4ba9-ad2d-2ab848062d60",
+          "frames": [
+            {
+              "id": "d70b20b7-74df-4762-8489-26dff0bdd8d2",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "cb06d15f-5f4b-4d87-b4c8-4c031d78249f",
+          "frames": [
+            {
+              "id": "ed4ff0be-4f8e-432c-8bcb-ec6a43ef0cf0",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "86c507ea-7b3f-4a2e-a505-083169d9035d",
+          "frames": [
+            {
+              "id": "0ff4b764-cf91-4253-93c0-0230d360427b",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "yellow.png",
+  "width": 16,
+  "height": 96,
+  "checksum": "74c0764673b720bdc661385bc7a9538762e9093c"
+}

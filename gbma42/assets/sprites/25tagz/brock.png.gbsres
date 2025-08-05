@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "2b153c7b-b168-4439-bf94-b0aa47b1df37",
+  "name": "25tagz/brock",
+  "symbol": "sprite_25tagz_brock",
+  "states": [
+    {
+      "id": "cf65a2e9-cf1c-4ede-9d66-c762d05808b9",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "5e6b01ab-f145-4829-bc0a-bbb784f34df7",
+          "frames": [
+            {
+              "id": "065a318e-dc38-4feb-b454-2a6fa0ee0ccb",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "463109d8-f95e-463d-a75e-8510331e630b",
+          "frames": [
+            {
+              "id": "99789d85-ddd5-4d2c-97f0-4f5375a46942",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "50e91788-69c6-4d21-915a-5f48ff477fd4",
+          "frames": [
+            {
+              "id": "4a066f6f-6c08-40c8-8e82-205f974a5b65",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "fdc703ec-15a9-4f8c-a80a-553ac77884f3",
+          "frames": [
+            {
+              "id": "ce1c2356-3555-4a66-a03e-734c05bd8a22",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "1c797642-8abf-43b6-8fee-0edf9f010b3d",
+          "frames": [
+            {
+              "id": "2e5254de-7b4d-466c-947d-14ad45590ce8",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "0cf4f33c-c222-466f-b828-d8413ca29079",
+          "frames": [
+            {
+              "id": "e030c5e9-1e45-4434-b760-45b71f39b9a1",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "d6199d99-aa9a-412f-90c8-f28b5dca7e9a",
+          "frames": [
+            {
+              "id": "a6359a87-a491-476b-9977-b89723a2b93a",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "a5d101e3-77d0-4dc4-b65f-c4a31858c78d",
+          "frames": [
+            {
+              "id": "21507d5e-7bcb-4154-b485-7f3e9ab932c8",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "25tagz/brock.png",
+  "width": 56,
+  "height": 56,
+  "checksum": "d958ccd07d9dbb1854638ab219879035ce802c7a"
+}

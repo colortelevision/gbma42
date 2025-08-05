@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "7f36b85b-8b28-41a6-b41a-8b6ca42d6015",
+  "name": "25tagz/tilesets/interior",
+  "symbol": "sprite_25tagz_tilesets_inte",
+  "states": [
+    {
+      "id": "0de55659-4d2e-48dd-bc74-e7cc79dc6ba8",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "0714b486-ca1e-47b0-a1ad-09708027dad0",
+          "frames": [
+            {
+              "id": "af56ea4a-629e-49e0-ab90-d104957e539c",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "98fb319e-27cb-490c-9622-37d101f78045",
+          "frames": [
+            {
+              "id": "587b09df-e272-40ea-8cf4-00290b38bc5c",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "92775df8-e1aa-4985-a4e1-a4a181970eb5",
+          "frames": [
+            {
+              "id": "ae26d10e-363f-42e4-8da0-707a05b80606",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "1fc0681f-3f7d-43f3-95cc-8d6c8d963c59",
+          "frames": [
+            {
+              "id": "14386904-2fd0-40a9-a929-b55c804343b3",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "dd11f157-6ce7-474e-b032-b7dee7340986",
+          "frames": [
+            {
+              "id": "dcf95704-394a-4450-a698-31adfd4d28d9",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "97b18604-860a-4e61-884e-9324bebeea85",
+          "frames": [
+            {
+              "id": "e8273da0-7c00-4dbc-bd0e-db3abd5a109b",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "d69a87d1-f23d-4917-836b-5f41b0551c40",
+          "frames": [
+            {
+              "id": "7a6f899c-8888-40a7-81a4-a175a7f1c817",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "6d2d51f2-bbbf-40d7-a878-f3671d1bf0cd",
+          "frames": [
+            {
+              "id": "43e1e836-4984-415e-ad21-b084459ac266",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "25tagz/tilesets/interior.png",
+  "width": 128,
+  "height": 48,
+  "checksum": "fa4303fc1b0e666a8a3bb8edc52501f09593eeca"
+}

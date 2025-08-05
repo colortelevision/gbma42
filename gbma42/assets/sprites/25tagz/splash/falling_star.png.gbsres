@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "93d16aa6-c4d2-412f-949a-598c038af1da",
+  "name": "25tagz/splash/falling_star",
+  "symbol": "sprite_25tagz_splash_fallin",
+  "states": [
+    {
+      "id": "7beb5c67-8b21-400e-ba15-e21639b08913",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "042cc8cd-4610-44b7-851d-60c98efc1486",
+          "frames": [
+            {
+              "id": "545f8893-f16c-435e-a9a0-91ca0fb2e456",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "f71a13ba-cb6b-4356-8b64-4df19db5ab80",
+          "frames": [
+            {
+              "id": "5b35f211-d611-4e93-b65f-568f58851e6c",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "d59ccfa1-45e3-4969-8d37-d96978299e46",
+          "frames": [
+            {
+              "id": "f85a72f9-bac8-487b-a077-4c2be0bdd394",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "78e006ee-cf4a-4967-bc12-0cc6d8810d00",
+          "frames": [
+            {
+              "id": "ea24f71c-acf0-46ac-ad30-e57667d8a51d",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "a9a610e0-f7e9-4fa4-90f6-1bc68b358df1",
+          "frames": [
+            {
+              "id": "99eaaa07-d555-47a9-8df8-a02412908160",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "0c0ac0cd-6f70-43b7-94fc-c08b5b60ef95",
+          "frames": [
+            {
+              "id": "55bddd4a-18c9-4bde-8619-51f81de98698",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "38956c44-0325-4e09-bc26-c0216eea947e",
+          "frames": [
+            {
+              "id": "26ca105a-32f8-49cc-ae74-eeda553b6f95",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "89dd9a1c-407d-4c50-8624-6aee056914c3",
+          "frames": [
+            {
+              "id": "b517725f-aae1-4e36-af89-2072b58d1a63",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "25tagz/splash/falling_star.png",
+  "width": 8,
+  "height": 8,
+  "checksum": "ab39d61016d2669de6885703b91afc770dec0b10"
+}

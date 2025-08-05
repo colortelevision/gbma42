@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "5dd64769-87d7-4137-bfa5-0d3caeab14cf",
+  "name": "101322 player_platform",
+  "symbol": "sprite_101322_player_platfo",
+  "states": [
+    {
+      "id": "c6891ee4-e6c8-484a-b74b-38ff3d4a3295",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "e7dfe6e7-06ea-49be-91f3-dda3398c9c9b",
+          "frames": [
+            {
+              "id": "3609cded-8c7e-420d-ab25-2134d55d5a14",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "def780ff-4f24-4676-a1fb-3a64d47edd19",
+          "frames": [
+            {
+              "id": "73bd859e-b6ca-43e2-bd46-523ca39fafd8",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "a69fb76d-feb2-4ad6-b8b3-ecfc150bacdc",
+          "frames": [
+            {
+              "id": "46aabccb-3606-4d94-8fd2-65656d73fb77",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "2a806dc6-498f-415a-8e4d-f5d40343d6be",
+          "frames": [
+            {
+              "id": "a0350801-fe27-44b0-9ec7-7a2167ef7ff5",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "8e041f46-7122-4369-ab82-67417f733ead",
+          "frames": [
+            {
+              "id": "40bf9cf8-423c-41c6-bd85-9615f0dbcf07",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "42d2bcfa-78a7-4afa-995d-291919818893",
+          "frames": [
+            {
+              "id": "6b10a1a7-37e3-4008-9616-420d5e2f2d1e",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "33acef6c-43ec-49b0-8d0b-f0e20995319b",
+          "frames": [
+            {
+              "id": "1bb92b2d-4583-40a8-a750-83d6189cb82a",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "e09a236f-e8a1-438a-bdac-f58431cf89d0",
+          "frames": [
+            {
+              "id": "b67f09a7-4ff2-4467-acde-d28655bc7b1d",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "101322 player_platform.png",
+  "width": 88,
+  "height": 160,
+  "checksum": "ae0234cc4524585dd9c6ac83d2e439130eaebe78"
+}

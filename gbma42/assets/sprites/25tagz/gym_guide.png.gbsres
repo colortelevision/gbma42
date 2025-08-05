@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "04b5a0c0-ee1d-45b7-874c-a94cd5a37dec",
+  "name": "25tagz/gym_guide",
+  "symbol": "sprite_25tagz_gym_guide",
+  "states": [
+    {
+      "id": "9ac6ca5d-8e08-4f0e-a65e-41bc95719fe3",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "3629389b-6347-43d7-9dd8-1596c5eb36ee",
+          "frames": [
+            {
+              "id": "c27df21c-46c7-443d-82c8-aa8961a292d0",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "3776dd1c-0771-41db-a3f1-3e60a6dd6637",
+          "frames": [
+            {
+              "id": "503fcb50-2af3-4a90-9ea2-dd244f220824",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "08ac0335-65db-4069-ace5-2c3911d30cc5",
+          "frames": [
+            {
+              "id": "2101f655-04ab-4e26-bb40-a59584c765fd",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "af026704-f2ad-4538-b2cd-edeb20777930",
+          "frames": [
+            {
+              "id": "ce4afdcc-3127-4660-88e7-91b2ab0e78ed",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "e85e1a44-57b1-434d-990d-18c1a88f3358",
+          "frames": [
+            {
+              "id": "dfdce9c8-ddad-4633-ad72-e802264d1b7f",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "89688fe8-1ae7-4e04-8985-733b4fa79c9a",
+          "frames": [
+            {
+              "id": "50a39f27-b313-4632-9050-dd0bf01922e8",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "d1fe32d5-7162-42ee-a818-0a6f5085b24b",
+          "frames": [
+            {
+              "id": "7efe05c4-9a1b-4613-8fed-8462a1b2c0e8",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "67454e24-86c1-45e3-a413-7442e1697805",
+          "frames": [
+            {
+              "id": "dd5bb731-06dc-41df-bae1-f1438a792d29",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "25tagz/gym_guide.png",
+  "width": 16,
+  "height": 48,
+  "checksum": "18deb3a1f90893df1545293dcd70fbf3717b0530"
+}

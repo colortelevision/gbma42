@@ -1,0 +1,12 @@
+{
+  "_resourceType": "background",
+  "id": "d4f1a42d-eecc-4d67-bb9f-5571f712d617",
+  "name": "bk",
+  "symbol": "bg_bk",
+  "tileColors": "",
+  "filename": "bk.png",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144
+}

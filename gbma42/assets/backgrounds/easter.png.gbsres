@@ -1,0 +1,12 @@
+{
+  "_resourceType": "background",
+  "id": "8ffa0982-df28-4aee-974a-fd02cd082ace",
+  "name": "easter",
+  "symbol": "bg_easter",
+  "tileColors": "",
+  "filename": "easter.png",
+  "width": 255,
+  "height": 18,
+  "imageWidth": 3680,
+  "imageHeight": 144
+}

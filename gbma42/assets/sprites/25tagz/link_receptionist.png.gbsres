@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "8851e99c-0f88-47b8-8b24-a89c437dbfaf",
+  "name": "25tagz/link_receptionist",
+  "symbol": "sprite_25tagz_link_receptio",
+  "states": [
+    {
+      "id": "176ec45e-d34c-4b63-9ae5-e1d190b08335",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "bdd1645c-76d5-4b8f-ad8f-38bb82ae905f",
+          "frames": [
+            {
+              "id": "d302559c-e895-4fcf-8199-bb9ad744b44d",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "17a30c49-770d-4a79-9813-747e40775697",
+          "frames": [
+            {
+              "id": "9585c79e-b2c2-4a88-b7b8-1425155b3d74",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "e42308a4-8a3a-4e17-8ed6-4cbaab927dab",
+          "frames": [
+            {
+              "id": "7ba38bb0-16c8-4bf6-b164-0820d7ca80c2",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "f6d69973-f4af-46ba-ae87-2ce863e322d4",
+          "frames": [
+            {
+              "id": "1f465b20-6de9-40c8-ba86-cd40b5332782",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "d975f281-ccc8-4bb4-a6ef-7adfa4661781",
+          "frames": [
+            {
+              "id": "c263138f-22cc-4f6a-99dd-27b43f34aff9",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "266f31da-39f3-4007-9cf3-377b4827f212",
+          "frames": [
+            {
+              "id": "05525438-d46d-4424-b79a-018a00836c8d",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "f6744d2b-6474-411d-b5f4-e611c1c94262",
+          "frames": [
+            {
+              "id": "c0ea83a1-8983-4702-9c28-5b7772ead593",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "b442267c-15cc-4ee3-a3e3-f908a58226fc",
+          "frames": [
+            {
+              "id": "96e37141-f0ce-420f-99ba-f9fa769f62e2",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "25tagz/link_receptionist.png",
+  "width": 16,
+  "height": 48,
+  "checksum": "9f6375a79850dab212962f0ceabd52bc71516486"
+}

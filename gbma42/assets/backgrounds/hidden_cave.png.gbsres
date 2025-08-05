@@ -1,0 +1,12 @@
+{
+  "_resourceType": "background",
+  "id": "02009e5a-cf1b-42da-b56f-33fa8f6f58c4",
+  "name": "hidden_cave",
+  "symbol": "bg_hidden_cave",
+  "tileColors": "",
+  "filename": "hidden_cave.png",
+  "width": 32,
+  "height": 18,
+  "imageWidth": 256,
+  "imageHeight": 144
+}

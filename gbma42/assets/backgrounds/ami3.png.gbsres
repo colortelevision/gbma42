@@ -1,0 +1,12 @@
+{
+  "_resourceType": "background",
+  "id": "ef5071a2-4fd6-4951-8f1d-8fd87f1a7264",
+  "name": "ami3",
+  "symbol": "bg_ami3",
+  "tileColors": "",
+  "filename": "ami3.png",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144
+}

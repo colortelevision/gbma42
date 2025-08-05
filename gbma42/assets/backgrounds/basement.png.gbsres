@@ -1,0 +1,12 @@
+{
+  "_resourceType": "background",
+  "id": "9f17e6aa-5d63-454a-b79f-f4ced3f32126",
+  "name": "basement",
+  "symbol": "bg_basement",
+  "tileColors": "",
+  "filename": "basement.png",
+  "width": 32,
+  "height": 18,
+  "imageWidth": 256,
+  "imageHeight": 144
+}

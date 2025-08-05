@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "8e4c62a2-8d5d-4b28-a597-267139262ece",
+  "name": "trop",
+  "symbol": "sprite_trop",
+  "states": [
+    {
+      "id": "3919ee51-2e93-488e-870c-065dbc6e308b",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "0c3bab26-3753-47c2-bdf9-60263b56eeaa",
+          "frames": [
+            {
+              "id": "60c6ce21-f64b-431e-ab9e-bd53fec6b0e3",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "4120cce9-342e-44b7-b25c-cb8fed9ccda4",
+          "frames": [
+            {
+              "id": "e71b6e04-40fa-47c7-85fa-0a23583a26cf",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "d663e589-34e9-436b-b12c-a6f4cbc9482a",
+          "frames": [
+            {
+              "id": "fb48647b-3e14-42c9-a919-eeda2a46637f",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "332a610d-d8c2-47ae-aac7-3e314d5d65c7",
+          "frames": [
+            {
+              "id": "c52ee924-205b-4ec8-bb4a-f0bb670b08c1",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "3f3a7f7c-23e8-48e5-ade9-26474383c331",
+          "frames": [
+            {
+              "id": "8bdf75cf-4fc4-4a42-91bc-744fca957639",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "d1f4ec52-9da7-40b5-bf39-c63b9bc1073b",
+          "frames": [
+            {
+              "id": "c7f8058b-57c6-4a2a-b496-8f4dc4850b57",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "f0c4befe-56b1-4837-af90-bea3e1f747c8",
+          "frames": [
+            {
+              "id": "3fe3af4b-05fb-4d24-bf3c-6ee4cb628644",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "751ca798-e586-4953-a79c-247cfad0ed24",
+          "frames": [
+            {
+              "id": "29964755-94e5-4e38-8b3f-502bf851f7d9",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "trop.png",
+  "width": 24,
+  "height": 24,
+  "checksum": "7ff947b517c70cc860639ec69d63e6b77a259d03"
+}

@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "b11133ae-d57f-4216-9d46-4e8b93338cc6",
+  "name": "25tagz/silph_president",
+  "symbol": "sprite_25tagz_silph_preside",
+  "states": [
+    {
+      "id": "3884b302-103e-49f8-ba09-e562521c06b4",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "9cc825e9-b971-4df8-845f-6f3d7d3ff9c5",
+          "frames": [
+            {
+              "id": "ab8933ce-e214-4a93-8b2b-cb4be439247d",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "3ab5230f-1ab0-4908-83a1-41f9bd247e96",
+          "frames": [
+            {
+              "id": "bb42bed5-87c9-42cf-8611-b4e1e95438d2",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "0b584956-815a-4a09-b311-b4790e6f28a6",
+          "frames": [
+            {
+              "id": "4ec32077-da41-41d1-9d32-287ed66f913c",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "3ba9509f-4d15-4b0c-b2af-3464de58d564",
+          "frames": [
+            {
+              "id": "ef6a0bcd-c9ff-4ddc-bae2-509a4069f58d",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "9f46b406-129a-4908-a5e8-06616ed9b378",
+          "frames": [
+            {
+              "id": "14735b4a-40a1-432a-b66c-bc24a6273445",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "4135d3b1-cf59-49d5-acfe-4aa149058a87",
+          "frames": [
+            {
+              "id": "51ccb88e-bded-4bf9-9392-6878dc932e36",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "e5c09ecc-d647-4efd-b8c0-b6b4782a228f",
+          "frames": [
+            {
+              "id": "fb3fc4a5-7296-415b-a4aa-5d139f66a8c0",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "3baf081c-a4e0-4b95-8f13-39825cb31d8c",
+          "frames": [
+            {
+              "id": "2ef1e23d-a542-4816-8f48-114eaff4ea8f",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "25tagz/silph_president.png",
+  "width": 16,
+  "height": 48,
+  "checksum": "d78927f7015a32f1790cca650ba939f7239d514f"
+}

@@ -1,0 +1,12 @@
+{
+  "_resourceType": "background",
+  "id": "7e19f538-588e-4871-a164-44e1aab9d3a2",
+  "name": "GRIDMAN",
+  "symbol": "bg_gridman",
+  "tileColors": "",
+  "filename": "GRIDMAN.png",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144
+}

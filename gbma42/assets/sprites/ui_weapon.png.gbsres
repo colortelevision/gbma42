@@ -1,0 +1,127 @@
+{
+  "_resourceType": "sprite",
+  "id": "3884fe9c-a47e-4b37-960f-eecee7e0cf2a",
+  "name": "ui_weapon",
+  "symbol": "sprite_ui_weapon",
+  "states": [
+    {
+      "id": "a9e59649-2690-46b2-88bb-d9b1a269f6f6",
+      "name": "",
+      "animationType": "fixed",
+      "flipLeft": false,
+      "animations": [
+        {
+          "id": "da823354-c009-420a-88fe-04ce9ece2a55",
+          "frames": [
+            {
+              "id": "1d1ec596-49c0-4999-9191-cd3886850c8f",
+              "tiles": [
+                {
+                  "id": "da63f66f-6c4f-4c64-aefc-e05584038961",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 0,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "1d79366d-50c1-4731-bbb7-1f3ac0f20548",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 8,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "a7db758d-914f-496d-8baa-9e962989e244",
+          "frames": [
+            {
+              "id": "74b25ded-0f26-4174-a317-7141b6720485",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "ae336b6f-1686-48e2-bfb0-9d4879e18aaf",
+          "frames": [
+            {
+              "id": "83faa6c0-23f8-45de-8fb8-5ea83113fcc9",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "d7fc926a-082b-46b9-a42d-f889d2117197",
+          "frames": [
+            {
+              "id": "ee61c173-6f1d-4f63-8365-27b2dfccf6d6",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "e3e81b75-8193-4efe-bd26-2de0714533fb",
+          "frames": [
+            {
+              "id": "1549362d-4314-485f-bc58-e8d2d827721e",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "3f3af1a4-ece1-40a7-8737-02c74128a562",
+          "frames": [
+            {
+              "id": "7373d43a-d23c-4bbc-afca-bba848a21565",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "a347f572-a79e-4896-98aa-acc3e8c471b4",
+          "frames": [
+            {
+              "id": "b9a61055-5655-4aa7-9bb5-4cb049bfd218",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "ae86bfff-31d3-4598-b9eb-73c3719058bb",
+          "frames": [
+            {
+              "id": "744aaac4-2e8d-4866-8baa-d5b79ec1a25c",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 2,
+  "canvasWidth": 16,
+  "canvasHeight": 16,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "ui_weapon.png",
+  "width": 16,
+  "height": 16,
+  "checksum": "696a0c2153ca67099513669b7c04c4af32ddacfa"
+}

@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "40ef4708-867b-4096-a596-8b8efff5f993",
+  "name": "spark",
+  "symbol": "sprite_spark",
+  "states": [
+    {
+      "id": "62cb1c92-892b-4680-91b4-b5024605ad0f",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "e296dd3e-6953-4a3b-b02c-1df53b824f6e",
+          "frames": [
+            {
+              "id": "875d73ec-38fc-4641-a40d-08da11b8b6de",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "e2e962a8-e6d8-4563-9fd2-711182e8c61a",
+          "frames": [
+            {
+              "id": "67b3e799-51f2-490b-a4c2-3499a3eea49c",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "c4235f0d-123c-4f15-9591-3c30c33239ad",
+          "frames": [
+            {
+              "id": "7ef0a8b3-82bc-4b36-80d5-0a77005640b7",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "ffb1aa2e-a91b-43f6-a678-d2dac79e9473",
+          "frames": [
+            {
+              "id": "8351be01-3c66-441a-9bf1-2cf9c1d31c14",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "331a86a8-6a2b-48d9-aa70-0a27349dc425",
+          "frames": [
+            {
+              "id": "9e8abb0d-80bf-4d16-b497-19280928606f",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "25787668-dcd2-440f-a2c4-d57e407a4d24",
+          "frames": [
+            {
+              "id": "95a5cdb4-e98c-4a7a-8a58-0210209fc402",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "1ba9fa11-bffe-47aa-878c-91a8077dcc04",
+          "frames": [
+            {
+              "id": "e52f034c-1b1a-40b3-baf4-24a71f8fc3ee",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "8d382026-3278-4c5e-b27a-fddfa120e5cb",
+          "frames": [
+            {
+              "id": "f899bcda-b09a-4c5f-ae03-6c83ac2f2899",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "spark.png",
+  "width": 16,
+  "height": 96,
+  "checksum": "ecf597e6bc441807ffc6a55469d27a9e37345c2f"
+}

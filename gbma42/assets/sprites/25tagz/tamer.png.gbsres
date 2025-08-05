@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "3bbbf046-4fce-44d2-9ac6-f2df82b5227c",
+  "name": "25tagz/tamer",
+  "symbol": "sprite_25tagz_tamer",
+  "states": [
+    {
+      "id": "2c18cda0-5895-4e7e-906a-ee49d45a5582",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "faf54043-6d95-41d2-ae4c-a6c84d9c94d9",
+          "frames": [
+            {
+              "id": "ca9dcc53-ae76-414e-b16a-d2d3a9f8e0f3",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "e05f0010-67dc-481d-9514-d86824f7b010",
+          "frames": [
+            {
+              "id": "0e9c1813-7ad6-4adf-825f-b724c85f12b9",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "dbb1bdd2-8121-4398-ae78-8c0b31acca6c",
+          "frames": [
+            {
+              "id": "2368003a-2ebb-4aee-8492-0486db032397",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "ff59cd1c-efbe-4045-98f4-7911ed7b1cd8",
+          "frames": [
+            {
+              "id": "e26e48c5-6c8d-4e87-826c-2dcf920bd846",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "e6a6836b-3f2b-4189-b6e2-7dbf898469af",
+          "frames": [
+            {
+              "id": "8606ae24-8610-431d-bcd3-6b5c076031e6",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "f4675911-b3ee-436f-bd4f-7e2cae34c95e",
+          "frames": [
+            {
+              "id": "18c1983d-2c53-49d6-b8bd-42a8a776cf53",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "0a3de4b0-9fee-40b7-a90d-584e2031288f",
+          "frames": [
+            {
+              "id": "4c757aac-e5f8-4de4-abb1-29ee0e79102a",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "36b02aba-147b-41a8-9935-a18ab2aee9ad",
+          "frames": [
+            {
+              "id": "4c7a367e-1026-433f-be68-b197b3179a67",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "25tagz/tamer.png",
+  "width": 56,
+  "height": 56,
+  "checksum": "e97aaef3dad1869ba976bb465b56ca969e234b88"
+}

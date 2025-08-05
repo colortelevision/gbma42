@@ -1,0 +1,12 @@
+{
+  "_resourceType": "background",
+  "id": "0e16db17-f9eb-4c11-abe8-2a1395557695",
+  "name": "holy",
+  "symbol": "bg_holy",
+  "tileColors": "",
+  "filename": "holy.png",
+  "width": 60,
+  "height": 24,
+  "imageWidth": 480,
+  "imageHeight": 192
+}

@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "b01ab4fd-2ca1-40eb-8a80-9522e4559432",
+  "name": "UNT_Matt Office",
+  "symbol": "sprite_unt_matt_office",
+  "states": [
+    {
+      "id": "3d8f7eed-87d4-4d83-8374-94ac88b90079",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "078d816e-4b9f-4e3b-9ee3-adc4c2cabd02",
+          "frames": [
+            {
+              "id": "aebe8285-b2bb-403b-8c1c-0366bb067f57",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "b51c6981-9e71-4ae3-91a7-fae401d59be3",
+          "frames": [
+            {
+              "id": "a03d6f5a-0ae5-46f4-86f7-b3f18dc6ae58",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "80928570-2626-4964-9c3b-9d4d6c0e5a41",
+          "frames": [
+            {
+              "id": "bc52583f-5f98-45e5-a4a1-9774f507b0f6",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "3e07a8c2-e1b4-475d-abb3-338bb207c558",
+          "frames": [
+            {
+              "id": "3a7639a1-388b-44e6-b700-9b34c9ed2037",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "2060851a-b61d-479e-943a-c6faa209eab7",
+          "frames": [
+            {
+              "id": "ac41698d-6a8c-4bfd-8d6b-288df6747176",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "922baf1e-fae7-439e-8c19-86f65c72ff1b",
+          "frames": [
+            {
+              "id": "d9a19b3d-aff0-4538-9a4c-bd68faca6b3f",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "bd6adb4a-70fe-4421-9180-5bfae93e05c2",
+          "frames": [
+            {
+              "id": "5fe586d2-baa8-42df-9739-ecda799b9ea2",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "13702d63-4f74-433f-ae93-445358404369",
+          "frames": [
+            {
+              "id": "b741af48-03f3-4ed3-afbf-f0afe3756be0",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "UNT_Matt Office.png",
+  "width": 160,
+  "height": 144,
+  "checksum": "dee7c1ec964bf92383c2af7d969084b4174aaa79"
+}

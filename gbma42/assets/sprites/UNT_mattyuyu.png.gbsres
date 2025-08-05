@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "af6be9fd-534d-4e5d-b621-cc83bbed15d4",
+  "name": "UNT_mattyuyu",
+  "symbol": "sprite_unt_mattyuyu",
+  "states": [
+    {
+      "id": "09fcee0a-e236-4ba4-8c63-0e38e9574c11",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "2182a401-77c3-4477-9d40-e7582187c49a",
+          "frames": [
+            {
+              "id": "2ba63e7b-e106-4b66-88e4-91988bcc51e0",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "b060d6b4-a323-4431-aa1a-07c79fcccd46",
+          "frames": [
+            {
+              "id": "f5993d9c-eb45-4e43-9bbe-6b5b2602d93c",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "791d9ff3-d3fb-42f4-b0b7-8d74c35e4c3f",
+          "frames": [
+            {
+              "id": "bcda9bfc-b193-4732-bc75-52f1563450ba",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "af86caee-3c1a-4e0c-930e-c54f0230fda1",
+          "frames": [
+            {
+              "id": "8a101c81-d364-4731-bf61-b4093a22dedf",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "39a38c64-2fe8-4c7d-a153-0152f49d2227",
+          "frames": [
+            {
+              "id": "332d1333-4f01-48a1-a1ad-b8b397e53442",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "8ae98917-c5f5-4b4e-9c93-75bc78d591af",
+          "frames": [
+            {
+              "id": "9ce70291-6c82-4994-bdb1-be766f52bcee",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "763e2f87-9ada-4763-a217-f3f60d04af2a",
+          "frames": [
+            {
+              "id": "7651f566-7897-4dd8-9412-8ae7827edec2",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "3fbddd4e-3d9f-447b-a3a5-fcfc350cac0e",
+          "frames": [
+            {
+              "id": "8245419e-de59-4c64-921d-eb3077cbc2eb",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "UNT_mattyuyu.png",
+  "width": 48,
+  "height": 48,
+  "checksum": "78f27ac40a95db6ec9f794d36003c51585c4373a"
+}

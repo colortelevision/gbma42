@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "9a41f897-c9a7-4b8e-a140-0eefb6973864",
+  "name": "walk",
+  "symbol": "sprite_walk",
+  "states": [
+    {
+      "id": "6e6520e7-4fe0-4ae0-975c-9ab35577c4e3",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "77a3fd11-5f8b-4519-8f3b-55dc7e74b8c9",
+          "frames": [
+            {
+              "id": "8d7cbf25-a177-4020-b0ad-0cbe31aa4d81",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "67b757c6-dfda-4fc1-ac99-8017f08e572c",
+          "frames": [
+            {
+              "id": "e854c973-f252-4995-a84f-c939a4620855",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "0ac9a449-368b-4d86-a7d2-792005b4bff1",
+          "frames": [
+            {
+              "id": "3895634d-c1e9-41a7-989c-c6578b82894e",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "77c5197e-6a8f-4dff-b3f0-2f00fae04fb3",
+          "frames": [
+            {
+              "id": "14bc9854-7859-49d1-aeac-bc2f782d76a5",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "43ca3332-38f8-472f-ad8c-098fd529bbec",
+          "frames": [
+            {
+              "id": "86d64c2d-0925-4109-841b-6c27c5404f19",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "4bb7b30d-823f-4649-b8ce-a62626870cc7",
+          "frames": [
+            {
+              "id": "b7b24c18-3be8-45b3-bfab-73c989d2f751",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "53c07571-9155-4247-b769-62710f628de7",
+          "frames": [
+            {
+              "id": "a165b58e-6ac6-4ddf-bf90-bc1e37254e25",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "68242869-8956-4d7f-ab5d-123c76997b3d",
+          "frames": [
+            {
+              "id": "e60f96e5-1b1f-4fe7-a58d-bf243a19c7c2",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "walk.png",
+  "width": 74,
+  "height": 150,
+  "checksum": "c157289d4282e3953fbf2dcaed9c4b8377a527c8"
+}

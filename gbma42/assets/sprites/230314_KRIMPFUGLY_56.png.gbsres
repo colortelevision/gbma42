@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "bbb70b24-a1d4-48b9-a039-136ea1bda51b",
+  "name": "230314_KRIMPFUGLY_56",
+  "symbol": "sprite_230314_krimpfugly_56",
+  "states": [
+    {
+      "id": "ce894ba1-495f-4aba-b16b-356e6ab7eb68",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "46d01829-8cd2-4027-ac3b-301b8648ec1e",
+          "frames": [
+            {
+              "id": "29ce57db-fbed-4842-a957-8bf47d439797",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "f165dca6-8558-41e1-b5d7-42d2c6b80a51",
+          "frames": [
+            {
+              "id": "f55fd286-3205-4e88-bd73-66eae9c76a12",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "c832d5dc-4211-4eae-b064-a39a5dfa1264",
+          "frames": [
+            {
+              "id": "291501a2-f7da-4de8-b375-9602c365ff7d",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "e6aa93b2-f975-42b5-b30f-d0bc9166a835",
+          "frames": [
+            {
+              "id": "231a952e-bc98-4496-ac00-15cf4b83e2d3",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "16fd01b3-7e3c-437f-9270-6ac41e199732",
+          "frames": [
+            {
+              "id": "dafc9ee9-43c4-4773-b476-626ccf986491",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "2153f66f-807e-41d0-a2aa-9489b65689b4",
+          "frames": [
+            {
+              "id": "aff3ff24-11b2-4254-85b5-ae1af035f166",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "6e7affe6-f170-42b8-b52a-d20df1c1e73d",
+          "frames": [
+            {
+              "id": "8229ba94-5c9e-4234-a793-f7c8cd21fdd9",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "b85f7944-b416-446e-8a8e-48b9f60f2bb7",
+          "frames": [
+            {
+              "id": "e633d856-c3cf-4d26-83d0-31d59bdf0cdf",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "230314_KRIMPFUGLY_56.png",
+  "width": 56,
+  "height": 56,
+  "checksum": "8048407516ca71257c9e40af21a202999951eb84"
+}

@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "c16793ef-896e-4b6f-8526-f8ac3dc6d634",
+  "name": "kanto-captain",
+  "symbol": "sprite_kanto_captain",
+  "states": [
+    {
+      "id": "69bca8d8-27c3-4f3e-b119-6dd951a9a161",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "ff617bff-3cd4-48b8-b267-0e1e1a03c55a",
+          "frames": [
+            {
+              "id": "b1d975df-55d3-4633-bf81-f27127557dd2",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "3a595bda-b17a-4bd3-a07c-c2dca8ee3569",
+          "frames": [
+            {
+              "id": "5a48c50a-92dd-420f-8f05-e1ecdaf7d176",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "5d8f3fe9-3bf0-4fdc-9357-683726b73a34",
+          "frames": [
+            {
+              "id": "234373ec-1f89-4cdc-8393-6675a7dbcfd1",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "2bd5345f-419a-41d5-8fdc-ea66f780df5a",
+          "frames": [
+            {
+              "id": "73ee3315-7434-4af1-923c-09bf5693e3f9",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "dd0749cf-cc87-4f17-b6f1-14e0f1c8810c",
+          "frames": [
+            {
+              "id": "e355cf0a-6258-464c-b257-c8057793a47d",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "26e70ca9-c1b0-474d-b296-382c34103e22",
+          "frames": [
+            {
+              "id": "8b9d09ae-e8dc-4223-bb1b-80da333012ce",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "c7a40a23-5b90-4728-8f42-7699db6f4824",
+          "frames": [
+            {
+              "id": "054a8a0c-b211-4745-8677-69836fcfc6c7",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "6e51e3d3-c6ab-423c-a656-4dc2ae3862d2",
+          "frames": [
+            {
+              "id": "e44563e2-6b9b-4950-bcdc-ce549545cd89",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "kanto-captain.png",
+  "width": 16,
+  "height": 48,
+  "checksum": "5bb1fcc9e856e83584212cf0f846a97bcf7d9ebb"
+}

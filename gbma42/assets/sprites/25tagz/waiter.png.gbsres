@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "5246dc46-dcc3-4fd1-b3ca-961c0ecafd4b",
+  "name": "25tagz/waiter",
+  "symbol": "sprite_25tagz_waiter",
+  "states": [
+    {
+      "id": "af9186d7-bfa5-4f24-b254-c63d88ccb0a3",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "ca488da4-202f-47a5-b1b3-e514a4d6041c",
+          "frames": [
+            {
+              "id": "de23f0f9-fcd1-4a83-a931-5bd60d556205",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "4a307ce5-4e14-402f-9e68-6cc28eb73bb1",
+          "frames": [
+            {
+              "id": "46e55c1a-5189-46ac-b110-e52ff06dd5a5",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "3834161b-2a3d-4633-bf24-335971e0f1ed",
+          "frames": [
+            {
+              "id": "88dedf12-0bd5-47a7-9ef5-56fe57acf5a0",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "ff26eee3-4913-4aed-96f8-918123dfb2a2",
+          "frames": [
+            {
+              "id": "780aaf65-7f55-43d5-ae59-791fe7a57832",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "c9980c03-fd0a-4f8c-86ab-1f000a18db2c",
+          "frames": [
+            {
+              "id": "f13e550a-b2b5-4ccd-91fc-882fc2c5d8ec",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "dc386b76-a229-47b4-961d-e3b0d525c833",
+          "frames": [
+            {
+              "id": "2bac4abf-ccc5-4548-a803-8b22f6608100",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "551b6b0d-fa63-4729-ba5c-c408cf56d171",
+          "frames": [
+            {
+              "id": "12639a7f-b17f-4c30-a00f-fe1c0dcca33a",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "25649ea2-4403-4d51-a14e-233e66ad63a5",
+          "frames": [
+            {
+              "id": "92991d07-a251-45f8-8ca1-1cc1cf34657c",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "25tagz/waiter.png",
+  "width": 16,
+  "height": 96,
+  "checksum": "f416b14c8b6eb6e2a1b2be734fce27463c75ab41"
+}

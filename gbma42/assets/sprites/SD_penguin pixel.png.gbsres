@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "2a33021e-9b5e-498c-9550-b2694dca02cd",
+  "name": "SD_penguin pixel",
+  "symbol": "sprite_sd_penguin_pixel",
+  "states": [
+    {
+      "id": "a8e52ada-ebe2-40fb-929a-809ded36dce1",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "5a5fa5cc-66bc-482c-aa69-f1c01e1af7fd",
+          "frames": [
+            {
+              "id": "8907a05d-bc19-451a-b46d-0eaa39aacbd6",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "c750a7cd-5166-4a9b-8f15-606e34cdf719",
+          "frames": [
+            {
+              "id": "e448251f-01f5-4016-8332-33324a69ae99",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "dd083040-bbb7-494f-9656-ec50186d3531",
+          "frames": [
+            {
+              "id": "1bf06656-b833-4e68-9a3e-8016d18d51c3",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "1bf991a7-2e10-402e-8286-da44e8de96b5",
+          "frames": [
+            {
+              "id": "ddf50d8c-08ac-43af-baae-6eeca7f24332",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "37237589-6529-4518-b04d-65ac5058ee9a",
+          "frames": [
+            {
+              "id": "2a7c85c6-6a1c-410b-acf0-dd70dea2cd0e",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "0166c8af-44bd-4bce-b1e1-d644ffa4984e",
+          "frames": [
+            {
+              "id": "0824ec9f-100a-4962-a658-22c2767e8e3f",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "15e11295-0ade-4545-b7b0-bee2b2696495",
+          "frames": [
+            {
+              "id": "810de7c5-18bf-4b19-ad70-4123723e778c",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "5f099c75-6fdd-46af-8370-5ecad1b66b02",
+          "frames": [
+            {
+              "id": "d1d67bdb-0c1a-4f8a-9439-cda88c1af762",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "SD_penguin pixel.png",
+  "width": 32,
+  "height": 32,
+  "checksum": "4ec16f8076b70337aa30d1e17f2b33d59d2c0741"
+}

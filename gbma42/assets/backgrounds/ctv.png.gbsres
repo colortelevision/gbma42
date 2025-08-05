@@ -1,0 +1,12 @@
+{
+  "_resourceType": "background",
+  "id": "41ac8d6e-1e4c-4140-ad63-2a1f49faa022",
+  "name": "ctv",
+  "symbol": "bg_ctv",
+  "tileColors": "",
+  "filename": "ctv.png",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144
+}

@@ -1,0 +1,158 @@
+{
+  "_resourceType": "sprite",
+  "id": "e08b4b10-9e4f-4f13-8fe2-fcaf8159cb8e",
+  "name": "duck",
+  "symbol": "sprite_duck",
+  "states": [
+    {
+      "id": "ae8a92de-a131-4975-af2c-0d5f3eb5234a",
+      "name": "",
+      "animationType": "fixed",
+      "flipLeft": false,
+      "animations": [
+        {
+          "id": "b5abb3e1-3492-4053-8f0b-e55c88e2a283",
+          "frames": [
+            {
+              "id": "051b2b6f-a89d-4631-9f6f-afb5e8dd5043",
+              "tiles": [
+                {
+                  "id": "4482ec14-c41a-426d-8216-9878b813e537",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 0,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "a70c523c-c4e0-4df0-8b50-150ec0bdf06a",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 8,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            },
+            {
+              "id": "8774c8ee-4c03-4639-a793-4b8ab9abdaac",
+              "tiles": [
+                {
+                  "id": "84b5f5d7-be87-461a-8d97-3264ffe91aa5",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 16,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "86ee85f7-2ec7-407b-a2a4-81d39eb7516d",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 24,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "f0f4137d-83ab-4c37-a6b3-b36b7f2fa6d1",
+          "frames": [
+            {
+              "id": "583f331d-86d5-4882-bc90-7c9673632b4f",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "54cdc54a-1ab3-42fb-8ce4-4c5402a91986",
+          "frames": [
+            {
+              "id": "be3239b8-6549-4763-9cb1-8b7c7bcbc5da",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "3c4f5b45-8ea3-445e-b061-cc0ad16e078f",
+          "frames": [
+            {
+              "id": "0405200e-1bdf-4907-86e0-a359ef0daa5e",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "6a02e84b-8f48-49ea-a39e-19ff5dfec481",
+          "frames": [
+            {
+              "id": "aef9e1a1-e3a9-4c4c-b8ca-1e3e39232dcd",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "2b992bd1-d855-43bc-90b6-1bca6fcb1fa2",
+          "frames": [
+            {
+              "id": "87271088-095c-4d7e-91a1-b0f3d05fec71",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "95ab5a9c-30d4-4e05-a45f-3aba32bb504d",
+          "frames": [
+            {
+              "id": "bc21d743-5d0e-42db-a477-a9cb296616a7",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "e82765d1-f34b-4a18-bb7c-fde60ab7a9ae",
+          "frames": [
+            {
+              "id": "2ef759af-2bc4-44d0-82dc-e605fd1de83b",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 4,
+  "canvasWidth": 16,
+  "canvasHeight": 16,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "duck.png",
+  "width": 32,
+  "height": 16,
+  "checksum": "1cee9ea2f1edd8aa1b3dfeb886c7d0d52c52eb9a"
+}

@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "7cd61256-680f-4244-8122-e60886772754",
+  "name": "GEN_television",
+  "symbol": "sprite_gen_television",
+  "states": [
+    {
+      "id": "3d68d476-04f7-48b1-8d13-5229b71d46bb",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "35531665-59f7-4a01-8d56-29148ad5a7f9",
+          "frames": [
+            {
+              "id": "08b811e3-f9f5-41b2-8fa8-3b447b6987f8",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "0d2c4680-cb7d-4518-8951-e80b3b62eb3b",
+          "frames": [
+            {
+              "id": "b62515f0-7c70-4fd1-a020-e610ced4ecc6",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "1f9f6968-f04a-415a-95a5-b0a53dd89249",
+          "frames": [
+            {
+              "id": "f915c32b-baff-45fc-9b10-0fc522afe3a1",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "0c11ebff-9007-44c6-9dec-a075f9afbdb0",
+          "frames": [
+            {
+              "id": "18bf14c3-94c1-49b0-a043-c2d10fc69499",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "a2e8b0bc-43a0-4050-ae38-bfb397f0206d",
+          "frames": [
+            {
+              "id": "e6f2fc5b-44a0-4a5d-b675-1703eee60bd5",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "c3cc19bc-d25f-4e6d-b988-a4596145c325",
+          "frames": [
+            {
+              "id": "b2349f3f-cb9c-4f38-9f9d-9bee4f344418",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "6468d4b4-08c4-463f-9d5f-03f1ceaf0ca1",
+          "frames": [
+            {
+              "id": "375aa7a9-e1e3-4e6b-8ca9-d5f088ed9127",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "b1aab127-7bc0-48ac-86cd-6fdf5ab072da",
+          "frames": [
+            {
+              "id": "ccd314f0-e788-4cba-ac2e-685ad29faa2f",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "GEN_television.png",
+  "width": 48,
+  "height": 32,
+  "checksum": "86979ae764db9c8f1a4be93f24b080b1ed8b28c6"
+}

@@ -1,0 +1,12 @@
+{
+  "_resourceType": "background",
+  "id": "674efaa6-b5c1-46e8-874d-dd4327fcf13d",
+  "name": "underground",
+  "symbol": "bg_underground",
+  "tileColors": "",
+  "filename": "underground.png",
+  "width": 32,
+  "height": 32,
+  "imageWidth": 256,
+  "imageHeight": 256
+}

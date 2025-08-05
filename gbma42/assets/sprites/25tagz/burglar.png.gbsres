@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "ca228e5e-756b-432c-94d0-daf41c17957a",
+  "name": "25tagz/burglar",
+  "symbol": "sprite_25tagz_burglar",
+  "states": [
+    {
+      "id": "28377f04-9962-45a6-b3f9-72e292c8d130",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "aebb2a3c-a803-457f-be92-a52710847181",
+          "frames": [
+            {
+              "id": "8b53e53c-b9a2-4c80-a545-09683a15337c",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "f3fba419-25bd-49f6-b8e0-1bd7b534fc70",
+          "frames": [
+            {
+              "id": "137143b3-38df-4f7a-bf65-dfcc6f26b079",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "729c4bd5-3c0f-4e3f-ac1d-f243d42eacd0",
+          "frames": [
+            {
+              "id": "5e59fa6d-160f-4702-9de4-ddd87c92ecc1",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "375217b6-a1d3-4001-b874-ec5cf9cfc0bd",
+          "frames": [
+            {
+              "id": "98f8a44b-6310-4592-b899-45c3a6f04fa2",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "85a3d1e2-f1f8-4c2a-b9a7-b84c0658731a",
+          "frames": [
+            {
+              "id": "d18d0342-25ae-4a0d-8321-655f303ac8e0",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "0cf1f2cc-175a-4b94-b5b2-8637262fbe85",
+          "frames": [
+            {
+              "id": "4c23ec50-0ac1-44a6-951d-e08baae53adf",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "4591cc72-2275-4b57-a03d-99adb2020b1c",
+          "frames": [
+            {
+              "id": "3f956a59-8fe2-48b3-831d-472b9d87b1e1",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "d8f37d76-aefa-4acc-936c-db5b8e6dba2c",
+          "frames": [
+            {
+              "id": "b759d23c-88fa-42af-a5f2-ff7dc7636480",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "25tagz/burglar.png",
+  "width": 56,
+  "height": 56,
+  "checksum": "3d2d3ef42e77f7bcaa80905d6a2bbe2860936a64"
+}

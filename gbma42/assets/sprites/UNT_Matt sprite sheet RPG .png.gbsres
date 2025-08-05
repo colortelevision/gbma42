@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "aa55a0e5-3a5b-4076-937c-5141d1e1f144",
+  "name": "UNT_Matt sprite sheet RPG ",
+  "symbol": "sprite_unt_matt_sprite_shee_0",
+  "states": [
+    {
+      "id": "05ad23c9-f6c1-4482-b2d6-d955bf2fd312",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "10e56a9d-23db-4c9e-af0f-a7ac83c42751",
+          "frames": [
+            {
+              "id": "37aec42e-31f9-445f-91a2-705b094bf86c",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "46aa92a7-00b1-4aa8-8f7f-c12c207a0696",
+          "frames": [
+            {
+              "id": "c463962a-5888-410f-aeb0-75b716b57f0d",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "5fa2df52-9a92-4bc7-b4b1-06cdf104bde2",
+          "frames": [
+            {
+              "id": "0c704c38-4d85-4099-b90e-e785c7c520ef",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "88e0a993-d157-4288-a658-757fc6b39006",
+          "frames": [
+            {
+              "id": "5be3fe21-0e0b-4b7e-9e8e-f9e79893f553",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "8bdab8fd-6807-4ede-a082-00ae2a09e3d5",
+          "frames": [
+            {
+              "id": "6833cc75-2595-4d75-b7cb-d732761e5e17",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "4988a66d-8587-4783-b26e-eb48570b2002",
+          "frames": [
+            {
+              "id": "48621131-e930-4c85-ab23-5337908eed31",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "5fd759f1-5b43-4f8d-9747-7b289b46d73d",
+          "frames": [
+            {
+              "id": "34e90c33-a5e1-4064-ba35-eebb3af6874f",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "4a213681-7472-4ae8-a227-b1837ba1f1bd",
+          "frames": [
+            {
+              "id": "295ad189-53ea-4c8a-b857-47b01acc1c10",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "UNT_Matt sprite sheet RPG .png",
+  "width": 129,
+  "height": 32,
+  "checksum": "07a4c7030ea83fe28f60ab276c8a9ca357174758"
+}

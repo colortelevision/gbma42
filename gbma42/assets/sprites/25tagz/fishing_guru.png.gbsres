@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "7aff7f71-8a37-4813-adf4-d22f97867ca3",
+  "name": "25tagz/fishing_guru",
+  "symbol": "sprite_25tagz_fishing_guru",
+  "states": [
+    {
+      "id": "4b433d01-96f0-49ae-a5b4-32d3caacd072",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "edbbf183-732f-4176-8e2f-abd0e4e589fc",
+          "frames": [
+            {
+              "id": "cd29064c-e255-4c0a-aad5-aaaeabf3d120",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "14cfe584-84d5-4f13-ad19-11ff00405d68",
+          "frames": [
+            {
+              "id": "6604e7ee-cf3c-4a14-b303-2ad795ebee4c",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "5f0ed603-8ca6-48ec-a619-c94ce9ea7cbe",
+          "frames": [
+            {
+              "id": "d7f5444c-f792-48dd-a3a2-c60f2c27cf77",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "64afe401-ebc8-4f6e-b3c7-6b858abf8069",
+          "frames": [
+            {
+              "id": "0049865a-a0e1-4416-a600-5429d4c69cf0",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "aa2dc67f-598a-40c2-9dbf-9faaf1891cb2",
+          "frames": [
+            {
+              "id": "4ce8afe9-2d81-4d70-a4c6-894f8a8738d9",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "cd7920ce-18ab-4bf9-bd7b-f9bff1ec0403",
+          "frames": [
+            {
+              "id": "700db119-2bb5-4b46-afc6-e0f398b36ec8",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "a2d12209-050d-4965-bfed-973b5915af3d",
+          "frames": [
+            {
+              "id": "f691f2b5-4842-41ec-abac-182cd9ba0141",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "47adfe02-4b5d-4904-87ac-9429f081c955",
+          "frames": [
+            {
+              "id": "cbce5485-e702-4aae-a405-e0ae02f97905",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "25tagz/fishing_guru.png",
+  "width": 16,
+  "height": 48,
+  "checksum": "f31671a08f0a674584276786ff38dfcc659d3477"
+}

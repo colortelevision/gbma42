@@ -1,0 +1,12 @@
+{
+  "_resourceType": "background",
+  "id": "10bb2e27-bedc-4351-8f41-cf1863ff79e6",
+  "name": "ctvpromo",
+  "symbol": "bg_ctvpromo",
+  "tileColors": "",
+  "filename": "ctvpromo.png",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144
+}

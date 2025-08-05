@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "5c68581a-e692-4a87-8569-dfb51dc22ff3",
+  "name": "pointer",
+  "symbol": "sprite_pointer",
+  "states": [
+    {
+      "id": "afa0aba5-e901-4a83-a2ac-612179bc5970",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "041f0952-3c0d-4d56-8b06-0fd5a57c95f8",
+          "frames": [
+            {
+              "id": "753df0d9-a21a-4ff0-90a6-4f9ca5eed32c",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "b48aaa05-024b-49d4-af25-a093b255b272",
+          "frames": [
+            {
+              "id": "5f29c8f9-d171-49dd-b017-de4f35c00b86",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "77c86b01-5cca-4f58-b576-beaf889f1bf4",
+          "frames": [
+            {
+              "id": "c9c26f75-b7a0-4791-9891-23c7226aa55f",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "04c150ec-4d2a-4247-8f83-05a43210df1d",
+          "frames": [
+            {
+              "id": "59e83172-db94-4879-84ce-3b232a59562a",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "fbc2a7d4-10f2-43ee-8ae6-8b489fca0a6c",
+          "frames": [
+            {
+              "id": "c1c564a3-46ee-43a6-8717-c11baa59725d",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "18af62ad-3904-478e-8e6c-4e2e1680d8ae",
+          "frames": [
+            {
+              "id": "2aac3c88-b9dd-42bb-93ba-2ab4f02e5380",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "7f9a71ac-3d22-4577-b26f-4161905376e7",
+          "frames": [
+            {
+              "id": "d28809b8-02a4-4908-96e7-e64e979bae4a",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "73f17cea-6794-41ab-8860-dc5ff391ee01",
+          "frames": [
+            {
+              "id": "0bad88b7-069a-414d-bf9c-96dc2a8b1159",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "pointer.png",
+  "width": 32,
+  "height": 32,
+  "checksum": "e751fe13ab9fbdfb3f4b521e0b2d901718e4a56f"
+}

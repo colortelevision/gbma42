@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "bb9f8e7d-7120-4cd8-be6a-6204385d1ef0",
+  "name": "NFT_GEEKER",
+  "symbol": "sprite_nft_geeker",
+  "states": [
+    {
+      "id": "33c084ba-c7eb-4369-8431-32450dbaf0e9",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "a2417df9-9f8b-4eda-9af1-7eebb121e6bc",
+          "frames": [
+            {
+              "id": "ce9e564b-98ad-4427-846f-52947c57d91c",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "44db2ec2-cc05-4d88-8d94-c376d5efa822",
+          "frames": [
+            {
+              "id": "6869b921-872e-4e45-a8ff-e553cec29ea7",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "f35cb932-81a7-4498-b049-6518f57a9261",
+          "frames": [
+            {
+              "id": "fbc18eb3-fc9c-4e1a-85f8-b4df2fa62bee",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "aa56a421-499f-4501-9c31-18ff59120aad",
+          "frames": [
+            {
+              "id": "38cb86d9-10d1-4f3d-be4b-8e10b927a9e0",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "75495e23-254b-4957-bbf9-b80fc9277e77",
+          "frames": [
+            {
+              "id": "a33f4dd9-4f91-4f33-bf8e-9b25b2b236aa",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "46931dbe-5e0c-42f2-aa8e-132a462813d4",
+          "frames": [
+            {
+              "id": "ac7c9419-14b4-413c-b4ef-9bc012ab2fa6",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "bccf1ff5-e2dc-47f5-96a6-a1f3e0e6b9ea",
+          "frames": [
+            {
+              "id": "d8ae8c54-1efe-4091-a08e-7b3f7283fb61",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "7d92d81e-5481-4299-844e-81a381b8865f",
+          "frames": [
+            {
+              "id": "3db7c18a-a4dd-4bed-9276-b730fe0b4596",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "NFT_GEEKER.png",
+  "width": 171,
+  "height": 170,
+  "checksum": "22fda987e66d4569467c371ee0d3f15b9ad6094f"
+}

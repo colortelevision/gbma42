@@ -1,0 +1,181 @@
+{
+  "_resourceType": "sprite",
+  "id": "d9430c8f-19e1-40e5-892f-7fc670a3bbe3",
+  "name": "pod_door",
+  "symbol": "sprite_pod_door",
+  "states": [
+    {
+      "id": "0411e431-5882-49ea-8e6e-558b5ac19c4c",
+      "name": "",
+      "animationType": "multi",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "f502c923-b282-4a8b-b4b3-7398caee6535",
+          "frames": [
+            {
+              "id": "6bcb65d6-118f-46bd-9e1e-289381496cb0",
+              "tiles": [
+                {
+                  "id": "90352ddf-3222-4c14-b5a7-f72a28bb2201",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 32,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "9d39de78-49a2-423e-b43c-6ec6d2a19964",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 40,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "5d65ac9a-a940-4c3e-92f6-35c88387c133",
+          "frames": [
+            {
+              "id": "c211fed6-64db-45cf-96f3-3c5e74ecca39",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "668fa6e9-89dd-468e-896c-9ea0ef2ed821",
+          "frames": [
+            {
+              "id": "a2b0c32e-7322-4b8a-ad9a-ea83938f55c2",
+              "tiles": [
+                {
+                  "id": "56cc1a4e-297e-4a51-9f4f-457cf3cb50eb",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 16,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "679d2a4f-95cb-4548-9c25-a8f23c93127a",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 24,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "373c1159-58c2-4616-adb4-852d65c0fb8a",
+          "frames": [
+            {
+              "id": "9d5ff374-aaca-431d-a62f-94a2845ba7fd",
+              "tiles": [
+                {
+                  "id": "584e1f45-35b1-42eb-b91e-9d8bea304103",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 0,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "38a68c82-dd52-44c0-b0c4-f7d134646190",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 8,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fa6434d2-8010-41b0-af8e-3a62e2b1eb3e",
+          "frames": [
+            {
+              "id": "050fe3f0-f995-48c1-86dc-c61bda980669",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "f3ce0126-e2ad-4aac-a3de-85a7b9ba3d60",
+          "frames": [
+            {
+              "id": "d6b7e111-e235-4d1d-90ac-4bc9d3bdc84f",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "bef1bc0e-305b-4b1a-9487-a10ad76d067a",
+          "frames": [
+            {
+              "id": "3c6d7b61-554e-4f04-846a-227fbb972eef",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "3ff95d08-87c9-4ee3-b6e7-e3ed9465c700",
+          "frames": [
+            {
+              "id": "9623449c-2b0f-491c-af61-3100e8919ae5",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 3,
+  "canvasWidth": 16,
+  "canvasHeight": 16,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "pod_door.png",
+  "width": 48,
+  "height": 16,
+  "checksum": "b8f3e928d6ed27502f5a431e4a35496ecebb614a"
+}

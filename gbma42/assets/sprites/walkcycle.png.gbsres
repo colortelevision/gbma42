@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "15e296f3-7aa0-4209-b569-b74ad39a6bc9",
+  "name": "walkcycle",
+  "symbol": "sprite_walkcycle",
+  "states": [
+    {
+      "id": "ec10eb4e-3ef5-433a-93d5-30b1cb0d4b4d",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "afb97154-3af2-49df-974b-ea48e3af9849",
+          "frames": [
+            {
+              "id": "11b4bc63-69b3-4627-bfc1-bdde6e76f389",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "47cdda47-4373-4734-b1c6-098aa1264f7b",
+          "frames": [
+            {
+              "id": "c26398f6-433e-4891-be3a-1b5a6eefc5a5",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "0768614c-10bc-4179-a9f4-028929fcde0e",
+          "frames": [
+            {
+              "id": "c13f5fd6-dabf-4463-8bd6-e744ef1d256a",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "f886caa8-f987-435e-a8a7-c3465ea97730",
+          "frames": [
+            {
+              "id": "0971bdf5-8d86-4536-a309-670491a71e9a",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "9ba2ee70-5e96-414a-b239-2ec3db9baf50",
+          "frames": [
+            {
+              "id": "2d7d8914-7a48-4ef6-8ced-3433c11f4f33",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "87efd4ba-7e20-495c-b3ee-21bbc6d692b0",
+          "frames": [
+            {
+              "id": "5d048e05-9666-40b5-934a-30de85365133",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "de5adad3-a7a2-4323-9f31-05d0c17d0bc2",
+          "frames": [
+            {
+              "id": "ebb42fef-7c0b-44d7-a3cf-67611c81403d",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "035ed46b-8349-46a2-abf8-e60f1d6bc6be",
+          "frames": [
+            {
+              "id": "d3b37b22-cd3f-4a9a-8484-f83b22b137dd",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "walkcycle.png",
+  "width": 64,
+  "height": 133,
+  "checksum": "002d0bd4ea46dbe337789e5b4e440dbe7811c374"
+}

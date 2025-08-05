@@ -1,0 +1,12 @@
+{
+  "_resourceType": "background",
+  "id": "e9f8cb6b-1801-43cf-a556-e9283cb9c983",
+  "name": "parallax2",
+  "symbol": "bg_parallax2",
+  "tileColors": "",
+  "filename": "parallax2.png",
+  "width": 80,
+  "height": 18,
+  "imageWidth": 640,
+  "imageHeight": 144
+}

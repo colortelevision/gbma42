@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "2dac1c71-77b1-4b73-a2ea-3b31622a968e",
+  "name": "25tagz/oldmanb",
+  "symbol": "sprite_25tagz_oldmanb",
+  "states": [
+    {
+      "id": "db3f4949-b71b-429f-a621-a08fd3435207",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "79a1d8c9-b451-434a-be8d-f396e3130512",
+          "frames": [
+            {
+              "id": "30d492fd-4e97-425a-b05d-9e611b8a5de8",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "2604b6f0-3a22-4cf2-bb3c-496acbce579f",
+          "frames": [
+            {
+              "id": "eb38740d-7173-42a9-8e48-ae24fb0c8b5d",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "e3c715e7-386d-47c6-b00a-47086c5da217",
+          "frames": [
+            {
+              "id": "51da3f83-c6c5-4d50-8b18-cb565ec0732b",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "5ffa0c73-94e2-4686-99fd-e88c647d4e4b",
+          "frames": [
+            {
+              "id": "e90dc6a7-1e90-4b8e-915b-9d26ae39f2eb",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "258584f9-a05f-4763-9e8d-7bc9bb01422f",
+          "frames": [
+            {
+              "id": "f59c8060-9352-4a9a-947d-2b6ccd5cf7d1",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "5af11955-f65d-401d-a1e4-7acae7ce49d0",
+          "frames": [
+            {
+              "id": "5bceeeca-b122-45d0-a91d-6c3ab4858e3b",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "09cb6ffc-4ecf-4fc0-a4f0-ea8734f3021a",
+          "frames": [
+            {
+              "id": "741c88a2-a664-445c-83e7-114783db8ef5",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "fba361c6-0f84-4c09-8139-db41d2a4a82a",
+          "frames": [
+            {
+              "id": "9e1175d9-7d73-4e3a-b834-d8bc5dcdd84e",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "25tagz/oldmanb.png",
+  "width": 48,
+  "height": 48,
+  "checksum": "2b8b11de6b4a376eda107e486278ce3850efa7ee"
+}

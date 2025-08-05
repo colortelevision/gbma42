@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "3209d32b-57a7-4e38-9474-a57b9a3bde26",
+  "name": "VEGETAHEAD2",
+  "symbol": "sprite_vegetahead2",
+  "states": [
+    {
+      "id": "506a3ae1-fae9-471e-865e-cc1782eacb4f",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "971f11c0-6826-4cb5-b6d4-78ecdbd885be",
+          "frames": [
+            {
+              "id": "66deeaa2-87b7-49fb-b0a7-c1f5537b7b79",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "942d0c9c-3306-4611-9f86-9bdd51716240",
+          "frames": [
+            {
+              "id": "b3c7222f-8640-4d9d-86c1-a73438037fbf",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "8b160845-80ab-430f-89dd-72931bf47658",
+          "frames": [
+            {
+              "id": "59f7f431-da9a-43c5-8277-a8fd8c7397dc",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "eebab717-4035-4a5f-8d2d-f8da5af8134b",
+          "frames": [
+            {
+              "id": "bbe3ce4c-c6fa-4d92-863f-cd17faf615dc",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "e95ed8c3-de34-4acb-859a-74eb4d0b7202",
+          "frames": [
+            {
+              "id": "420f2fb1-41b2-4cfe-a9bc-e726f3abf9dd",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "053ca9de-6da3-41de-8003-134c1c858698",
+          "frames": [
+            {
+              "id": "dda964f0-9409-4558-bb26-8299f1d0a459",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "467cb281-de2b-4555-a188-8a9d45b3b4ea",
+          "frames": [
+            {
+              "id": "473f8645-cde4-48b6-9294-a9664803bbe0",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "8411b299-3bf9-4404-8a24-d3dc6f3ad70d",
+          "frames": [
+            {
+              "id": "56afee9d-7016-49f0-a0db-4e51924e8a86",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "VEGETAHEAD2.png",
+  "width": 144,
+  "height": 56,
+  "checksum": "e7262ac20d089c30030e2a8369e3fe56474ed138"
+}

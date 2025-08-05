@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "0790174a-424a-4bd1-bae9-25deb3ecddb7",
+  "name": "25tagz/clerk",
+  "symbol": "sprite_25tagz_clerk",
+  "states": [
+    {
+      "id": "2ab46ad6-4f8b-4b3e-81a4-e3d3b545dc7c",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "86f15e4f-4bf2-4d4e-a16c-1ce076d18191",
+          "frames": [
+            {
+              "id": "7ac44334-176b-412d-96fd-1813c0b52787",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "e2a1b197-d601-499a-8df6-ae53da5aa5ee",
+          "frames": [
+            {
+              "id": "1a0ba9cf-731c-4578-b095-f4922433ec82",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "0bee1eec-9fa2-4905-905d-2810f787c5b9",
+          "frames": [
+            {
+              "id": "18717629-eb2f-44c8-876e-9946bb26e10f",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "b8e410d1-da41-427d-afc7-89568dae9019",
+          "frames": [
+            {
+              "id": "9a07f96f-be8d-4570-9a4b-149308864d9f",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "671cf106-256e-43d5-be15-e3a7f3d11404",
+          "frames": [
+            {
+              "id": "fb4c69c2-1239-412e-8367-d7c12299c491",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "9e8a141d-c2f3-4e5a-8984-b579130eae07",
+          "frames": [
+            {
+              "id": "8f7ce122-cfa4-4413-bafa-301560934d85",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "c94fc75d-d91a-4f4f-ba35-b07b91e93896",
+          "frames": [
+            {
+              "id": "75460424-ecdf-4974-82cf-9f65bf2af14a",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "44b4bf0d-c487-48f5-898b-6ad2c9588a6d",
+          "frames": [
+            {
+              "id": "182aaef2-bdda-41ee-b9f4-0f26223f43f2",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "25tagz/clerk.png",
+  "width": 16,
+  "height": 48,
+  "checksum": "1f6ca54c4c3813bdd54816443ae76802a0b7aadc"
+}

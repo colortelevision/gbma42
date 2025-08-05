@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "41872d24-ef7b-4539-812b-7c8a92e1ec67",
+  "name": "BONHAM",
+  "symbol": "sprite_bonham",
+  "states": [
+    {
+      "id": "e04a3c9e-e7d7-4ccc-8f00-bfc307c6e377",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "4faa015b-0d45-4271-a6a0-b2430993ad58",
+          "frames": [
+            {
+              "id": "feff421f-cdf0-4ef6-a28f-82604c408b7b",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "08296da4-500a-444b-a7ff-84d0bf4340f6",
+          "frames": [
+            {
+              "id": "d3e8027f-e40c-4807-bf6e-22a4e8c5ad3c",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "9c9f426b-2f88-4bf0-a6e6-342db2bb932b",
+          "frames": [
+            {
+              "id": "e47a7198-beb4-4a76-81a9-71f7626dea39",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "45e732a4-6af3-45b7-b3e7-2ef285123681",
+          "frames": [
+            {
+              "id": "736e323a-b82b-4d96-ba92-a762444ac413",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "415464af-73b1-4cfc-bfc1-64c0bf8cf0a0",
+          "frames": [
+            {
+              "id": "a275555d-a80a-47b0-a263-1bca5454f4ab",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "523320c6-3514-4f08-a1b5-7bfbb6c19155",
+          "frames": [
+            {
+              "id": "f5ed066a-da23-4054-8061-1690422ebdbd",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "a4f392e6-6bf2-43a6-8a9f-4d4d301ffdc4",
+          "frames": [
+            {
+              "id": "908bf39e-c11f-48fe-9bbd-0b156d22124e",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "3f0b9706-c6a5-4e0d-8f32-bbbca65fbb0a",
+          "frames": [
+            {
+              "id": "9005b732-8e34-47dc-b589-5ff3fc8564b7",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "BONHAM.png",
+  "width": 46,
+  "height": 40,
+  "checksum": "19a38a09232c8eb68ec5da518bb5255ce3f4e579"
+}

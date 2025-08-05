@@ -1,0 +1,158 @@
+{
+  "_resourceType": "sprite",
+  "id": "0af51b32-7d1e-4509-82e4-4ff13d93ff4d",
+  "name": "keyboard 2",
+  "symbol": "sprite_keyboard_2",
+  "states": [
+    {
+      "id": "a15c9fdc-fcfe-402f-a01d-a5f3dad62471",
+      "name": "",
+      "animationType": "fixed",
+      "flipLeft": false,
+      "animations": [
+        {
+          "id": "c8bb4b6f-34d8-4c11-9f4d-1f33d51104b1",
+          "frames": [
+            {
+              "id": "c65ed2c2-a3c5-4d56-a34c-8acbe4e6d139",
+              "tiles": [
+                {
+                  "id": "ca3d618d-a5aa-40e4-b900-4ca690766974",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 0,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "45f7e142-4133-4bf8-8816-8ba3e541e30c",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 8,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            },
+            {
+              "id": "212f48c8-f2f0-417a-849c-50d37715cb36",
+              "tiles": [
+                {
+                  "id": "deab45e4-3d01-4466-898f-71690d16425f",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 16,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "e7380cba-ee05-403d-8acb-5b58fd077fda",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 24,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "f30de7ee-6b54-42bb-978f-2ac8077b4e1e",
+          "frames": [
+            {
+              "id": "6526aaed-e7a5-4fff-9594-42b04ba0ad17",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "eea1f1bd-36df-4c1b-986e-95aa722e7e88",
+          "frames": [
+            {
+              "id": "322a77b3-4845-4f77-a247-93cba40e0b04",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "8acb9071-27cd-4523-84f2-7936b7ee8980",
+          "frames": [
+            {
+              "id": "0e60ac44-423c-47d2-acc8-56a96122aea0",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "c4ba8245-4952-4c65-ab7f-29f89ca23380",
+          "frames": [
+            {
+              "id": "0452a477-f356-4ae1-a80b-c080d73e6f87",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "3d5053a1-866b-40f0-991f-ed5608fd762b",
+          "frames": [
+            {
+              "id": "0221e6ea-43cd-4649-ad4e-26b26f221696",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "61da9886-c7f1-4419-bbf0-6b0e1de18d5a",
+          "frames": [
+            {
+              "id": "d1ca32c6-0115-4f4f-8373-086f956cd7f7",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "95b25416-c86c-40d4-8c3d-438e641ec99b",
+          "frames": [
+            {
+              "id": "81bc4d32-958a-4cac-a991-0398ef466a9e",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 4,
+  "canvasWidth": 16,
+  "canvasHeight": 16,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "keyboard 2.png",
+  "width": 32,
+  "height": 16,
+  "checksum": "d34424c9198884f4d77733646ce8e5206cb1fdc3"
+}

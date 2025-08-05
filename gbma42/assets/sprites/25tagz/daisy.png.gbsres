@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "1e9ef69e-2306-4501-83f3-1f50b7049db6",
+  "name": "25tagz/daisy",
+  "symbol": "sprite_25tagz_daisy",
+  "states": [
+    {
+      "id": "7d2d649d-26e9-4f0d-acd3-778b8ea04f37",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "12babec1-faa1-46b3-b067-eda07fd01e55",
+          "frames": [
+            {
+              "id": "6b476ed4-4ed6-4ff9-bb4e-dfa7c130b780",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "044cad3a-05bf-4387-9282-742ccc21e3a1",
+          "frames": [
+            {
+              "id": "c6791567-bf10-4c07-b05f-77ccda9a00ab",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "528d5667-8932-4461-87f3-4e4fe6a0f166",
+          "frames": [
+            {
+              "id": "fd3ce72c-40f2-4767-b4eb-38b9cd5972aa",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "347e8e7a-bb30-4c41-8486-01c27a9bbaa0",
+          "frames": [
+            {
+              "id": "94482e71-3b08-441b-984e-a36dcaa60fc6",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "92965bda-6e05-4b56-9d90-b8ab77667eac",
+          "frames": [
+            {
+              "id": "9349815e-6f6f-4a6a-8ad3-118084a3bc06",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "0bbadc8b-2c3a-4993-8ec8-b5c0facda9f4",
+          "frames": [
+            {
+              "id": "c9938cc9-beed-46cb-8ee4-17034f770ace",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "8fd1dae2-4896-4577-b4b5-a36c31be1abc",
+          "frames": [
+            {
+              "id": "cb9a9d2f-fa76-467d-a5a5-c8af5aa86928",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "44cd0f59-4a57-4bf2-a6a1-d6ccefe44c7f",
+          "frames": [
+            {
+              "id": "51e583e7-6fbf-446a-85b2-37fc45ba298e",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "25tagz/daisy.png",
+  "width": 16,
+  "height": 96,
+  "checksum": "d780e4a08291719b04bde40f1bfac56dff9e33e9"
+}

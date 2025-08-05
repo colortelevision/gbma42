@@ -1,0 +1,12 @@
+{
+  "_resourceType": "background",
+  "id": "87941d20-a51d-453c-b6ca-b481672604f3",
+  "name": "djunitbanner",
+  "symbol": "bg_djunitbanner",
+  "tileColors": "",
+  "filename": "djunitbanner.png",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144
+}

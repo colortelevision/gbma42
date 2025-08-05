@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "f43da8e6-8264-43f7-bcdc-3fd55f93f8de",
+  "name": "milkhouse/25-JADEWII",
+  "symbol": "sprite_milkhouse_25_jadewii",
+  "states": [
+    {
+      "id": "30db115c-acd1-4cd1-a46c-7b24eaa68409",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "487c0d08-10e4-45f3-a077-1f551853bcdd",
+          "frames": [
+            {
+              "id": "8bdff328-191f-4564-bfaf-b70a7f67f96d",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "c44f6b57-7779-42c3-82f9-191676225af3",
+          "frames": [
+            {
+              "id": "bfedd1a1-5af8-4103-9be7-833f411eb5ec",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "b547ef31-4925-45b5-9c1c-495630b356e4",
+          "frames": [
+            {
+              "id": "18801462-71b0-482d-9910-a3295eb47193",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "b3e1b86b-07a3-4d16-ab6a-eb674fc39c79",
+          "frames": [
+            {
+              "id": "0dbf28d1-0ae2-49ef-9b16-19ef48aa3b1d",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "edf9e93d-3a69-4d7c-b8ed-87a2dcd5d467",
+          "frames": [
+            {
+              "id": "486e37e9-662b-44ed-8579-db4a13a4caa0",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "c82defbb-4ea5-4b02-8125-cad214495cea",
+          "frames": [
+            {
+              "id": "87acc334-18cc-4d3d-89be-0df8347936ba",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "eb3ef201-6f70-4cfe-8a23-543c887e7196",
+          "frames": [
+            {
+              "id": "cee9d94b-be8a-4338-99da-c94ec311e788",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "0e3ff940-0f44-4fcc-80ed-d851da809000",
+          "frames": [
+            {
+              "id": "48d8e28c-8a2f-4672-a018-452a98e6c328",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "milkhouse/25-JADEWII.png",
+  "width": 144,
+  "height": 144,
+  "checksum": "5a0d549219c543faf737e775edbbaad118381d81"
+}

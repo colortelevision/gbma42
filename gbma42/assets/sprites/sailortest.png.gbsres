@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "909e6da0-9c81-4309-a09a-ecc5f9d5ebe6",
+  "name": "sailortest",
+  "symbol": "sprite_sailortest",
+  "states": [
+    {
+      "id": "3b91ca69-942f-423e-bbdb-2a4ad2b1a508",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "a2e2cc5b-4a9d-422b-8992-6c618ecd982c",
+          "frames": [
+            {
+              "id": "724cc064-c88e-4b8d-b1e2-f7ee4d852a40",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "3abf3259-fd42-4abf-8cf2-a58878219e78",
+          "frames": [
+            {
+              "id": "bea1fc9e-efe1-480c-8cbe-69987c52a933",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "90840e8e-0d4e-41e5-95e1-97e965967019",
+          "frames": [
+            {
+              "id": "bd572b54-420d-435b-a1d8-4b27fd68594a",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "9c2f1e12-602c-404a-83a0-a87433bbb06a",
+          "frames": [
+            {
+              "id": "b03c0c06-f50b-4cfa-9c02-b3615050b7dd",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "e2b2166c-56a9-494c-9c62-c4ff594196ee",
+          "frames": [
+            {
+              "id": "93ac93c2-69df-45e6-a495-8b1403fe44ac",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "4635efc5-ebaa-4d16-ab82-f7a41a2b7f25",
+          "frames": [
+            {
+              "id": "7ddfe5cf-8589-400c-866f-fa589fa376a0",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "c83af486-dd8a-4d8d-a084-8236aea5ae62",
+          "frames": [
+            {
+              "id": "c1bace34-ebd6-4619-adcb-20ec644f3169",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "9634415c-29d1-4030-9625-4d7a5a818253",
+          "frames": [
+            {
+              "id": "397dae33-479b-436f-a5c6-93743458c385",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "sailortest.png",
+  "width": 120,
+  "height": 284,
+  "checksum": "b3a933f86cd4ed1e85abbab496ed37fe2b8629a1"
+}

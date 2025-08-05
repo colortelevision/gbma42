@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "f93c7f75-642e-4cc7-ad89-c73c400f8e40",
+  "name": "25tagz/guard",
+  "symbol": "sprite_25tagz_guard",
+  "states": [
+    {
+      "id": "68ab0d34-1a5e-43ef-b80d-d0c967fe776f",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "314cce2a-937c-4189-be20-5c2cf35c7012",
+          "frames": [
+            {
+              "id": "60b8d1e4-45de-4917-8705-8eece2816cf3",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "8eb544fd-17d9-4cb0-9ae5-2e55c4b82cc7",
+          "frames": [
+            {
+              "id": "c25c5e55-fa8b-4862-a42b-127c0c9597a9",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "ab8c9f38-fca1-4472-a868-fb302c863d63",
+          "frames": [
+            {
+              "id": "fc6aa58b-f681-4057-9d7a-19bc3a5e5fd0",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "01e04be2-ecc6-4c57-a3dc-26342606e46b",
+          "frames": [
+            {
+              "id": "5d6ab7a3-09ee-4868-b0c3-f19219f0d1a6",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "f829a4f5-e609-4775-a46b-97ecf93713e6",
+          "frames": [
+            {
+              "id": "8de325bd-0760-4dda-9cd6-cbe578af41b6",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "16099d1a-0c5b-4038-a72c-4f63c385b2aa",
+          "frames": [
+            {
+              "id": "232a0dd1-f373-4b07-afd7-1adcead04caf",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "061a3531-3b95-4dde-80af-28086fd93325",
+          "frames": [
+            {
+              "id": "9654beec-2263-4a8b-9edf-eb7c1158cf3d",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "f6580080-80f7-4483-b990-758f3ab70c9f",
+          "frames": [
+            {
+              "id": "38a0c4ed-6447-493e-b4b8-6cb2588f7948",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "25tagz/guard.png",
+  "width": 16,
+  "height": 48,
+  "checksum": "986eb43e0013ea9a6a2937e8e13a380199513332"
+}

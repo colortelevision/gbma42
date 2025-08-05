@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "0eb7cf67-839c-426e-835b-df18f0161e2f",
+  "name": "25tagz/lass",
+  "symbol": "sprite_25tagz_lass",
+  "states": [
+    {
+      "id": "9b448f3b-ea9b-4393-acd5-90ffbb8a9a34",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "3246e76c-a4ec-4a3b-89b9-ec40b4e277dd",
+          "frames": [
+            {
+              "id": "d551976d-0435-439c-8b16-5bd456fc043e",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "325f191d-a93a-4df4-98c6-3a27e55bc6d7",
+          "frames": [
+            {
+              "id": "a9a2e2c9-a35c-4352-840a-34ca997408c7",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "76ee5e95-b014-488a-9dad-e9fc3b4126dd",
+          "frames": [
+            {
+              "id": "1fb7d1f4-154f-4e79-8f91-26efe569aed3",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "b323dacc-1728-489a-bd61-ca89d4f36988",
+          "frames": [
+            {
+              "id": "96c59eea-3fa7-446f-bea8-8803375bcae2",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "62db855a-851c-4699-9fbf-f5647da0d990",
+          "frames": [
+            {
+              "id": "dfc5c78c-6bf9-43a4-84ff-c32ba04263dd",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "b9f1443f-981e-4ed5-a5ee-b7cdee75ee15",
+          "frames": [
+            {
+              "id": "e55c5f88-98ed-4dfd-b6b2-2841968713e6",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "57b6d4f6-d377-4423-9d34-191157bed5d0",
+          "frames": [
+            {
+              "id": "9f9af180-9528-4fed-8b5e-a223038f9fc7",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "8bc97cf3-0f41-4c3b-add8-af630c198b99",
+          "frames": [
+            {
+              "id": "3e061ec3-1851-48a1-a537-33a18bbf528c",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "25tagz/lass.png",
+  "width": 56,
+  "height": 56,
+  "checksum": "7390e54d4e03dec508b5d089c4095abe7911a21f"
+}

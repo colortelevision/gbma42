@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "b873620c-cff0-4feb-9cc7-88b1b6dd11a9",
+  "name": "slide_numbers",
+  "symbol": "sprite_slide_numbers",
+  "states": [
+    {
+      "id": "f1477489-43fb-4d44-80d6-f795c78a6af4",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "15861c2d-4dfe-4615-aaeb-b68b10368027",
+          "frames": [
+            {
+              "id": "9710babc-cecc-4bf8-a5c1-35c770858560",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "3ba6e975-d789-4b6a-ab17-b87586022e4a",
+          "frames": [
+            {
+              "id": "60100c16-0618-48a2-9643-afff3cca2e5e",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "3c15676f-717e-4496-96d4-2be8850c7eb9",
+          "frames": [
+            {
+              "id": "59ee20de-272f-47ad-aa5a-4602b6146f9d",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "a2b4eb6b-10a6-4847-a689-4cd8312afdb5",
+          "frames": [
+            {
+              "id": "0b3bdf34-8085-4184-a99f-226187f80ab2",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "c7b712ef-6c38-459d-a414-8d1369e48faa",
+          "frames": [
+            {
+              "id": "62d109d3-cbfd-4835-818d-2250c6ba27a7",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "b4400077-f5b3-49b7-b01e-43c5224b9255",
+          "frames": [
+            {
+              "id": "0a2bb5c6-eee8-47dd-87a2-14a3de9caa51",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "4be7fe44-3ad2-4e31-b515-b430dae590c4",
+          "frames": [
+            {
+              "id": "8fc78e66-78f0-430b-9738-a0f547e29cc2",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "5c1953a3-8836-45ef-9fd5-df7c21e02b76",
+          "frames": [
+            {
+              "id": "17a2c7cc-9fb0-42eb-9fec-157e41f78f4d",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "slide_numbers.png",
+  "width": 64,
+  "height": 64,
+  "checksum": "fdbed17bdca62dca1d3ab716c7872cefa939b0f9"
+}

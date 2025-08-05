@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "9cc08f82-a103-49ae-a8fc-6ee19719b9b4",
+  "name": "elephant",
+  "symbol": "sprite_elephant",
+  "states": [
+    {
+      "id": "ff21ba97-c017-41e2-aca2-3a5cf8bdce39",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "d49d89c5-4237-4e8e-8710-f945cae4bb72",
+          "frames": [
+            {
+              "id": "90a6d218-ca20-4bb2-b7ee-dfa81b0a5adb",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "d2d05e73-bf62-4092-98dd-0694367a5a5c",
+          "frames": [
+            {
+              "id": "87570665-5309-4ba2-8964-93500673528a",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "e84cced6-5457-45c3-887f-abac76137f39",
+          "frames": [
+            {
+              "id": "d0ed0f8b-abec-4352-aa1e-9a8dc36b2dbe",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "6769ed26-7e37-4b17-be4d-81162a7c3611",
+          "frames": [
+            {
+              "id": "2527db96-7380-402b-8890-3f970ab45d4a",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "d8df68d5-51d7-4629-859a-7c0fa079a555",
+          "frames": [
+            {
+              "id": "3d8809b6-e2fa-4eac-bc1e-f5ef2867839e",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "059001f0-aba1-4b45-88b1-a47e6ed7af15",
+          "frames": [
+            {
+              "id": "7848603b-01cb-4620-9ae7-a4e29c557ca2",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "4d4538ef-7ee2-43e9-a1ec-0e7fc73bdb36",
+          "frames": [
+            {
+              "id": "f3628e44-00d9-4dcf-affe-d0198fbeb05f",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "53be538e-a948-4fe4-a924-019afb1bac6d",
+          "frames": [
+            {
+              "id": "72f34cad-2b20-4aef-ac43-e300aeb2e671",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "elephant.png",
+  "width": 504,
+  "height": 48,
+  "checksum": "545bf3ca94b828d641251637eee6f85b35953da1"
+}

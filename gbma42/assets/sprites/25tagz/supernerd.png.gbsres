@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "940b094c-6da5-4ac4-9b5b-b7145bf24c8d",
+  "name": "25tagz/supernerd",
+  "symbol": "sprite_25tagz_supernerd",
+  "states": [
+    {
+      "id": "047f82a7-0101-40ba-90bc-29ea758468d2",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "2131cdce-1535-4e87-ad11-39d54d3bb234",
+          "frames": [
+            {
+              "id": "92b5d15a-fbdc-4956-b731-6e90f90690ba",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "ad4b93bf-e718-41c0-ac7b-80cd5b7d8ba9",
+          "frames": [
+            {
+              "id": "76ab4f07-aad7-4c04-891a-699b44b39321",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "57eeb405-2b36-4c07-b634-22098d54e2da",
+          "frames": [
+            {
+              "id": "b9c7c5ed-837d-475a-88c5-4e6ee741cd92",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "c839d0bd-928f-4ad3-868a-614758a05eda",
+          "frames": [
+            {
+              "id": "688fe06a-beb7-4ac2-aa3e-cbc77a2b93cd",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "b807f6c4-98a3-49fd-944c-8687ba9b80a5",
+          "frames": [
+            {
+              "id": "4fc98943-258b-4616-a36c-750128bd851f",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "10282033-f1d8-4358-a744-612109e5c6d8",
+          "frames": [
+            {
+              "id": "2a930ffb-1c55-4589-bef8-c7c5f1339e61",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "5f70caea-9397-4483-a818-172ed01aeed9",
+          "frames": [
+            {
+              "id": "d5b58559-5039-49df-bebe-f04beadf663b",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "a15f4f9e-b1d4-413a-8678-43075513032c",
+          "frames": [
+            {
+              "id": "af9ba6b5-4017-4913-8534-5b5776927e11",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "25tagz/supernerd.png",
+  "width": 56,
+  "height": 56,
+  "checksum": "e6c60ad8147d483e2958bc0b32f7722930797174"
+}

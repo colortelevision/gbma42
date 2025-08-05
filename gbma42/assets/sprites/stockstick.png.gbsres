@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "2f8fc845-cd5b-4a59-b1cf-7599a863555d",
+  "name": "stockstick",
+  "symbol": "sprite_stockstick",
+  "states": [
+    {
+      "id": "2802399c-2325-4f20-b370-41760c5ecfd9",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "e53d6f14-4ead-4862-8b12-53410e404401",
+          "frames": [
+            {
+              "id": "5c1a74a0-4554-49b7-a76b-05c4e515a48d",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "fb2a27d7-7de8-4937-929f-f0db175d41bf",
+          "frames": [
+            {
+              "id": "f2c6bc08-c082-4ab8-aca2-8af343a52f4f",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "1f178db4-ca53-4f82-a972-2bf79d86b9a8",
+          "frames": [
+            {
+              "id": "d1da444a-9266-46b3-a635-fbbfced8979c",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "6284f171-20e0-469f-8fd3-65d247254b77",
+          "frames": [
+            {
+              "id": "d955fcef-9574-4626-965a-9a5008a262d1",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "86587504-6ce6-40ee-8c35-5d4b9b282b03",
+          "frames": [
+            {
+              "id": "248091ed-5514-410a-8fea-93b1d880c0a3",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "41f7f3e0-46ca-4380-906e-cc493a648514",
+          "frames": [
+            {
+              "id": "8c59fd3d-faa2-4fa8-8cbd-a74999c157fe",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "1b88f78f-76cd-428a-b572-fe7fef84e386",
+          "frames": [
+            {
+              "id": "1a31aced-6010-470e-88e8-672fe8cfc4ab",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "b00be42d-aaae-4ec1-bd85-548d91ddaae2",
+          "frames": [
+            {
+              "id": "e35bc78e-9413-4b6a-8f2c-4ec9e6749261",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "stockstick.png",
+  "width": 96,
+  "height": 96,
+  "checksum": "2cf1e613b36273c4d5c5ecc5487fe93a50147dfb"
+}

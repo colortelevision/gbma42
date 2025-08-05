@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "94a8c155-4f3e-4022-97d6-d71ec7a37a60",
+  "name": "PLANT",
+  "symbol": "sprite_plant",
+  "states": [
+    {
+      "id": "d6cc1455-28d1-4908-887e-801424e01348",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "3d3b20ee-9141-4be7-9b41-a9e80d511320",
+          "frames": [
+            {
+              "id": "d746f75e-5771-4a42-ae45-767f894c0400",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "32b1cbfc-417c-46eb-a463-b1a0954ace10",
+          "frames": [
+            {
+              "id": "9298d88e-2c17-4d64-9408-a30094e22160",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "0e964449-36d4-4c50-91f9-d69f955bc408",
+          "frames": [
+            {
+              "id": "2d4dd596-52ed-4213-b77a-26c3d273fbc4",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "da646f0f-bcb1-4310-8e86-56dc55baefdb",
+          "frames": [
+            {
+              "id": "e7cb1b40-4dfc-4d64-b8cc-6cdf6e26715a",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "8163be29-ae80-4bbe-a16d-30777398afbc",
+          "frames": [
+            {
+              "id": "0b000826-05c6-43fc-b621-78c39bf37d71",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "0d92dd2e-8995-4e2a-9dc7-1229f6469f75",
+          "frames": [
+            {
+              "id": "ac38e9a5-3ef7-4fd1-a147-a3ed5e5d7c1e",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "b52d4c93-875a-4d11-9c14-bca840f09602",
+          "frames": [
+            {
+              "id": "a3b3dfbf-0cd7-4097-a3ba-083ed9d7bf41",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "be476e90-6e2a-4748-b6d4-1456d07a9582",
+          "frames": [
+            {
+              "id": "4f2eb15b-ab65-4ec4-96c8-44b1c3c7e9c2",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "PLANT.png",
+  "width": 48,
+  "height": 48,
+  "checksum": "11404362b36686e1c2282d4e3b465910e41f7919"
+}

@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "2cc77233-5a5e-40c0-b88e-07caa9656cb7",
+  "name": "IRL_anime poster pixel art",
+  "symbol": "sprite_irl_anime_poster_pix",
+  "states": [
+    {
+      "id": "a270034d-4d59-426b-b27e-cf1a96627d7e",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "c4b5587b-ab79-4c8b-8a36-536b336ab1e9",
+          "frames": [
+            {
+              "id": "3409ad68-0cf9-45a9-b472-d8ec4f7d6c2b",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "4d486c5c-9713-491b-af38-3a2b47455112",
+          "frames": [
+            {
+              "id": "6c74d42f-2b0e-4b0b-8347-00d919dedba7",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "699ba1a6-c0ed-4b7b-a722-ca182f9ff07a",
+          "frames": [
+            {
+              "id": "3df81a13-0be1-4e0c-a40e-dced9bf419aa",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "7ea87bc6-37f5-4a0d-be56-61583fe808d0",
+          "frames": [
+            {
+              "id": "182975de-c5a3-4e80-b04e-47b847aaf356",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "060d2706-e893-41e5-bc9d-8326bd001c10",
+          "frames": [
+            {
+              "id": "036adb95-ff8a-4466-90aa-e2e350189fb7",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "4236b1af-7d08-4777-ad01-99691354a0fe",
+          "frames": [
+            {
+              "id": "fc5c88b0-160f-410f-a4f3-0fd1f5853e29",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "ea673451-3082-436c-bdb9-7776cad822b7",
+          "frames": [
+            {
+              "id": "68cc5543-8ad9-4f18-a232-dc41220e85e7",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "060e4102-d0b1-401b-bb75-f986591385a7",
+          "frames": [
+            {
+              "id": "25e3843c-850e-44c5-b888-4a32cc57bd4b",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "IRL_anime poster pixel art.png",
+  "width": 94,
+  "height": 144,
+  "checksum": "94a27c3b00072ff0397585026d67709590ced6c9"
+}

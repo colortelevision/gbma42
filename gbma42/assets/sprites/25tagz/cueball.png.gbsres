@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "24957970-ce55-413e-b54b-df5744d762c6",
+  "name": "25tagz/cueball",
+  "symbol": "sprite_25tagz_cueball",
+  "states": [
+    {
+      "id": "12bf3279-c68a-4284-875b-b7ce04407533",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "75f8af1f-2e95-4368-99b8-9f5dfefa7bfb",
+          "frames": [
+            {
+              "id": "e498b99f-7440-44f5-bbb0-953ad22796e7",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "f45ab4ad-8d9e-456e-8ca6-2731b1780a79",
+          "frames": [
+            {
+              "id": "cb4bdab1-f543-413d-8253-158ff5df0923",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "7884324c-649c-4564-b895-7e1cf48df6a4",
+          "frames": [
+            {
+              "id": "bd6cc94d-6c63-45e0-86a5-b2ec89b88fb2",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "7e4d6928-fa53-4f0e-acb8-7a74a872411b",
+          "frames": [
+            {
+              "id": "1195b672-3f7c-4872-8ac0-8fa8e1681d86",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "516cf5be-9101-478c-9e15-1f28d31a1957",
+          "frames": [
+            {
+              "id": "81310ab0-8cad-4b5d-9656-755905f12dd1",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "cd0944b7-fbfc-49ce-8379-99ceca486eb7",
+          "frames": [
+            {
+              "id": "3222e4b3-2df0-4510-b278-3dc3ae5796a8",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "9ca9e601-ea3f-4ad9-8891-e143a1f34667",
+          "frames": [
+            {
+              "id": "edb112b8-40d7-4a55-954b-eeb5f6305cdc",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "edfe7853-928d-43ab-b902-3a6b60b173d5",
+          "frames": [
+            {
+              "id": "e6e0ec29-353e-4f2a-86c9-ff36e7451486",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "25tagz/cueball.png",
+  "width": 56,
+  "height": 56,
+  "checksum": "dcb6d71bef3d286def104489f471c67e2b3a8115"
+}

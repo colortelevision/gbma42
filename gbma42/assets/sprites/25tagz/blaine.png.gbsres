@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "226ce759-7186-495d-a93a-48848560524b",
+  "name": "25tagz/blaine",
+  "symbol": "sprite_25tagz_blaine",
+  "states": [
+    {
+      "id": "dafee3ca-d4e0-48ad-a424-1edb5fccd853",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "04a19040-284c-41ac-b736-e42990da95d2",
+          "frames": [
+            {
+              "id": "07ae0ad8-ce31-4df8-ac1f-3301ce1df16e",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "683ead1e-1d6f-4e1e-8ca3-fd07b56080ef",
+          "frames": [
+            {
+              "id": "39f3b9d5-8a1d-4429-baab-4d46ddb41bd7",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "48566a81-9f74-4d20-a733-a88d94e0b355",
+          "frames": [
+            {
+              "id": "40089674-a8cd-44ce-967d-9a4ef9f1b6a6",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "37c6995b-2d36-40bc-8ff6-23647f6c78e1",
+          "frames": [
+            {
+              "id": "e40355ff-9ac3-4cee-a802-ddfdd2c0d794",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "cf543d87-4bde-4b38-91fb-b24f0693895b",
+          "frames": [
+            {
+              "id": "09ccf9e3-ad1e-41ec-9a1a-eaadb58fa21c",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "d74f2e57-3604-42bc-8a1d-bd6f02e4c774",
+          "frames": [
+            {
+              "id": "771e3797-9388-4d13-8a4d-5f5dc8c3594c",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "ffe0a62b-a31a-42e8-88ee-9a182ce29af9",
+          "frames": [
+            {
+              "id": "25f03d90-fd7c-4ec5-ac73-7d174076822f",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "07d7ba2a-192b-4694-8925-b2f7037d03ec",
+          "frames": [
+            {
+              "id": "61266d80-3695-484c-a9bc-57722e4bb2bd",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "25tagz/blaine.png",
+  "width": 56,
+  "height": 56,
+  "checksum": "0b0abf782c864b03a3952b11e16e4e87258bec81"
+}

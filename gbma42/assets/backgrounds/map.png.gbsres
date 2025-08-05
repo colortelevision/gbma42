@@ -1,0 +1,12 @@
+{
+  "_resourceType": "background",
+  "id": "173aa515-42fe-45ff-80f7-ee11764f1d21",
+  "name": "map",
+  "symbol": "bg_map",
+  "tileColors": "",
+  "filename": "map.png",
+  "width": 120,
+  "height": 18,
+  "imageWidth": 960,
+  "imageHeight": 144
+}

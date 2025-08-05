@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "f8866e3a-9099-4a0a-aa63-0a55cdde8ff2",
+  "name": "25tagz/jr.trainerf",
+  "symbol": "sprite_25tagz_jr_trainerf",
+  "states": [
+    {
+      "id": "dee4063c-a7f2-4176-831e-8cbcb7dea0a9",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "8b064f7e-7c0c-4142-b1e6-fddc5c91c3ba",
+          "frames": [
+            {
+              "id": "45c40b48-5545-4008-af37-739a187784e1",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "92f254a2-2f71-4010-b748-f4305ca2efd5",
+          "frames": [
+            {
+              "id": "67e0e0c4-4262-4076-b7ca-f66b971f8001",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "36bdd2d3-f17d-46e5-ad0f-7b05b4ed9089",
+          "frames": [
+            {
+              "id": "7b8803ca-ab41-4e9b-b5d9-75430decfc29",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "0a48aa8a-867c-4ee5-80b9-d36d7f619ce2",
+          "frames": [
+            {
+              "id": "c1f6f520-7cc3-41f6-9c19-c7a954f5652a",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "b0dffe2d-cdee-45cd-9d4d-50e72c34697f",
+          "frames": [
+            {
+              "id": "32cd3c9f-4d79-4a82-a757-8710a498694c",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "13ec3a71-78e6-4652-9d4f-f0edba97e25e",
+          "frames": [
+            {
+              "id": "9a73a348-8595-4732-86ab-d38ceaa4564e",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "7535d42a-4f8c-40ae-954f-0d01193034e0",
+          "frames": [
+            {
+              "id": "87ffab81-7284-49f7-aa7b-499d28bda1f5",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "e3a4c6e6-7fa3-49d5-ae4a-bc780c9d877e",
+          "frames": [
+            {
+              "id": "a26a580f-5397-4965-85ae-c99bf6a6ee8f",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "25tagz/jr.trainerf.png",
+  "width": 56,
+  "height": 56,
+  "checksum": "5957e5571a15817a04f76a85e505e323168b3a3a"
+}

@@ -1,0 +1,12 @@
+{
+  "_resourceType": "background",
+  "id": "0e06017a-0cc2-48d5-a6a2-d87d67e46111",
+  "name": "bkgrd",
+  "symbol": "bg_bkgrd",
+  "tileColors": "",
+  "filename": "bkgrd.png",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144
+}

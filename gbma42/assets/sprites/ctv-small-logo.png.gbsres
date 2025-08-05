@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "03e705c5-0593-4c8d-9824-f80dc5a45d4d",
+  "name": "ctv-small-logo",
+  "symbol": "sprite_ctv_small_logo",
+  "states": [
+    {
+      "id": "591b0e1a-8c29-4c31-9a07-adf9ac547257",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "a2371ef8-fb9a-4370-8fd5-b3c8acb344ef",
+          "frames": [
+            {
+              "id": "c89b470e-989b-4b59-b82e-be335b094e17",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "f5db579e-bce4-4f4c-8905-1a16475f923c",
+          "frames": [
+            {
+              "id": "e8b46290-a4ff-49fb-906f-b2accb8169e3",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "64c7adc9-e3bf-4b46-a06e-a702d50db057",
+          "frames": [
+            {
+              "id": "9d6c9aac-9beb-4bf9-9e5e-6834389cac98",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "1516308c-e1bc-46db-bbea-6e5b12216abc",
+          "frames": [
+            {
+              "id": "835e0585-8a22-4e67-b11f-99f996ecf272",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "47930be4-1bc0-417b-b6b4-8494103f2adb",
+          "frames": [
+            {
+              "id": "fdb900ec-44a3-40b2-a0a2-f028e3a80d6c",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "88b48b2f-14a2-40d2-b147-c1e20a1b82fa",
+          "frames": [
+            {
+              "id": "147f7550-f7f6-4615-ac85-98c1bf5e9785",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "b4320c7f-5e43-4cd9-83b2-849f56a2d55c",
+          "frames": [
+            {
+              "id": "7748b75b-cefa-422a-bafa-eab225a9867b",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "c469a7dd-5a13-41e2-8aba-15457b5e50f9",
+          "frames": [
+            {
+              "id": "909f8567-b3e3-4f85-a2ce-84cf63a06d4a",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "ctv-small-logo.png",
+  "width": 16,
+  "height": 8,
+  "checksum": "ecee4ecb2e8f3d0a045df7487f199133b4da5d9b"
+}

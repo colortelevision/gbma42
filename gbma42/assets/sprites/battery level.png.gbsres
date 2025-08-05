@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "20d8d369-4918-4421-b848-58f9ceccc5f8",
+  "name": "battery level",
+  "symbol": "sprite_battery_level",
+  "states": [
+    {
+      "id": "2c2cc124-70fa-42d3-8f7c-a59e599f6127",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "a562b8a7-b50a-4dac-b661-5eaa9fc3a19c",
+          "frames": [
+            {
+              "id": "d09e90f8-18e3-4e8e-908c-b47e8f3f20b4",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "ab4a9333-f134-427b-ac76-4a5d3d8cac3f",
+          "frames": [
+            {
+              "id": "d85c2b7d-f16c-4ca5-bebf-6bed3a1ca792",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "ffe8537b-34b1-4ab8-9d2b-ab5c6b87b731",
+          "frames": [
+            {
+              "id": "14092924-3461-4189-814b-d86c3abf030a",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "2e0645ca-e452-4169-89e7-3f6313e93ea4",
+          "frames": [
+            {
+              "id": "95557cc8-b7d5-459a-869a-95a6ff28f358",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "86944e11-e26e-451e-abba-0c553fc9de90",
+          "frames": [
+            {
+              "id": "f4d08623-5115-4cfc-88d7-887c8101a8fa",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "0ac7e849-43d2-415a-af07-4f30ca750292",
+          "frames": [
+            {
+              "id": "de3f26dc-6b12-4ac8-b8a1-6a227a702d91",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "07f1a573-00f4-476c-b680-fa9c64e7ac23",
+          "frames": [
+            {
+              "id": "18da2ffb-4649-48c9-a4eb-e23d446b21d6",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "55c326ce-f479-4b6d-b61b-80729631a965",
+          "frames": [
+            {
+              "id": "2a1aa079-af90-462f-a45c-306470d7b5d9",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "battery level.png",
+  "width": 64,
+  "height": 32,
+  "checksum": "aab73b03de3d9e5b03a8f76f4520efc0e2b55dcd"
+}

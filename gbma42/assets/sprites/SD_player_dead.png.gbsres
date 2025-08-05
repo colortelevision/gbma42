@@ -1,0 +1,127 @@
+{
+  "_resourceType": "sprite",
+  "id": "a00eec76-95b4-4a1f-a47c-e94b5e716ff6",
+  "name": "SD_player_dead",
+  "symbol": "sprite_sd_player_dead",
+  "states": [
+    {
+      "id": "8c5c48c9-b73a-4cff-8e2c-64f246eca9c0",
+      "name": "",
+      "animationType": "fixed",
+      "flipLeft": false,
+      "animations": [
+        {
+          "id": "056cc455-13f4-4a54-84e9-488487fa80e4",
+          "frames": [
+            {
+              "id": "00537172-e9ee-4911-88bd-4301793da99d",
+              "tiles": [
+                {
+                  "id": "7aca796d-f546-4c6b-a5ec-50c5fdcbcd4f",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 0,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "d1bb272e-91c3-41d8-953c-2de1342a9df6",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 8,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "560f4bff-b5a6-442a-9d5d-ebeee04cece4",
+          "frames": [
+            {
+              "id": "ef7ede63-5b0e-4438-aa4b-94574abdf0d1",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "35aa25d0-3e73-4980-bce9-18598681c5e4",
+          "frames": [
+            {
+              "id": "be6797bb-6936-4611-9cf4-6058b9084a64",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "95d078e3-44e9-448f-93ae-a13ad221544a",
+          "frames": [
+            {
+              "id": "e7c92a1f-4679-4e4a-b12a-23903abbe966",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "6ebbbfe2-42f2-4734-a5a9-13c163710a61",
+          "frames": [
+            {
+              "id": "0efe393d-3681-420a-b637-c7ccab569408",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "251af9aa-cf11-47b4-a642-f09e86ec63cc",
+          "frames": [
+            {
+              "id": "28e748b5-5d3a-4531-8ed0-650ec895511f",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "f0e78635-fb92-4ae8-b46e-d6db2edb7998",
+          "frames": [
+            {
+              "id": "ec4aca08-50e7-428c-bf73-9425b3441c46",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "0b533ed0-ff80-48fe-abbc-b14c38db52d0",
+          "frames": [
+            {
+              "id": "4c308f7d-5808-4f29-b72b-d490876404b9",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 2,
+  "canvasWidth": 16,
+  "canvasHeight": 16,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "SD_player_dead.png",
+  "width": 16,
+  "height": 16,
+  "checksum": "71d71289587e8788a017ea10a5f46d578567a7fc"
+}

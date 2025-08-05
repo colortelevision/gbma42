@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "fe77dd77-575b-498c-8e4c-9ee20577e409",
+  "name": "AKD_103122 pixel singer puppet",
+  "symbol": "sprite_akd_103122_pixel_sin",
+  "states": [
+    {
+      "id": "781555c2-129e-49a8-a065-354ef6fdcee5",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "860868ee-5a91-4921-918a-ad62915f46b2",
+          "frames": [
+            {
+              "id": "3c86a624-b480-48a9-9525-49f0e7a119b7",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "741fb023-4e9a-440c-bee1-092a2b0237de",
+          "frames": [
+            {
+              "id": "fbeaa851-8fb0-4da0-a60a-718c82290591",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "7841622a-06c4-4ded-80d6-14e34dbf13de",
+          "frames": [
+            {
+              "id": "4f13df7e-117a-49fd-838b-fb627c6d42a8",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "5e8f61d8-6f9a-4f6c-8b24-351fb0c55b49",
+          "frames": [
+            {
+              "id": "dd2e62b9-b876-4e73-a557-2bfea0c85457",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "ebb5942d-0439-4743-b338-0d7140024a42",
+          "frames": [
+            {
+              "id": "d55d038e-0093-4b93-a924-aad1fbe8e4cb",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "a0d46761-17cd-4d80-ab36-8f9b3953f7cc",
+          "frames": [
+            {
+              "id": "94c9eb0a-1031-433d-adb7-af8c09589d98",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "6fcde95d-d26c-4d92-b08d-592ae3d803eb",
+          "frames": [
+            {
+              "id": "82a6968f-df11-40c9-b46f-1ab89bb78851",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "90d7c809-e766-4dbf-817b-0724aec049b1",
+          "frames": [
+            {
+              "id": "def9ff58-35f0-4ad4-b2cc-ccd0aef9476d",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "AKD_103122 pixel singer puppet.png",
+  "width": 64,
+  "height": 64,
+  "checksum": "3ba76e30d5bda943e98316760ab5372c12e14bd0"
+}

@@ -1,0 +1,12 @@
+{
+  "_resourceType": "background",
+  "id": "89df7b4e-e9c7-472c-af71-a734c93c49ec",
+  "name": "230218_CALIBRATION_MAP",
+  "symbol": "bg_230218_calibration_map",
+  "tileColors": "",
+  "filename": "230218_CALIBRATION_MAP.png",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144
+}

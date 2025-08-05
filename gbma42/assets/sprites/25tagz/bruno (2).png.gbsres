@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "a895d30f-8587-4269-bde9-a7baa61b46a6",
+  "name": "25tagz/bruno (2)",
+  "symbol": "sprite_25tagz_bruno_2_",
+  "states": [
+    {
+      "id": "95469aab-e80f-4021-b8e5-6f1c8cc5ac93",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "7118a9b5-0c42-4c04-934b-0b87d384135f",
+          "frames": [
+            {
+              "id": "8404ba10-05d2-4028-a85e-80364ecd550f",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "3757141a-fdce-4777-95c1-364fc4641e67",
+          "frames": [
+            {
+              "id": "2fbb9f6d-aaea-46b5-8804-49e8a953c8ee",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "5267cfcb-2d03-464f-8e08-21135190cc5e",
+          "frames": [
+            {
+              "id": "d4a16db6-1cd0-470d-961b-32d0f6a91f0b",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "7fb00ab7-3262-4e81-9a31-1048dc437a45",
+          "frames": [
+            {
+              "id": "ef5a4cbb-1d9e-4fa2-84d9-04b2a3e4f2dc",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "5bdea67d-f2ac-4d66-8f46-15c0421ecdaa",
+          "frames": [
+            {
+              "id": "0f8067c9-74ed-4afe-b24a-bb511c48681a",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "6c7f9bcc-c72d-493d-9e97-49cbb0e30ab7",
+          "frames": [
+            {
+              "id": "9c5ccbae-0218-4784-a0b9-973da8529377",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "72100391-4d1e-4ef7-94b8-105f2a81e161",
+          "frames": [
+            {
+              "id": "43a455c5-bb9e-4c2b-b29e-8f41d9e23075",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "1e6ff7ac-8f85-48cd-91ea-39e9ef0e8474",
+          "frames": [
+            {
+              "id": "ca031cc2-0b0d-424c-bf25-9f7ca1c0bb55",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "25tagz/bruno (2).png",
+  "width": 56,
+  "height": 56,
+  "checksum": "d85b6c9f4558d6f403f8e7ea69a3a7cf9a0dde89"
+}

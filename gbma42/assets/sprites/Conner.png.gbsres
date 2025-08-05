@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "d891de51-f1cf-4ecc-a4c6-72bb2b129e81",
+  "name": "Conner",
+  "symbol": "sprite_conner",
+  "states": [
+    {
+      "id": "90bcd3d1-ab88-45f4-811f-de89545e4a00",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "6e1b3679-1c34-41b7-884e-9cb83a565d00",
+          "frames": [
+            {
+              "id": "d57b7027-f566-4c6b-97f9-403b1041a3e4",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "4597c66e-4a42-4175-b43f-ec6b644f4f89",
+          "frames": [
+            {
+              "id": "444d7273-70f3-46ac-b785-4634be5de4de",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "ceb43205-8cf5-43b5-9fdf-92c87627fbb8",
+          "frames": [
+            {
+              "id": "645643bc-74f7-4cdb-8d59-d97954e53e83",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "def71435-ea58-415d-9f05-53e70eaa8950",
+          "frames": [
+            {
+              "id": "d6d43bd9-7b7a-4f9d-9524-8cf92f1e1f0a",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "03e7c86b-c846-436d-a491-901220ab1726",
+          "frames": [
+            {
+              "id": "9a8c4255-6e95-464e-9f50-b72e261016de",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "4ac8c0d1-fe52-496f-bf63-b330771377bf",
+          "frames": [
+            {
+              "id": "604dade3-46c5-4bd6-9b18-3dd2043011b6",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "304f444e-9fa6-43f4-a1f7-eed56fde5d0e",
+          "frames": [
+            {
+              "id": "f5812340-ef9b-4cba-9fb9-69a0bddfa008",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "ea6f50a6-2555-4196-83c9-ea113ef6a63b",
+          "frames": [
+            {
+              "id": "a11b9b9f-380a-4660-88dc-d669803b8c8e",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "Conner.png",
+  "width": 32,
+  "height": 58,
+  "checksum": "7a4bd258ea82aad53660015517523e7af0b2b6df"
+}

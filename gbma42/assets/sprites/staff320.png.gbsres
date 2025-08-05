@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "cc21fa27-0906-4a1e-948b-2292e294b11c",
+  "name": "staff320",
+  "symbol": "sprite_staff320",
+  "states": [
+    {
+      "id": "79f9644e-fbc3-40b8-8aef-431c432d16f7",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "55a5d7c2-e5ff-4c6b-b442-623921758237",
+          "frames": [
+            {
+              "id": "9261feb9-3501-49fb-80f3-e985e50b643a",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "4bb35248-8f0b-4123-af66-92c372306fdd",
+          "frames": [
+            {
+              "id": "d216d290-97ba-4ba9-ab2c-2479fc75f63d",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "b3cbcdcc-47dd-4b42-a16b-42e5af8edd1a",
+          "frames": [
+            {
+              "id": "e788e0f3-8b39-4687-8576-217f6b0e3d49",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "d7523341-916b-4b1f-bee4-6e2f822c435a",
+          "frames": [
+            {
+              "id": "17a62b58-c5d9-445a-b73f-b6876b19e49f",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "a4a2919b-3072-40bb-9c44-cc5672a77537",
+          "frames": [
+            {
+              "id": "c280be07-3d88-462b-a83a-3d2361d6d1b4",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "dc6bca90-6784-41ab-823a-97ccbf922829",
+          "frames": [
+            {
+              "id": "57c13ad0-ae22-414b-9f6e-416d6bb9b3df",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "373adc22-0c6b-466d-8cee-894f8588b871",
+          "frames": [
+            {
+              "id": "3bbfbeae-30f4-411f-bc9a-7b7d74b4af8f",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "c66148b0-be5e-4cf6-ae2d-08d43508f062",
+          "frames": [
+            {
+              "id": "882de4d0-50c0-4f14-b438-20c8cb4510d3",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "staff320.png",
+  "width": 320,
+  "height": 302,
+  "checksum": "7342d4ad9c5a89ae58395bf317ead9f368e51eb9"
+}

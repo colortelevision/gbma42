@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "02aa18a7-70a4-420f-a49b-b8b40202c7c8",
+  "name": "teacher#1",
+  "symbol": "sprite_teacher_1",
+  "states": [
+    {
+      "id": "8861d282-75bb-4e5f-9940-99157e4a0e94",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "9aee43a4-e8e6-4624-8a64-6c40936a1d24",
+          "frames": [
+            {
+              "id": "12335382-1639-4bbe-ad8e-3c4a6ee2dab5",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "6c41b921-41d9-4b8c-890a-0eb27a48913a",
+          "frames": [
+            {
+              "id": "736eb064-bd3d-4b8d-adb4-28d9bc5f2689",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "b3f50bc2-e344-48af-a054-c45e3bf737b2",
+          "frames": [
+            {
+              "id": "c5cbb49a-4908-4567-a248-d99980856b9c",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "e0bab9d4-9c9f-484b-a91e-87681170fef4",
+          "frames": [
+            {
+              "id": "080e54cc-7024-4246-b67a-0f3289ad4737",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "0a7242e4-d9e2-47f9-8175-9a2ae1b9d894",
+          "frames": [
+            {
+              "id": "c9e0534a-a100-48e0-aec8-b50d42175b86",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "cbc1e327-2b0d-46fc-b360-d2f969758d2c",
+          "frames": [
+            {
+              "id": "8130d98b-2af2-46bb-aed7-37346a5234d2",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "614a5012-9175-4c95-9617-b861be6d69b0",
+          "frames": [
+            {
+              "id": "2a178fe4-23ba-46ba-8c89-687a5a634d08",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "5316dc42-6752-4510-809e-fe120ba0778c",
+          "frames": [
+            {
+              "id": "3a23b0bc-fbf3-43cb-aa2b-50a659684869",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "teacher#1.png",
+  "width": 16,
+  "height": 96,
+  "checksum": "eddc53289712fe2a402b711218e9e631b7680967"
+}

@@ -1,0 +1,12 @@
+{
+  "_resourceType": "background",
+  "id": "3f083453-c602-4a89-84f7-84d15ccf87f4",
+  "name": "tsukoyomi",
+  "symbol": "bg_tsukoyomi",
+  "tileColors": "",
+  "filename": "tsukoyomi.png",
+  "width": 120,
+  "height": 32,
+  "imageWidth": 960,
+  "imageHeight": 256
+}

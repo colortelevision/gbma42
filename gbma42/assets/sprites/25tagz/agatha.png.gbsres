@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "389e1852-4c80-4551-a35a-57a682094a02",
+  "name": "25tagz/agatha",
+  "symbol": "sprite_25tagz_agatha",
+  "states": [
+    {
+      "id": "02b22bd3-0e8c-417a-9e3a-3ddca2f2e320",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "5bc89430-2d07-49a3-bc95-a02ce8abe244",
+          "frames": [
+            {
+              "id": "a1ce650d-e1cc-4462-a11b-0e3eb0d7b838",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "8523ceef-6047-4518-a218-f8b5ca1d6c5d",
+          "frames": [
+            {
+              "id": "20e3105e-4b36-4eac-ad17-6150c5a8a18b",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "9e317d93-7384-478c-9f48-b83ed03bbcf9",
+          "frames": [
+            {
+              "id": "7a5fa4ec-22d9-444f-9818-694c6216e876",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "52707e50-6ff4-444d-87c6-e3c5a32e170e",
+          "frames": [
+            {
+              "id": "10e08f0f-befa-4192-9322-c57c54ff5fb9",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "760cad04-aa09-48bb-812d-3f74f39fb383",
+          "frames": [
+            {
+              "id": "ae2cac87-d1c5-4e60-a8ca-8e966c31c4ac",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "2552646b-afd7-460c-9d3f-ad6ffda46176",
+          "frames": [
+            {
+              "id": "65326020-6225-4fcd-bd60-209279b5ca07",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "56080122-5939-49a7-9571-f2d98df054a2",
+          "frames": [
+            {
+              "id": "3a110f0e-8796-4042-a82d-c315379ecbd3",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "b4b4762d-562e-4c7f-aef5-3c9aa6695f23",
+          "frames": [
+            {
+              "id": "33cc3ce0-8147-47f4-8d39-f1956e1011a6",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "25tagz/agatha.png",
+  "width": 16,
+  "height": 96,
+  "checksum": "feb8952515480bcdcea89d331d319b4a19c1f093"
+}

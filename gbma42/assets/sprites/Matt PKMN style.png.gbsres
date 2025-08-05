@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "f288b3c8-6fed-4810-9974-537de9b43451",
+  "name": "Matt PKMN style",
+  "symbol": "sprite_matt_pkmn_style",
+  "states": [
+    {
+      "id": "ace93969-0de2-4696-a07b-748d01e03901",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "35118612-703a-4912-bcd3-4a88a327200f",
+          "frames": [
+            {
+              "id": "18d7fc4e-6e21-46c7-82a5-ca90e710b81f",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "3d6492ec-8a5c-4a33-ab05-142dbdb25e80",
+          "frames": [
+            {
+              "id": "a3678ff6-b11f-4ca0-b0c1-cd6a4b651e0a",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "05260860-1ab8-4980-8686-043b0024cb48",
+          "frames": [
+            {
+              "id": "3bc07c44-e4ff-4df1-88e9-fea2538e6d06",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "2b2d1a39-7902-49ff-ba59-76762485c7a4",
+          "frames": [
+            {
+              "id": "73c3f6c3-ad14-4437-9d03-1b5736f87872",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "69c00c72-d4a5-4f3a-be89-14004bc611b1",
+          "frames": [
+            {
+              "id": "e3260f93-df9b-443c-89ce-f1d66ea1de9b",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "ce0aa58d-436b-4eca-9287-732e46246282",
+          "frames": [
+            {
+              "id": "4c51e6bd-f6fa-4bcc-b6d4-c9aaeb11bf5c",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "0c69e584-2179-4d44-a1ef-cf94524d0b7e",
+          "frames": [
+            {
+              "id": "7c5ecfc3-a180-42f1-86c0-2ea126afbabc",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "573ae316-1ea6-43e1-b151-1c2664fe0e82",
+          "frames": [
+            {
+              "id": "f80cc63b-0e10-4121-a6f5-81f5ea118177",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "Matt PKMN style.png",
+  "width": 27,
+  "height": 56,
+  "checksum": "7d185aac6c7574428e4b1328818520c78311ac00"
+}

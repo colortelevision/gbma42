@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "7a486d75-10ee-40d9-85be-01b5000126a6",
+  "name": "roebot death spritesheet",
+  "symbol": "sprite_roebot_death_sprites",
+  "states": [
+    {
+      "id": "342f6dcc-2004-4f2d-b326-39765fc27c79",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "a1ac9477-5776-4ab1-b4ee-f7e28f257084",
+          "frames": [
+            {
+              "id": "10ea6165-2a0f-4ec7-aa53-a3915d3a1eeb",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "7b86b3c4-dfe4-43d5-88cd-a42434b6b21a",
+          "frames": [
+            {
+              "id": "8e5d8c49-ea5e-49fa-98d4-522f762aa75f",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "7fd56853-f2c0-4ff2-acbc-cbf5f09c729b",
+          "frames": [
+            {
+              "id": "bbb9d6e2-043a-4487-8889-6dd89eb1629e",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "7d64fe37-b015-47d3-ab92-7f09da4bacf7",
+          "frames": [
+            {
+              "id": "f57171d0-0d2f-4a42-a06a-aa0695a68c53",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "6d6f99a5-aa9c-4b6c-a274-07682287ff0f",
+          "frames": [
+            {
+              "id": "7615c11e-b04c-4f0d-a4bd-b0c20bed4817",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "32b324d5-8264-4ab4-b485-15b629df34d1",
+          "frames": [
+            {
+              "id": "580dce1e-68b3-45b0-8097-9d21de078819",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "2520485f-c916-4154-b270-577f9f06ff89",
+          "frames": [
+            {
+              "id": "034cc969-7575-4e4c-a357-ed07978ea297",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "b433c6c8-308f-41d5-b737-422852311ce4",
+          "frames": [
+            {
+              "id": "62a9ca5b-9491-4336-9d6f-906ba9849300",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "roebot death spritesheet.png",
+  "width": 112,
+  "height": 24,
+  "checksum": "ee9ee439ac5d26c33b44a4bb179f2a6f0fbec04d"
+}

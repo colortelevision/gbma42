@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "bb3d248e-04e7-437f-8358-839ad614a7fa",
+  "name": "240917-BOTS-HANDS3",
+  "symbol": "sprite_240917_bots_hands3",
+  "states": [
+    {
+      "id": "57cc579e-023c-4f6e-a7b7-e7a35d8274e4",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "09bce63d-d6c9-4a1e-82a3-d19c7a732339",
+          "frames": [
+            {
+              "id": "862c4e64-bd19-4226-9e3e-4fdb701e0e86",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "b45937d7-843b-4904-ba28-0b6ca0cd9cc7",
+          "frames": [
+            {
+              "id": "ae12598b-71c8-4121-a15c-f964b5e97b33",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "27651fb5-e522-4072-a253-3f699e72f738",
+          "frames": [
+            {
+              "id": "e23fc3d5-45df-4afa-a4e9-ab8abe083d51",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "caaeaeef-6324-48c0-b81a-1e99bdf2033d",
+          "frames": [
+            {
+              "id": "fcc8401f-bc84-4888-a83a-c913975cd500",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "c50388de-2255-4315-8118-c3c58bfafee4",
+          "frames": [
+            {
+              "id": "7d79e9ff-2160-4387-bf1e-9360a3155284",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "a3ef8765-9166-4d20-9932-eb36f39dc6ec",
+          "frames": [
+            {
+              "id": "9ff1285f-f8d9-48d4-abb7-a73d48b82d0d",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "d16d8167-b732-42ff-b855-0f8acd7eedbc",
+          "frames": [
+            {
+              "id": "a947c407-9204-441c-b791-814d99de5d04",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "fa0247df-a342-4262-b4a9-e41c2bf5f824",
+          "frames": [
+            {
+              "id": "e542623f-2697-4cfa-9134-ccf17045a9fa",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "240917-BOTS-HANDS3.png",
+  "width": 64,
+  "height": 8,
+  "checksum": "649e00b1c9a9b4f3c39962010e47afdc0d5d9165"
+}

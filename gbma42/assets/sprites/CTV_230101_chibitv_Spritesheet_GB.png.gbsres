@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "46a9db6f-dec7-4493-9e37-cd2589ecb1fd",
+  "name": "CTV_230101_chibitv_Spritesheet_GB",
+  "symbol": "sprite_ctv_chibitv_s_0",
+  "states": [
+    {
+      "id": "b39f0106-cdd2-47e6-b946-425970c00a17",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "63529bc2-e048-4cf8-a3d3-9b7b7adfe5ba",
+          "frames": [
+            {
+              "id": "2969bb82-6a03-487f-8105-402bc70a341a",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "d8a0812f-c75f-40d7-8168-5febbbfcbd8f",
+          "frames": [
+            {
+              "id": "f2bbaf60-9f86-48ad-aeee-d66fe46f45a7",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "ec4b4cae-13ce-45ab-b7c9-285a8063c622",
+          "frames": [
+            {
+              "id": "afa3d0c6-0319-4365-bb06-9c5d237930dc",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "9b760d6b-540b-47bf-a945-61093834b460",
+          "frames": [
+            {
+              "id": "4671dc1e-5aed-418c-bd9d-525b5655fcb7",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "6e7d1a86-6978-422d-943a-cdcbc98c1697",
+          "frames": [
+            {
+              "id": "153b8c34-602c-41a7-b68d-d7ba826a1e12",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "94cd57d8-88e6-4583-9496-1e6034c3931f",
+          "frames": [
+            {
+              "id": "7689a40e-3b81-439c-adaa-ca6938a91e26",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "6bf54e05-b680-4053-8f69-851e5fc336ef",
+          "frames": [
+            {
+              "id": "bae5e2d5-5b2d-402e-877f-e789de729288",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "c4a9eeb2-8373-4f89-b4ca-b06bfb0ec8bf",
+          "frames": [
+            {
+              "id": "14e44649-171f-4e28-a053-e267a770d26e",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "CTV_230101_chibitv_Spritesheet_GB.png",
+  "width": 64,
+  "height": 80,
+  "checksum": "e551d1dffadd3b4771127291280adb1c01f2d59c"
+}

@@ -1,0 +1,158 @@
+{
+  "_resourceType": "sprite",
+  "id": "5a3bc7ec-f080-4a2b-a20e-e3399310064e",
+  "name": "checkbox",
+  "symbol": "sprite_checkbox",
+  "states": [
+    {
+      "id": "660acf46-27c8-4763-acf5-ce798c19d73c",
+      "name": "",
+      "animationType": "fixed",
+      "flipLeft": false,
+      "animations": [
+        {
+          "id": "ea1deeee-c30d-4150-b42f-4b5e9323532f",
+          "frames": [
+            {
+              "id": "170872c5-6b46-4cec-89b6-e003e305f4c6",
+              "tiles": [
+                {
+                  "id": "acd0c27c-ff21-499c-971f-b252e594d30c",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 0,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "349d0ccc-77a9-487e-9e67-bfa929f2e309",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 8,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            },
+            {
+              "id": "bf43df40-b081-4d62-8f26-74f26121aa05",
+              "tiles": [
+                {
+                  "id": "f8657cf9-b41c-4348-a3b6-1d108f3ff8c0",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 16,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "fc4fe8e3-631c-4f99-963f-32aead702b8c",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 24,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "b69fe561-3073-4e9c-ae41-3e309edbc027",
+          "frames": [
+            {
+              "id": "75d257e3-3b7b-4e12-b0ed-b6a052d969ce",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "ed017c83-f226-4d58-8190-171dceb676bc",
+          "frames": [
+            {
+              "id": "0dbecdeb-8076-47ee-ab12-b3f0defeec25",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "9dd942b7-e3e8-4537-a03a-c99dbfcea013",
+          "frames": [
+            {
+              "id": "f1dd8b9f-4009-494c-b94a-0450c39a3471",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "03eedc40-d58d-4e39-87a9-12478d3bb53c",
+          "frames": [
+            {
+              "id": "afd51fa6-b1bf-4e0c-a6a2-e2cd3b3a3cbc",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "6465e387-6a49-4fef-9c03-cd114eda5379",
+          "frames": [
+            {
+              "id": "da208994-e82c-43bd-b4e3-4eee7199b758",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "14b77ead-7987-47d8-bf34-9d6220a1a7f8",
+          "frames": [
+            {
+              "id": "ea98d8f6-9b06-455e-af93-1f7d900e8c9e",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "bed6a87d-4127-48a8-875c-d2808191809d",
+          "frames": [
+            {
+              "id": "3cc6c3dd-2d88-4cab-9836-6585eb0ef85a",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 2,
+  "canvasWidth": 16,
+  "canvasHeight": 16,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "checkbox.png",
+  "width": 32,
+  "height": 16,
+  "checksum": "e0de60a8f904a122b16d8b7f94721e789193b6f9"
+}

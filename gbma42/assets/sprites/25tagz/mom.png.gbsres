@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "aef61a4d-a606-476c-bccf-7d39ff9f28ea",
+  "name": "25tagz/mom",
+  "symbol": "sprite_25tagz_mom",
+  "states": [
+    {
+      "id": "79a7743c-756d-491f-b262-51c942711088",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "ca02d738-d8f7-4fac-828b-a9ff5a0bfb32",
+          "frames": [
+            {
+              "id": "ca647a73-6a45-4595-8ac7-2ccadf33d99d",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "8d5a9787-0f8a-44b3-950c-da5e2261ce9e",
+          "frames": [
+            {
+              "id": "1fc20e1d-fb07-4428-bea3-aaae87774b7b",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "882ae404-bcae-42e5-8d25-6a12231b2af2",
+          "frames": [
+            {
+              "id": "df08c2a3-2fe2-47ea-b360-ad5bce53d70e",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "b8044199-9130-4035-93c4-c47efa5ce235",
+          "frames": [
+            {
+              "id": "5e9f8034-cb38-4590-ad1e-a5cafea13cf9",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "1416189e-03d0-4085-b99f-cb476ecc8ccc",
+          "frames": [
+            {
+              "id": "936b5ced-fc97-4983-bb08-2615b93fcd2b",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "964bc3e4-3779-43b0-b908-91f5e5adb41f",
+          "frames": [
+            {
+              "id": "dae01c77-4b04-46c6-a293-7da154bfd975",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "1dd3cbee-4e67-4052-b4e5-d1f84522a181",
+          "frames": [
+            {
+              "id": "45d7d0bf-a735-47b7-9c7f-a3eb66cee3b6",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "ff6c9e9e-2048-4e14-95ee-0dfd8ec3c4f3",
+          "frames": [
+            {
+              "id": "07911261-6a74-4944-9f12-37236bb884bf",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "25tagz/mom.png",
+  "width": 16,
+  "height": 48,
+  "checksum": "3e208233c4b9985c3d9836b7d42bdd317db6e1cb"
+}

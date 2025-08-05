@@ -1,0 +1,12 @@
+{
+  "_resourceType": "background",
+  "id": "d4812a3c-31f2-4149-bc76-6c49e9fbca56",
+  "name": "dock_map_360x176",
+  "symbol": "bg_dock_map_360x176",
+  "tileColors": "",
+  "filename": "dock_map_360x176.png",
+  "width": 45,
+  "height": 22,
+  "imageWidth": 360,
+  "imageHeight": 176
+}

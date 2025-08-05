@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "0392786b-e89b-429d-877d-8738612b2b8f",
+  "name": "25tagz/tilesets/house",
+  "symbol": "sprite_25tagz_tilesets_hous",
+  "states": [
+    {
+      "id": "918f8176-2beb-4a74-aa30-17429aa82613",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "12883443-afb7-4676-9114-fe47656648ba",
+          "frames": [
+            {
+              "id": "9526d708-0d81-40f8-b393-e4a85b06d845",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "1b45fe56-209d-4dfa-8a2e-720f999c03f8",
+          "frames": [
+            {
+              "id": "db827dca-723a-4131-a1f4-1dceb4c873e4",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "285d8a73-c917-425c-9016-7f62101d7ec7",
+          "frames": [
+            {
+              "id": "d9e0c0bf-b958-47b5-9b8a-7e4ebe1717dd",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "a2c032fe-0ef7-4fc7-a0a5-14cff35c09a1",
+          "frames": [
+            {
+              "id": "96bd4888-01d2-4b90-beba-c725e15675e8",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "2ed679ed-0714-473e-94c8-91ca48a3488e",
+          "frames": [
+            {
+              "id": "2e9c81b9-69e9-472f-b133-bd721aca861f",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "2f80942d-9c2e-4084-b6a1-b9470bdac810",
+          "frames": [
+            {
+              "id": "5df6fd9e-3c94-48f6-8530-73979d6eff16",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "4c90de2e-f7d8-4323-9862-8a9b2fbf6c1b",
+          "frames": [
+            {
+              "id": "7cd57f7c-046f-462d-8edb-7fd6808f0f99",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "d532ad08-756c-4d90-b3bb-54533d924417",
+          "frames": [
+            {
+              "id": "a4ec705d-9ffc-41b6-9e80-60aca96a4929",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "25tagz/tilesets/house.png",
+  "width": 128,
+  "height": 48,
+  "checksum": "8f058722600817328b14dc3f7116f1b52af228ac"
+}

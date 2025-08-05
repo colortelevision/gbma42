@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "1ee2cff0-763a-494d-8699-9c5572c23e18",
+  "name": "Conner PKMN style",
+  "symbol": "sprite_conner_pkmn_style",
+  "states": [
+    {
+      "id": "adf24dd1-2420-4749-a46b-782f367ed959",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "4f3f5e72-97dc-494d-b13b-31472723b976",
+          "frames": [
+            {
+              "id": "351e6c15-6081-4e01-a8de-ae514b44ac68",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "62ccda33-38f4-4387-b344-0bbe9dd42367",
+          "frames": [
+            {
+              "id": "fb6edcd6-dc5d-4911-a93a-f94ea0f4dd18",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "502ce61f-2940-4a2e-a7eb-27d270b010b5",
+          "frames": [
+            {
+              "id": "423369fc-965e-4535-be9f-6a8064f646e6",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "11bf9cdd-a7d4-4aec-8b19-56c97639bf17",
+          "frames": [
+            {
+              "id": "3076c343-afd2-4514-870c-1a0c8941b99d",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "9d01649f-8cb5-47cc-b2cf-5e567a591430",
+          "frames": [
+            {
+              "id": "7199b4bd-9baa-479c-87ab-3ea7a76761be",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "89019aa1-3b98-4a24-80a2-df7978652cb0",
+          "frames": [
+            {
+              "id": "253fcc7a-7394-40c5-ac0a-ae766bd2b965",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "e111b467-b99c-4e8f-abd8-a64b78d7437a",
+          "frames": [
+            {
+              "id": "791dc26a-a1a1-4d61-bbd9-c8191f036164",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "3b0fd7ad-e1c4-4fdb-9d19-12780604d7c0",
+          "frames": [
+            {
+              "id": "8aa44c31-5e9b-4d1c-9419-8493c5d0d294",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "Conner PKMN style.png",
+  "width": 32,
+  "height": 58,
+  "checksum": "7a4bd258ea82aad53660015517523e7af0b2b6df"
+}

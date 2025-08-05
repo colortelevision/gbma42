@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "997caeb5-93ad-46d8-a713-ff5727cffc8a",
+  "name": "UNT_conner rpg",
+  "symbol": "sprite_unt_conner_rpg",
+  "states": [
+    {
+      "id": "639f9c1d-fd5e-492c-9e9a-90c78e895979",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "c19b2cdb-9acb-4395-b2b2-5aa3a17b005d",
+          "frames": [
+            {
+              "id": "aaeff203-d0fb-42b9-bb56-f87b770360d9",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "f740a132-9635-4749-b33a-bbe17a9d2075",
+          "frames": [
+            {
+              "id": "3862cf94-ab57-48da-b398-3d26af9fe7f9",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "1b4d99c2-03d6-4011-8720-c573f1976bf6",
+          "frames": [
+            {
+              "id": "5b2d8206-bbd0-4251-aa3a-4f9baa13a804",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "7e360ca2-651b-48c5-a038-45e095945f6c",
+          "frames": [
+            {
+              "id": "5646c5e6-39f5-47b0-b8ac-1f18c8a1d494",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "007423cd-cef0-4c78-8697-fb438db2478a",
+          "frames": [
+            {
+              "id": "4d700d1b-29b7-4307-a9d7-9833cce41bad",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "bc34faec-fe6b-4234-bced-a8716b2b7b3b",
+          "frames": [
+            {
+              "id": "13fa2af8-ddc7-41bd-a2b7-68cc663f35e0",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "b345dc63-dcb4-468f-8d4a-f96e0c1c9966",
+          "frames": [
+            {
+              "id": "31eda233-2ebf-43d2-bf03-2d1841178528",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "6dc3fec0-8082-4317-8d94-1c2de6c37dd4",
+          "frames": [
+            {
+              "id": "f494acb0-08ce-434a-8f69-df714068fab6",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "UNT_conner rpg.png",
+  "width": 88,
+  "height": 12,
+  "checksum": "4fa4f0ab976a045cedbb374f53b3f56393112f1b"
+}

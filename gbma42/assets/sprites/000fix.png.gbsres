@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "32dbe61f-2ebc-43e6-ae7c-61919ada70c5",
+  "name": "000fix",
+  "symbol": "sprite_000fix",
+  "states": [
+    {
+      "id": "cf687efa-e8af-42e0-b285-011ddd288711",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "b55962ca-37ff-437c-a473-05acc425c7b4",
+          "frames": [
+            {
+              "id": "bed94852-b219-429b-996e-d97d11ae81b7",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "5ff51c5b-c9c1-4a99-a7a8-12f30904a8a2",
+          "frames": [
+            {
+              "id": "768ce642-ceeb-4376-8b83-b06aff5e2ef6",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "535b9a07-897e-40f3-9b1e-7ca22f089481",
+          "frames": [
+            {
+              "id": "c787ea83-aa3c-45d9-afc2-f99e06b279ca",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "b41c4c83-0b39-4074-889a-bbd48584e4cb",
+          "frames": [
+            {
+              "id": "72038c0d-8cd4-4a95-a34a-ae2e298ecbdc",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "37cb1033-299b-4bf6-a8ca-3e9092a06f19",
+          "frames": [
+            {
+              "id": "3844ed93-ebbf-4361-a263-dce5f9363f8c",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "fa08a157-e4f1-459d-9572-712cfd4f7f99",
+          "frames": [
+            {
+              "id": "b7bd3514-d5c1-4256-986d-2f86841ab71a",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "dc037c4f-86e8-4686-935c-0b803efafbff",
+          "frames": [
+            {
+              "id": "7f2ff3a4-4bbf-41bc-80b1-14c23503aa82",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "15c4bcb5-ba37-4d0f-bc93-7c0547a17131",
+          "frames": [
+            {
+              "id": "ca1348e3-f7ce-446b-8cd1-d7b5e0044882",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "000fix.png",
+  "width": 86,
+  "height": 32,
+  "checksum": "29fe168effeb92e67646e853f1538957f044807a"
+}

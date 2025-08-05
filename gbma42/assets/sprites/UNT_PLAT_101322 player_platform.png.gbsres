@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "3d67ab16-ebb0-4345-b840-94f58092968c",
+  "name": "UNT_PLAT_101322 player_platform",
+  "symbol": "sprite_unt_plat_101322_play",
+  "states": [
+    {
+      "id": "b2507918-94d8-4ffe-a1c0-594882b91f43",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "19c1844f-b232-4a32-9f23-325bfe28b4bc",
+          "frames": [
+            {
+              "id": "b55b4b74-42cb-4305-ac13-64c1a3fa111d",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "b5a8bce6-fc9d-4289-ad1d-7c0d59b7b7e9",
+          "frames": [
+            {
+              "id": "c50b8d0e-9b7d-429d-91a5-a65ed3acc57e",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "3acc8ecd-7bc4-4709-ae37-bd97ed47ec85",
+          "frames": [
+            {
+              "id": "143a42c6-d919-4eb1-bd18-77cd52f3f09f",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "2b4e4adb-1310-4304-8e17-2e59f5c10510",
+          "frames": [
+            {
+              "id": "7bea2498-d0bc-47f9-a7c7-9e7ee715b156",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "1a5ffa8a-3887-40dc-9ee8-7ec6d644d20e",
+          "frames": [
+            {
+              "id": "3ebaed9b-39c3-424c-9681-c307d1a57bd6",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "0ff1f8fa-ccf8-4036-8556-07d295efc39a",
+          "frames": [
+            {
+              "id": "89600baa-137e-412c-81e9-2d595083c016",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "967d5e4e-8bb1-410e-be79-edb9ccdb2880",
+          "frames": [
+            {
+              "id": "a3fc9697-926e-4605-a41f-2ccc2dd66542",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "3386862e-b0a9-4dfb-9fc2-a8a67ca96d7a",
+          "frames": [
+            {
+              "id": "fb4757cc-e2b9-48e0-89a0-23a676a8f27e",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "UNT_PLAT_101322 player_platform.png",
+  "width": 88,
+  "height": 160,
+  "checksum": "ae0234cc4524585dd9c6ac83d2e439130eaebe78"
+}

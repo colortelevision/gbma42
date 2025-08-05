@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "d42396d3-dde0-406d-8b1b-d328ded75794",
+  "name": "GIRLTEST",
+  "symbol": "sprite_girltest",
+  "states": [
+    {
+      "id": "d0818f7e-dd68-42a1-94d8-fb1af18f3e45",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "77f8e66c-768c-45b6-988f-c5ddc2537d46",
+          "frames": [
+            {
+              "id": "c061ade0-321b-4c30-86e8-c1266f2494f3",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "749afa75-69de-4d12-b97d-77b889b429ec",
+          "frames": [
+            {
+              "id": "40697a7f-68fb-45a7-9dfb-805c7d1d4f8d",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "609f17a1-944f-4796-b897-f5ad78a7f918",
+          "frames": [
+            {
+              "id": "a5c6c942-e5d1-480a-b7d3-393d4114ac9c",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "a4f8baca-26f9-495b-9f0d-a44c6ce99baf",
+          "frames": [
+            {
+              "id": "12021875-5616-454b-a3da-9d83d9d1c9d1",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "fa5435c6-d641-466e-9f86-c30979e22069",
+          "frames": [
+            {
+              "id": "57edcc2b-444a-4ebf-9a8d-3f578e730772",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "02c0901b-68b8-49bd-9e5c-7f3ab44eb834",
+          "frames": [
+            {
+              "id": "4bba0259-0fc6-48ea-874e-8fbd865890f1",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "8a981d1a-99a2-4a9a-a8c4-cf86b6a62259",
+          "frames": [
+            {
+              "id": "852cd4bc-5732-46ab-8966-ea41757592ce",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "099c6bbb-306e-4793-ba51-db75b879759a",
+          "frames": [
+            {
+              "id": "9f2494f6-6c46-40dc-8a32-a3648c24da08",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "GIRLTEST.png",
+  "width": 64,
+  "height": 96,
+  "checksum": "8bce18c4944569cb9233271dcecc9364737409f0"
+}

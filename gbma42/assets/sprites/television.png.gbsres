@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "83b11423-9767-4f04-b791-af4836e8f3a7",
+  "name": "television",
+  "symbol": "sprite_television",
+  "states": [
+    {
+      "id": "5ca2a325-52ce-4eee-8ab8-7fe55d2c488c",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "9a655fdc-9b21-42ea-8edf-a19477768b27",
+          "frames": [
+            {
+              "id": "5af42257-2122-4022-a0cc-b8980dce9556",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "72cc8247-fbbd-4014-8577-265961ba2d33",
+          "frames": [
+            {
+              "id": "33bba271-a441-438a-808d-9fa089457576",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "9690a938-b3b6-4449-8b2b-507b8c9c9173",
+          "frames": [
+            {
+              "id": "a21efa3a-f70e-46e6-af54-42979f6c2977",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "e38bf39e-1a64-412b-ae88-daaeb377a908",
+          "frames": [
+            {
+              "id": "fb2e1df2-71f7-4d3e-8ff4-5cdb87a05099",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "b8fbb27e-8269-46f9-aaac-75d728ef0889",
+          "frames": [
+            {
+              "id": "e9e9df7d-12d4-471e-b3a7-76a5c879d7d5",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "b049f8f5-9914-417c-8bb1-08f10d9cbc21",
+          "frames": [
+            {
+              "id": "1a5ae9a7-2fb7-4353-8525-a0494858e167",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "2872ca49-1f75-4b52-84b9-14cd5ef0f40e",
+          "frames": [
+            {
+              "id": "e440c39c-c175-423b-bf3a-75db6b035150",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "c2ffab92-69f1-4632-b5d1-9ee0da997be3",
+          "frames": [
+            {
+              "id": "6b7dd4c5-7936-4497-9d55-3ec320e2955a",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "television.png",
+  "width": 48,
+  "height": 32,
+  "checksum": "86979ae764db9c8f1a4be93f24b080b1ed8b28c6"
+}

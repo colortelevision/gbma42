@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "8d47ba12-02da-4aaf-8f83-c20d72e8b9c5",
+  "name": "25tagz/oak",
+  "symbol": "sprite_25tagz_oak",
+  "states": [
+    {
+      "id": "2cb0fd3b-71bd-4c78-bccd-7745e5a79da9",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "aef6f09b-ffe5-428d-a723-a656232f0b7f",
+          "frames": [
+            {
+              "id": "15ef6b16-7405-48e6-b549-0be3ea7280de",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "670ac8dc-d516-4785-aec5-25a11bb6f74b",
+          "frames": [
+            {
+              "id": "e378acc7-2abe-4aa7-8497-a50b5c4b04d6",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "7a3e05ff-728b-4c3c-8435-8e40c88e6aad",
+          "frames": [
+            {
+              "id": "f497f6cb-f5bb-493a-8f7c-39ab4938c6e3",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "08481002-668b-47a1-9200-3f45a72c8bc8",
+          "frames": [
+            {
+              "id": "e5635e45-18a2-44fa-bd6a-7acc4296910d",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "74ff5d81-c061-4d4a-8b84-33d84c4ac2a2",
+          "frames": [
+            {
+              "id": "e64bb541-efff-4ae8-a2b0-4cfabac3e3a0",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "a2688087-5e71-4372-8bf3-0aba0edf727e",
+          "frames": [
+            {
+              "id": "7548bc3e-3319-4c63-b20f-ecfe57e788c9",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "9d6f371a-81c2-4f3b-a5fc-6d907ea2fd0a",
+          "frames": [
+            {
+              "id": "a67bb619-692f-45b4-b033-a3eacb6229f0",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "59b39749-6875-4903-9c98-65b3b6b1625c",
+          "frames": [
+            {
+              "id": "a202a261-5fd2-4809-afd2-f8c9b6eba837",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "25tagz/oak.png",
+  "width": 16,
+  "height": 96,
+  "checksum": "38a311eb71ca131288e83aa15fef0132f9709756"
+}

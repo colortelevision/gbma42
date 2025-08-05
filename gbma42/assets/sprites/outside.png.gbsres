@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "ef167d55-092b-480c-88a9-57a42c39edff",
+  "name": "outside",
+  "symbol": "sprite_outside",
+  "states": [
+    {
+      "id": "a433df62-18cb-4a56-9dd7-564e1db60490",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "3cae135f-ee57-475b-9d2e-7b775e3e32b0",
+          "frames": [
+            {
+              "id": "dae79093-c6b0-46c8-adb9-dc030456edc3",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "e2ee8009-62c3-4e9d-859b-175d8649b4db",
+          "frames": [
+            {
+              "id": "dc34af90-ad97-4dca-8961-bfcf7859673f",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "a555bab9-a26d-4963-9429-f2c3f71734a6",
+          "frames": [
+            {
+              "id": "32b1003e-3612-411d-bacc-022f3a2c7914",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "3a6859e7-157a-4e25-aff2-7ee2a9e15f86",
+          "frames": [
+            {
+              "id": "9bc1644d-f7e5-498c-87f9-8dde3cd6bf37",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "b8ef83a9-9430-4ff2-a6a3-2db2422ce78f",
+          "frames": [
+            {
+              "id": "79f8a570-f58e-46a7-b7b3-c95b9ff01209",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "fac56e06-ba7f-42d4-b3a4-e507545c6bf3",
+          "frames": [
+            {
+              "id": "a4fd372e-749e-4614-a871-800d6fa20bf3",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "7fa9ea1e-fd10-4f8f-8c53-5571035306f0",
+          "frames": [
+            {
+              "id": "ea5b28bf-b74d-4f21-a7f2-95dd6fa1a4e8",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "0b7f2557-97c7-4ed6-a681-3b005ef8ff2a",
+          "frames": [
+            {
+              "id": "d3bf04c3-d09c-4afa-80c7-1052e5924351",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "outside.png",
+  "width": 256,
+  "height": 256,
+  "checksum": "be7f433ff38e7550fe609f63788e0a820b231d2d"
+}

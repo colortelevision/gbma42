@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "cde49c22-2ba8-4728-8a4e-3178242b33d2",
+  "name": "IRL_DJdance",
+  "symbol": "sprite_irl_djdance",
+  "states": [
+    {
+      "id": "9acfad21-5dbb-4deb-8c00-01f91146283f",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "19083d8c-313e-4c3f-8128-605f9053cdba",
+          "frames": [
+            {
+              "id": "64f4f618-a4c7-402e-b142-a983254ae324",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "5dbf998e-63f7-4118-bd30-c14f577bdb7d",
+          "frames": [
+            {
+              "id": "043bb424-17c3-4ff7-926d-39867972c2f5",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "fb69654b-4467-4113-a7c9-3abcd94ae4de",
+          "frames": [
+            {
+              "id": "1835af13-258e-4e2f-aa1f-c4f914d09aa4",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "a3bf5009-30df-4a36-a9d9-5e425296e0d2",
+          "frames": [
+            {
+              "id": "ace23ae3-1864-4d9a-a152-221350e09e79",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "5143f4c5-fd09-4d34-bbd9-f1d7b8319a7f",
+          "frames": [
+            {
+              "id": "83c2f2a9-f440-4717-bdaa-34f7b7dd3089",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "be1754e7-8717-495f-9681-2e588edfb029",
+          "frames": [
+            {
+              "id": "7a1cfaff-30fc-4322-8d9a-6896e3db47ad",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "ee0a4295-27cb-4379-8701-506b3edd9838",
+          "frames": [
+            {
+              "id": "5c5672ba-7b7f-42e0-a240-132051937337",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "d1a0ad06-8f4f-4aee-bca2-ffda035f5a36",
+          "frames": [
+            {
+              "id": "e8a6039d-a0d3-418d-9c4a-8d8e84b0abd2",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "IRL_DJdance.png",
+  "width": 96,
+  "height": 64,
+  "checksum": "007632b0b55170ab3bfb90182dc5cae510114cb5"
+}

@@ -1,0 +1,12 @@
+{
+  "_resourceType": "background",
+  "id": "20f7dd10-e6fb-4d4c-b9d4-98bb78304c80",
+  "name": "control room",
+  "symbol": "bg_control_room",
+  "tileColors": "",
+  "filename": "control room.png",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144
+}

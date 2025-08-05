@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "9d231d83-7a87-4059-9f54-ac580d61d82c",
+  "name": "sabrina#1",
+  "symbol": "sprite_sabrina_1",
+  "states": [
+    {
+      "id": "d786936e-6b5a-4fc5-9369-fd8cf58f2c59",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "67647d3c-52ef-4632-9176-8098faeb470f",
+          "frames": [
+            {
+              "id": "c9e69d9f-35a2-4efe-9405-9524b1fdafa9",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "ded8e81b-14f7-4621-952d-96789c718478",
+          "frames": [
+            {
+              "id": "2f3669fa-771d-4b59-8f2d-9eb4f831bae0",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "72a33aad-7491-46de-af19-ed663700cf2e",
+          "frames": [
+            {
+              "id": "8eb62832-8231-401e-8baa-669186854506",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "d0eb5436-6c53-47bd-958e-2f7c1adf17bc",
+          "frames": [
+            {
+              "id": "77111894-df9d-4b42-91cf-883eaa1d2109",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "ecbee795-8798-4e7f-9d1b-0922d9e31cee",
+          "frames": [
+            {
+              "id": "1843787c-227a-4ad3-af67-68cbbfdf5dca",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "7188d496-2495-4b21-baff-05bccb4e79c5",
+          "frames": [
+            {
+              "id": "248e0d14-e452-4ac1-949f-042622dd88a6",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "cc380164-f546-45ab-90b6-3099b3de58f9",
+          "frames": [
+            {
+              "id": "51111682-938c-4e5d-8a4e-fc49a207f76f",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "e10f2934-7cbc-49c5-bb7f-1ff4c9191b00",
+          "frames": [
+            {
+              "id": "539f8aa9-1621-4341-aafd-997d71ea1ee5",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "sabrina#1.png",
+  "width": 16,
+  "height": 96,
+  "checksum": "afb8d1e48efb2e779cac4b7d8cfa412b24bd5a89"
+}

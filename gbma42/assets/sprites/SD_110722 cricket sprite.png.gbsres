@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "fb876b94-d930-4c62-bc89-55018e02655f",
+  "name": "SD_110722 cricket sprite",
+  "symbol": "sprite_sd_110722_cricket_sp",
+  "states": [
+    {
+      "id": "a961a92a-5d38-4a4b-8e96-3f09dbd72792",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "3d709385-9349-468e-83f8-c5116b006ee9",
+          "frames": [
+            {
+              "id": "24644eab-c413-460f-b329-111fcc463d80",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "7b515b0b-fa00-4077-880e-eb7e12cf0372",
+          "frames": [
+            {
+              "id": "17021a32-b938-490d-b1f1-317560cd09fa",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "36dd9775-26cd-443a-ac52-4d6423d55d34",
+          "frames": [
+            {
+              "id": "cea8c4c8-b58e-415d-9ff8-b461543d2d01",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "7f614bc2-d7dd-47f9-974c-23ccdf00401f",
+          "frames": [
+            {
+              "id": "5f639716-30db-4ec2-a443-0cbab2a7565f",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "f01a0c27-7e33-4a0b-b6eb-093ed52401c5",
+          "frames": [
+            {
+              "id": "634795e4-07b3-4659-9db5-edaad89a8568",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "4bb0426b-59fe-4986-9bf2-c619ca34ca37",
+          "frames": [
+            {
+              "id": "fb08684b-1b59-48f5-9d53-ff3b18482d24",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "58a9ea05-ad82-4cf3-98f7-d57b19b125e2",
+          "frames": [
+            {
+              "id": "22338542-f202-49dd-a592-22dd47f2d838",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "0eb9aa3c-5f7c-4448-a50a-237bedce9170",
+          "frames": [
+            {
+              "id": "68264dc1-b2aa-44ea-b2b8-96d1487f9881",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "SD_110722 cricket sprite.png",
+  "width": 85,
+  "height": 80,
+  "checksum": "7afca1f5d5ffd5d2b566b11722991c0cf8a5aeb3"
+}

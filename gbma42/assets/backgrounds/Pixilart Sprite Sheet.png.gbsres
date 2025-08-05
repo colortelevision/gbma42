@@ -1,0 +1,12 @@
+{
+  "_resourceType": "background",
+  "id": "bb33360d-0efa-48a7-a933-fb9b3979efe8",
+  "name": "Pixilart Sprite Sheet",
+  "symbol": "bg_pixilart_sprite_sheet",
+  "tileColors": "",
+  "filename": "Pixilart Sprite Sheet.png",
+  "width": 200,
+  "height": 18,
+  "imageWidth": 1600,
+  "imageHeight": 144
+}

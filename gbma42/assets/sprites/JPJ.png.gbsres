@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "02a0a640-415a-4e3b-a3be-83ce998cdaa6",
+  "name": "JPJ",
+  "symbol": "sprite_jpj",
+  "states": [
+    {
+      "id": "3e2469b5-866f-4c55-9745-8cca15c3dc2b",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "5d9b55e4-c192-4342-854b-3e96b0a99c23",
+          "frames": [
+            {
+              "id": "41f94442-fc37-4498-b946-180c4bbe0dde",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "57404920-8134-4062-9d1b-379151ec5657",
+          "frames": [
+            {
+              "id": "5ffdcfac-f5db-46a9-801f-7842225c6456",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "a9d6824e-e4b5-400b-b34a-aae19352ea6b",
+          "frames": [
+            {
+              "id": "f7e07cbf-9cfa-40a1-9628-b78dfd2bad71",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "9433bdcc-f13d-4a54-9adf-a7e153cc7403",
+          "frames": [
+            {
+              "id": "f4cf378b-b14e-4320-ac62-1ef32dde8124",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "2a72b7eb-a4d5-47f8-bd14-2c8cd6e5933f",
+          "frames": [
+            {
+              "id": "034d90be-33bd-491f-9afa-58a131136560",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "5b401947-2a92-4f32-aadf-98a8387ebc4f",
+          "frames": [
+            {
+              "id": "a33821f3-a7fc-426e-bb5f-7be86c7007c8",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "2e3431d0-b022-442c-a119-f8cfd14942ae",
+          "frames": [
+            {
+              "id": "c9523495-1540-4846-99da-622c4b13f023",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "5e00927b-356b-4d7b-8e54-f2dbc76c3f0c",
+          "frames": [
+            {
+              "id": "4995eb75-3cb4-4f82-9427-3c4fc4013d8d",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "JPJ.png",
+  "width": 43,
+  "height": 39,
+  "checksum": "c0bca9c52f637d40842a12264e83877ee7a81794"
+}

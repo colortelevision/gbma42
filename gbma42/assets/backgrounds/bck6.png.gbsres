@@ -1,0 +1,12 @@
+{
+  "_resourceType": "background",
+  "id": "ff1c31b3-fd34-4cb2-9e49-4e9c24125ce3",
+  "name": "bck6",
+  "symbol": "bg_bck6",
+  "tileColors": "",
+  "filename": "bck6.png",
+  "width": 80,
+  "height": 18,
+  "imageWidth": 640,
+  "imageHeight": 144
+}

@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "621b4acd-da8a-494e-9d5a-fc17c9eaaa5f",
+  "name": "250111-spritesheet-girl-gb33",
+  "symbol": "sprite_250111_spritesheet_g",
+  "states": [
+    {
+      "id": "1140472d-a742-4b8f-ad4e-2b8bfd81e1d6",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "312227f0-6f50-4d62-9717-d0ca6cfefb8b",
+          "frames": [
+            {
+              "id": "b5d0166d-1c03-4bee-8ca1-ec3e4417ad98",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "12771b53-f88b-4f11-bc19-5d3fef0ebf2f",
+          "frames": [
+            {
+              "id": "9b0f82cc-d242-4775-ba74-30137dd7bbf0",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "3e4c52b6-acca-40ba-b5af-5ea4f8482a1c",
+          "frames": [
+            {
+              "id": "9525cfda-e7ff-4313-ac10-c165214fb107",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "57672f34-c6d1-4048-949e-99a681709c66",
+          "frames": [
+            {
+              "id": "2d454cb6-f1fe-469e-9107-305c7f965c44",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "338f047c-92b0-4b08-adf5-13bc59116ad2",
+          "frames": [
+            {
+              "id": "da72ff85-31c0-4b5f-85cc-b3c3be1686c0",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "4c9f6bd7-7544-4435-8cab-332c766b1c4d",
+          "frames": [
+            {
+              "id": "93a7f0d0-91a1-4b11-8717-d13219939fdf",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "9094335f-3159-4e4e-83bc-f6f3c38fd866",
+          "frames": [
+            {
+              "id": "d4e9ef89-1c74-4c63-a029-a1220ddd40a3",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "27768649-328d-4669-b085-6aecd63953d4",
+          "frames": [
+            {
+              "id": "92ae64a4-8828-46a3-a878-0ec7206f3bae",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "250111-spritesheet-girl-gb33.png",
+  "width": 352,
+  "height": 348,
+  "checksum": "e7d6cf1c1a40731fa198391cfb70169f38cbc410"
+}

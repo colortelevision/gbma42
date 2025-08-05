@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "85f7bcf3-5b1b-4af7-9940-ac57e9b015cb",
+  "name": "25tagz/safari_zone_worker",
+  "symbol": "sprite_25tagz_safari_zone_w",
+  "states": [
+    {
+      "id": "285c4ea9-a9d5-43c0-a4a8-b836c779af9d",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "368a1d61-0a66-4def-a361-e4a942f3d636",
+          "frames": [
+            {
+              "id": "4e422f06-bffa-4762-af12-3d4b65ac2d4d",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "df883fe7-4c83-4e03-b1a9-f50957084272",
+          "frames": [
+            {
+              "id": "02f27e13-2e7d-41dd-a5d8-2c6a5fcffe5c",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "16fd2674-685a-492d-b277-50c46046acba",
+          "frames": [
+            {
+              "id": "b6dbba22-9d57-4a9e-87ab-199f71290b48",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "061eeaa9-8480-47bb-b708-4b553d439436",
+          "frames": [
+            {
+              "id": "a9890b36-9bac-407d-a4b6-9003904c3d69",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "3fd337a0-8f52-45fb-92f1-561305c1d04a",
+          "frames": [
+            {
+              "id": "ce6e272b-85b7-48eb-8ab8-0d2d1a2a36a2",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "28a19396-b5af-42d0-b0b6-2ea2c3fb4eba",
+          "frames": [
+            {
+              "id": "bef1f18d-9da5-4cc7-b53a-735ba46161dd",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "7320c6f4-8027-40e7-a088-6319ffcb2f09",
+          "frames": [
+            {
+              "id": "d92d87a3-b17d-421d-bbac-b982fbca755d",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "7796ef3f-7a62-4dfd-9e6e-12fee0449e00",
+          "frames": [
+            {
+              "id": "d797c809-5c66-4576-b7d3-17f085769c7f",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "25tagz/safari_zone_worker.png",
+  "width": 16,
+  "height": 48,
+  "checksum": "5052fff2f1a9b5b6d6aa759f9f8f01987605cf5d"
+}

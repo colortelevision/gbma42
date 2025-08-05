@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "53caf44a-75cd-42ba-8566-7ba278c428e7",
+  "name": "230301_rpg_01",
+  "symbol": "sprite_230301_rpg_01",
+  "states": [
+    {
+      "id": "77856100-c20d-4655-9ea3-040ee1b91101",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "44c1f604-0261-4c71-94a4-8cef4029f384",
+          "frames": [
+            {
+              "id": "b49595a0-2a57-4971-98a2-afce30fe7740",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "77f13cdd-daac-4bbe-9268-831b12594368",
+          "frames": [
+            {
+              "id": "882c467e-81bc-4ae8-91b3-b1bdcf486b86",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "a631618b-a4cd-4c04-bcf8-b04ceede304c",
+          "frames": [
+            {
+              "id": "6e0037cf-934e-4f28-b784-37e83c65d691",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "1f858acf-a739-4a9e-a4a9-768c8746b902",
+          "frames": [
+            {
+              "id": "dc8be608-acb3-467d-b983-ef9f5edac351",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "103aa8ab-53ad-46e9-99fd-6cf8535d1023",
+          "frames": [
+            {
+              "id": "0a05ad12-36fc-41b5-b16b-9b95dc873f96",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "27f6d9c3-80b4-48ad-b532-0c33b3058ad0",
+          "frames": [
+            {
+              "id": "242b4d2e-b38b-430e-874f-68a0bc576a7d",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "b4a1b9ab-1370-406f-93fd-50c9a7805c00",
+          "frames": [
+            {
+              "id": "35a63bbc-6048-47f8-a3d7-73abf5207979",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "8ad6b070-2539-4d0e-a3e0-5fe5bbf1a05b",
+          "frames": [
+            {
+              "id": "6d7c30eb-8c4f-4161-ba36-12b48c620c39",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "230301_rpg_01.png",
+  "width": 16,
+  "height": 96,
+  "checksum": "ecd357134664d8deda87857ca1dd5a7bc0621a9f"
+}

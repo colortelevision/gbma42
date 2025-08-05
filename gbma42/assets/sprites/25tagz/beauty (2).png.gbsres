@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "cf909ef2-be90-43d0-b4c5-7219aa6993cf",
+  "name": "25tagz/beauty (2)",
+  "symbol": "sprite_25tagz_beauty_2_",
+  "states": [
+    {
+      "id": "a5c4d5ca-68b1-4af0-8f1a-e53bb2cf25e2",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "87eeac07-e94e-48f7-b701-1c1b08ce75c0",
+          "frames": [
+            {
+              "id": "95bf41c4-27a9-4c50-bd81-13ad45d99c85",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "1c0dbae6-67a4-496a-9da2-763975c40d88",
+          "frames": [
+            {
+              "id": "4a036081-1e67-457e-b7c2-fdafb0c8252f",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "26e71edf-6b51-46cf-b329-05866a6113d9",
+          "frames": [
+            {
+              "id": "fc9fa258-e872-48dc-b4d2-3a8c877ca22c",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "199540a0-3405-4542-871b-16cb0494404a",
+          "frames": [
+            {
+              "id": "9ff43a52-5644-4b3b-9a34-e28d6415ace1",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "90867aae-9272-4b02-88cd-3f8c482a8746",
+          "frames": [
+            {
+              "id": "69b6bd98-69d5-414e-9154-a9cb98129092",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "9b02f6f4-0dff-497f-bd26-cca38fde79e3",
+          "frames": [
+            {
+              "id": "0f6ae3b0-363e-4152-9c26-099513bdb784",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "b401268b-8fc4-43d0-bc6f-51be305ade6f",
+          "frames": [
+            {
+              "id": "0fe1e310-8e15-491e-8023-3991665d81f1",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "22d92db5-6eec-45e3-a30c-9b85d7061dbf",
+          "frames": [
+            {
+              "id": "a97eae13-e4c7-4b28-b596-9f42326ef1f7",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "25tagz/beauty (2).png",
+  "width": 56,
+  "height": 56,
+  "checksum": "3c1e101e49b1e3ab981d71b1089c823524e0f151"
+}

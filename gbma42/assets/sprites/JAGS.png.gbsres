@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "eb9daf96-8e55-48a0-85f8-9bb95aefbc94",
+  "name": "JAGS",
+  "symbol": "sprite_jags",
+  "states": [
+    {
+      "id": "ed675432-faea-4571-b039-da0a4a9c064d",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "33623756-a16e-4d3a-8ce5-e7d69943c93c",
+          "frames": [
+            {
+              "id": "2d8e1999-711a-4729-b2b4-e945c5511686",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "fd0c6ebd-c3a1-4f98-bef8-839bf20fb3bf",
+          "frames": [
+            {
+              "id": "b41bd6f8-6e94-4eed-82a8-e6668e97d3e9",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "373598bc-af72-4eeb-a818-23540aad3959",
+          "frames": [
+            {
+              "id": "aef477e8-4364-4b80-adee-0916dcb205fe",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "97dc1305-d5f0-44d2-ac4c-d4bc3241002d",
+          "frames": [
+            {
+              "id": "e8ed2b8b-8487-405e-8ce1-6ba20c4f325b",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "25318e0e-3116-46f5-8aa6-7a29e5d13784",
+          "frames": [
+            {
+              "id": "34665769-e0e0-412b-89a5-d0c725a97939",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "edc07842-e01b-462c-9cd6-151474623754",
+          "frames": [
+            {
+              "id": "5909ba46-51c0-4010-97a6-2cabe45244b8",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "23be2d3f-3570-40c2-a241-8bb7f405fec1",
+          "frames": [
+            {
+              "id": "66de3dae-1e9d-4b8d-b9b1-6b21b9920c2a",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "4f698c7b-d524-4f46-a64e-d3b31c23795e",
+          "frames": [
+            {
+              "id": "fc0c0998-d714-4d7c-a3e1-2c1e709d6cd3",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "JAGS.png",
+  "width": 32,
+  "height": 32,
+  "checksum": "4a2d4bd1b7a80235ddf422fde55547f93d95a1cb"
+}

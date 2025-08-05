@@ -1,0 +1,12 @@
+{
+  "_resourceType": "background",
+  "id": "c2d91ace-ac05-4c9a-8baf-9d3c755f5298",
+  "name": "mp32",
+  "symbol": "bg_mp32",
+  "tileColors": "",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144,
+  "filename": "mp32.png"
+}

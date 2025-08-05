@@ -1,0 +1,158 @@
+{
+  "_resourceType": "sprite",
+  "id": "373fb503-1d18-4866-871b-2324a736f0c4",
+  "name": "bookflip",
+  "symbol": "sprite_bookflip",
+  "states": [
+    {
+      "id": "ba0443a8-3d23-470e-a796-7c1492ad083d",
+      "name": "",
+      "animationType": "fixed",
+      "flipLeft": false,
+      "animations": [
+        {
+          "id": "9e3f31e5-3b2e-4e47-880a-ed9050514031",
+          "frames": [
+            {
+              "id": "3ad85084-b349-4b3f-8be4-13439730a3d6",
+              "tiles": [
+                {
+                  "id": "5c8dffef-8d7f-4f71-9fd1-ae6a16be055f",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 0,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "6c026e9b-8c36-46f2-b2bc-dac0f09c3cc0",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 8,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            },
+            {
+              "id": "dd9d1f8f-e34a-4bf3-adce-cdac71891757",
+              "tiles": [
+                {
+                  "id": "a375a311-4c95-4105-a208-40b3f1583604",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 16,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "61846020-660d-4382-a358-417087b445d3",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 24,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "4ab71045-823f-4847-a488-c64ccf34cd42",
+          "frames": [
+            {
+              "id": "55080101-640e-47b3-a25e-7e8d492deb28",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "94be8814-7b8a-47e3-93ed-72c214b0a69b",
+          "frames": [
+            {
+              "id": "e2be9cde-8edf-410c-ac0d-0ea26632fbbf",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "56cad81a-b3fc-4823-a6d4-6cb97f11239d",
+          "frames": [
+            {
+              "id": "da01b6cd-e723-4fc2-9717-bcd2976f1d05",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "02ed22d9-82a0-47af-9d2e-7fb06b48fe5a",
+          "frames": [
+            {
+              "id": "b5c4bd0b-f51e-48e2-a8e2-c334c54959c7",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "0dde04cc-e856-43f6-a883-cff76dda6aeb",
+          "frames": [
+            {
+              "id": "8551c78e-2f44-42ee-ba38-30d826f1aaaa",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "5412c9c9-c202-4f8a-a155-77fccf1cd2ee",
+          "frames": [
+            {
+              "id": "d4ff72cd-9e00-4c10-9fc7-6959a4b280c8",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "6c480f9e-87d5-4fbb-a3f5-f0272f95e46b",
+          "frames": [
+            {
+              "id": "f05eaa44-2ac8-4b0a-a7aa-612416517ef4",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 4,
+  "canvasWidth": 16,
+  "canvasHeight": 16,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "bookflip.png",
+  "width": 32,
+  "height": 16,
+  "checksum": "41f92aa1f251e314eec9df8c6518135059d74c36"
+}

@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "b7be45f6-7a86-421a-86b5-b036e6239035",
+  "name": "25tagz/fisher (2)",
+  "symbol": "sprite_25tagz_fisher_2_",
+  "states": [
+    {
+      "id": "34749163-7476-474c-9ee7-874df60cf9a8",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "a5f05b66-1b14-4df7-9807-e257a0ba3ceb",
+          "frames": [
+            {
+              "id": "bd66f1b5-7a63-4b6c-b54c-fd67076a4c05",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "46399a6f-ab13-4798-a4b7-f39d263244b3",
+          "frames": [
+            {
+              "id": "1f027d39-c2f4-4a43-b010-df3c380025ef",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "573e1ad9-0dd8-4893-89d2-5d6162d55872",
+          "frames": [
+            {
+              "id": "ebe90411-7bf5-445c-b7fb-4393a093b912",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "17c8fc0d-2f86-4429-b489-398bf705c72a",
+          "frames": [
+            {
+              "id": "8906f8c0-de47-4338-b8d6-9e5766a76a1a",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "3b9cbfeb-9a58-47bc-adf1-72aca4c43109",
+          "frames": [
+            {
+              "id": "4e780e6a-ff3a-4cc0-b8ed-9094ea77f4d6",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "c4873d80-86d0-464d-b9f4-f9ad8f9441b3",
+          "frames": [
+            {
+              "id": "794eddd7-da66-4c03-8e49-5ef7af2eeac9",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "a9e9731f-8c7b-4bcb-b91b-428c9fe043f3",
+          "frames": [
+            {
+              "id": "4059eefe-a1a0-4afa-b311-70da0e48fb49",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "7c68c6bf-a74d-4d3b-a9d1-f2deec70f28e",
+          "frames": [
+            {
+              "id": "1d58808c-813c-477d-804f-d069c4e6c26a",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "25tagz/fisher (2).png",
+  "width": 56,
+  "height": 56,
+  "checksum": "e21a8becab838ec08f2e182dc80b93ccdb82c4ee"
+}

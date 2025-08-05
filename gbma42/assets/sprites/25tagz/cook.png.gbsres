@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "97b2036a-e990-45be-b714-59b0b92fbd5c",
+  "name": "25tagz/cook",
+  "symbol": "sprite_25tagz_cook",
+  "states": [
+    {
+      "id": "1a9f3074-7d29-41da-b9fb-6466d9243b28",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "7f3067e2-250d-42ae-a466-f6a942bdafc6",
+          "frames": [
+            {
+              "id": "f55f9763-f610-415e-81a2-6ea7fd0fdc50",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "49fac559-4ae1-4f40-a491-4ee9806a49e1",
+          "frames": [
+            {
+              "id": "df3806af-5a03-4dc9-9675-5789454282a5",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "06ba8af8-d02e-40ad-afe2-32c22376a09b",
+          "frames": [
+            {
+              "id": "27db66c8-6f85-45a4-b69d-567c09d4bda6",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "a3af5e1a-3986-44e6-9506-0f4ec34e1db4",
+          "frames": [
+            {
+              "id": "2d6f534b-9da9-4267-9822-ccdec1aeac61",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "5b4e40be-2bee-412a-aaf2-8bf3be72553a",
+          "frames": [
+            {
+              "id": "e86d8a58-5614-4295-a912-23941fba213a",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "c4ff5e33-38d6-4a40-a813-88b662a9bce6",
+          "frames": [
+            {
+              "id": "ec8bca3a-3419-489e-8962-31c692d8d2c1",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "199278af-1b24-434a-afe9-23f0a3527bcd",
+          "frames": [
+            {
+              "id": "f3f83e5f-f618-4ecd-9a41-cd3db314dd25",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "42438c5d-da1f-4dab-92ad-ed66765ff43a",
+          "frames": [
+            {
+              "id": "13ae20cb-4f12-40fd-adbe-160820204bc0",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "25tagz/cook.png",
+  "width": 16,
+  "height": 96,
+  "checksum": "9b1401af0d41e13ffd6b1b229651f415e042b4b8"
+}

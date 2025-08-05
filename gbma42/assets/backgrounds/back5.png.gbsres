@@ -1,0 +1,12 @@
+{
+  "_resourceType": "background",
+  "id": "dbc76c0f-8d6b-4ae3-9271-4e73b73ef33c",
+  "name": "back5",
+  "symbol": "bg_back5",
+  "tileColors": "",
+  "filename": "back5.png",
+  "width": 80,
+  "height": 18,
+  "imageWidth": 640,
+  "imageHeight": 144
+}

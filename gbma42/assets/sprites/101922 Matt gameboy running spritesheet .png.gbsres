@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "08599910-c39b-4ce5-ad48-9c266d50daa5",
+  "name": "101922 Matt gameboy running spritesheet ",
+  "symbol": "sprite_101922_matt_gameboy_",
+  "states": [
+    {
+      "id": "b7004842-18ef-4ad2-999c-3dc6e8097203",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "667e3464-9efe-4c9e-b860-2bc36415c3ff",
+          "frames": [
+            {
+              "id": "1d717253-b15f-4768-9add-834e9fe58ab4",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "07d72a2f-c066-48ea-9b9a-bb60da99f80e",
+          "frames": [
+            {
+              "id": "449e96d5-f71c-41b1-9d05-e67747c893be",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "baf051d6-970b-4b3d-ab89-659c85a2d4b1",
+          "frames": [
+            {
+              "id": "3b4fce6e-9c61-4a79-998a-6041617fde13",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "f93f24ee-45da-4d85-9caa-1828b8b2659c",
+          "frames": [
+            {
+              "id": "7dc1bb8f-8bb0-473d-9ee2-b59e1e03f01e",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "213b275f-a4c4-4bdf-891a-5ea2eeede394",
+          "frames": [
+            {
+              "id": "3b556bdf-b3d4-4a51-a24a-047580e68e8a",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "1c683f50-9049-4f60-9fd1-20f02e4b39f2",
+          "frames": [
+            {
+              "id": "7fc9816c-4bf7-427b-bc4c-f12ce54eacc9",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "ea4754ef-2a22-4c9a-8677-240795def309",
+          "frames": [
+            {
+              "id": "c52d37fd-1de9-4d5a-b400-1b58e2ee6955",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "cf2e15bd-1933-4c77-8006-c1235c54223e",
+          "frames": [
+            {
+              "id": "96907479-fe64-471d-a9c7-80bc537e9892",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "101922 Matt gameboy running spritesheet .png",
+  "width": 120,
+  "height": 120,
+  "checksum": "a3aabced059513823e08200032c0d246a7dcea0f"
+}

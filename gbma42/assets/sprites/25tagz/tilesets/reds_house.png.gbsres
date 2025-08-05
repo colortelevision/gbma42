@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "05aa637b-049e-4c6b-ad15-749cd6add9a9",
+  "name": "25tagz/tilesets/reds_house",
+  "symbol": "sprite_25tagz_tilesets_reds",
+  "states": [
+    {
+      "id": "59a96dd7-422e-4ea1-89d0-2de94f6277de",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "5ec300e2-1693-4872-a74b-466341e9cb19",
+          "frames": [
+            {
+              "id": "b09b7e4f-cf32-4add-9e94-6a9a3cc5b0e4",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "c9ad7f2c-a175-4e48-9e6b-ce4234c479f6",
+          "frames": [
+            {
+              "id": "d5c02d72-9c1d-4230-8fac-737e2b6477f4",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "02c8bd55-7b69-437c-beb7-ffa26af9a31c",
+          "frames": [
+            {
+              "id": "4afe0f0d-0525-4c7d-8960-8e244f8d2a7b",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "c1d98084-3857-4a5b-bbfd-72ec0bf0ea20",
+          "frames": [
+            {
+              "id": "bbd2c392-4ef7-454a-bb9b-702e8212c507",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "7df60fa7-e205-4844-8dd1-a03ee820dd07",
+          "frames": [
+            {
+              "id": "d0c4aa09-6a84-422c-aeff-fb14be565976",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "203ee82c-45b0-42b9-aa93-6cdbbd37edbc",
+          "frames": [
+            {
+              "id": "33829190-e95f-4429-b0dd-10dce7b12b49",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "1266f572-02e5-47b5-abef-1bbe98cece8b",
+          "frames": [
+            {
+              "id": "b707fbca-a283-4775-a373-3170abae936e",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "70a18eb6-5864-4bd2-be62-11ba4084bed8",
+          "frames": [
+            {
+              "id": "ec37bbe5-bce3-41cd-941a-33681108d27b",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "25tagz/tilesets/reds_house.png",
+  "width": 128,
+  "height": 40,
+  "checksum": "b5d082772f4deb1444f61187892ceedb456a8f05"
+}

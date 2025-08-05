@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "78317d05-4520-4ae4-ba27-ae4ba77a020c",
+  "name": "25tagz/OG/022",
+  "symbol": "sprite_25tagz_og_022",
+  "states": [
+    {
+      "id": "708e73e6-3c45-44b4-aeec-230f5984d944",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "faaa37c6-11f7-40be-8505-a0e042342bac",
+          "frames": [
+            {
+              "id": "1d809d7d-b972-4ae7-85d6-ab69d4ce57ec",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "89e6f6a4-451f-4874-b9be-b548b0bdf85d",
+          "frames": [
+            {
+              "id": "aaf015ee-475f-489b-9e42-8a49a423b1dc",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "5f6318f3-688c-4409-bcef-6c9427251684",
+          "frames": [
+            {
+              "id": "fe3c6d1f-f815-4518-aa07-0fc5f711640c",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "cde43d0a-dd40-4916-8e75-aa438b8843d2",
+          "frames": [
+            {
+              "id": "79611950-a745-4c8f-8e8f-ad85634ae2c4",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "99599350-48ea-46ea-be8f-d680b22b5550",
+          "frames": [
+            {
+              "id": "77ad5c17-77e0-4a61-bfea-fbe7b5c01f0f",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "211dbaaf-ca03-4643-a88f-4580df6e82e4",
+          "frames": [
+            {
+              "id": "fb4ac813-1290-4c51-83ee-f75ee2f32690",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "f153f144-13c3-4bd0-b536-068dd8326dd3",
+          "frames": [
+            {
+              "id": "e94296f9-04ca-499e-86bb-d7308c3928da",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "71f8f342-bdb4-46fa-92b4-6a98d9165fd3",
+          "frames": [
+            {
+              "id": "30375c1a-6cb0-4dfd-a38b-6476c05afe4e",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "25tagz/OG/022.png",
+  "width": 8,
+  "height": 8,
+  "checksum": "56720acc79efb101212772d3551035eebaac253f"
+}

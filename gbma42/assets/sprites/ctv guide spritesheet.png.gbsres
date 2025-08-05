@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "d109ec9d-e020-41cb-bdec-25320edd108e",
+  "name": "ctv guide spritesheet",
+  "symbol": "sprite_ctv_guide_spriteshee",
+  "states": [
+    {
+      "id": "663a9b58-62e4-49a8-9219-0a69069ab002",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "044cff4c-d72f-4e13-a3b0-3d138345048b",
+          "frames": [
+            {
+              "id": "055629f0-3113-4121-a903-77be4e919792",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "c82cd5bf-2281-4a72-be1b-964a5f713485",
+          "frames": [
+            {
+              "id": "2becaea5-d4a6-42a1-9e25-6f8899d5ef4c",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "c8ebe27b-5353-403b-adfc-2e07c1608902",
+          "frames": [
+            {
+              "id": "393acdd2-719e-41a2-bbb5-04423f28a5e6",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "5e58a0c4-ec33-47d4-9d4c-277a0309678b",
+          "frames": [
+            {
+              "id": "fde674ee-0085-4800-af18-8589127eb017",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "6b6c3e23-7235-4615-9017-0b887a792fd9",
+          "frames": [
+            {
+              "id": "c524362b-f4b6-4dab-b30f-b1572de3b2fb",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "8b034dc2-ab8b-4355-ab95-f84bfa3e3135",
+          "frames": [
+            {
+              "id": "c9cc777f-ae5d-4320-92ac-67fea2ffef28",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "e13a265b-00e8-4f06-a77a-87d66a19c4ee",
+          "frames": [
+            {
+              "id": "83010fee-f103-4ada-ad58-41c9b70bdace",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "bb3ecb71-c2c1-4690-996a-cba3633e9468",
+          "frames": [
+            {
+              "id": "e07c4994-b76c-4f97-88f2-84d94f3cba57",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "ctv guide spritesheet.png",
+  "width": 64,
+  "height": 64,
+  "checksum": "2e79380c56c5ac4f9b25e24263867c94a8b6e5aa"
+}

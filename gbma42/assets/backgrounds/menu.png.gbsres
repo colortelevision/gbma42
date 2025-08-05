@@ -1,0 +1,12 @@
+{
+  "_resourceType": "background",
+  "id": "ce0e0b53-f1ac-43d4-a607-d3055ce1a090",
+  "name": "menu",
+  "symbol": "bg_menu",
+  "tileColors": "",
+  "filename": "menu.png",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144
+}

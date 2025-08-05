@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "c5ed3f37-115d-4d8a-916e-26360228b570",
+  "name": "101022 Amy game 8bit sprite sheet 2",
+  "symbol": "sprite_amy_game_8bit_0",
+  "states": [
+    {
+      "id": "da9b01fd-4365-4838-9758-56702026e736",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "5a8c03fc-0af2-407b-ba82-5853a8e0a503",
+          "frames": [
+            {
+              "id": "a95730fb-4b63-4be9-9828-8d9a85412a42",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "2e9a6775-e06a-4821-b25e-6cf91bdad7fa",
+          "frames": [
+            {
+              "id": "d5c65191-1368-4a1f-a74e-dfed9d090115",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "ec6e075d-75fd-445d-aa78-f6aef942931a",
+          "frames": [
+            {
+              "id": "f060751a-3e28-48a8-8493-97f42bf1a4c2",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "83d3de6d-43ab-4587-82d4-73469df263c6",
+          "frames": [
+            {
+              "id": "a1805692-bf07-412a-8102-ac66d0d4eaaf",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "b9d36d9b-4627-46bf-b76d-10530a5a32c3",
+          "frames": [
+            {
+              "id": "54869c5f-4803-4981-96d4-df0a344ceab0",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "f6e5bf07-862f-45ab-aaa8-7bf28eaf8b62",
+          "frames": [
+            {
+              "id": "74229361-42ab-4796-a306-219baf9ac7bb",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "b0aaf1c5-cbc6-4079-8222-be568dffd2a3",
+          "frames": [
+            {
+              "id": "68d7c260-c556-438e-bcdd-b98928749597",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "6dfa5dd1-ea32-457a-bf49-ea00559e1b34",
+          "frames": [
+            {
+              "id": "55d9f02b-b18b-429b-853d-5b91ad6a3102",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "101022 Amy game 8bit sprite sheet 2.png",
+  "width": 110,
+  "height": 279,
+  "checksum": "682fac60fc123fa1561dc4d49a8a2aafe43eb250"
+}

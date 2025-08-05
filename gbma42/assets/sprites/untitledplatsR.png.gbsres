@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "c164b476-c210-4133-9f0c-fd00f1b31b8d",
+  "name": "untitledplatsR",
+  "symbol": "sprite_untitledplatsr",
+  "states": [
+    {
+      "id": "f542b34e-86af-48e3-acaf-8724ddf7f09c",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "c217ef44-c58d-4f09-a871-641d94a065f8",
+          "frames": [
+            {
+              "id": "6cdb9862-ab83-47bc-a19e-bf28e7675bcd",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "e6570aae-03b8-4582-aacb-b60126189561",
+          "frames": [
+            {
+              "id": "600fa0a3-2f23-4df8-b770-52dfeb39dcbd",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "d68bfa3f-bf5c-4ad2-b409-e0225a381137",
+          "frames": [
+            {
+              "id": "a4232bcc-9b40-430e-b01c-1eee9475d5d2",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "3e21dea2-7670-4876-9f89-feab060015e5",
+          "frames": [
+            {
+              "id": "6e6ec111-39a8-410b-8d95-d39b1975e7e0",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "77a26b1d-de20-4abb-8e40-8ac1793bea36",
+          "frames": [
+            {
+              "id": "bfc5d58b-cb63-4d24-9bbd-79f38c35ffdc",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "5c143649-7f12-42ac-a12e-b440f7d27170",
+          "frames": [
+            {
+              "id": "6c106ee0-80f5-4473-8a88-12d64b89011b",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "05aaccc6-689d-4e80-a56e-68ee8aa3b59b",
+          "frames": [
+            {
+              "id": "ab0aebf2-c10f-4894-ae46-12ec68d61f18",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "14d2c8a8-db1c-4905-889a-29b3d297ae3d",
+          "frames": [
+            {
+              "id": "dca09e3a-2671-4158-bb4d-5f280e1aad20",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "untitledplatsR.png",
+  "width": 88,
+  "height": 160,
+  "checksum": "6c866e97a5393e92a573953ce1aba1c44da4169a"
+}

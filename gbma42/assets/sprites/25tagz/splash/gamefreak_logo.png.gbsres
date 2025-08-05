@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "08adf219-5c63-40f3-a1e8-0d2146825d3b",
+  "name": "25tagz/splash/gamefreak_logo",
+  "symbol": "sprite_25tagz_splash_gamefr",
+  "states": [
+    {
+      "id": "0f884ad4-dad4-43cc-b9d2-32bf1b9829c1",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "fd7d7d45-c6a6-4b2f-9f71-c9fa3b7351ba",
+          "frames": [
+            {
+              "id": "f771606d-b4de-47f3-b85c-19a1914edf75",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "f6465214-9698-44ad-8d38-734bba75f73c",
+          "frames": [
+            {
+              "id": "ad33b656-c475-4560-9b89-8a7890469bfb",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "d18f476a-3e74-45af-96e5-f2493693b3dc",
+          "frames": [
+            {
+              "id": "8754082c-2eea-481b-b10e-45661163ab8d",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "73e0414e-d069-4b5c-a0d3-990fb6d0b75a",
+          "frames": [
+            {
+              "id": "47d810bf-b950-4ded-8b38-e3eabc2a79be",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "669ebf74-ec63-4011-b6dc-81831dc3884e",
+          "frames": [
+            {
+              "id": "b116479f-184b-41d6-89e2-e541a70eb6bf",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "58522a3d-1161-4f36-a330-f25920cf2f69",
+          "frames": [
+            {
+              "id": "1f9a9bd3-5def-4450-a50a-ad8ded549f8f",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "fd57d5e1-f3d3-4e5e-916c-0be384108c72",
+          "frames": [
+            {
+              "id": "af145aaa-6577-4630-8338-07f142f91b8c",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "0e6e98fa-44ec-45a1-b30d-c3fb3146d88c",
+          "frames": [
+            {
+              "id": "6cced546-98d8-4eec-82b9-b0a24b7623be",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "25tagz/splash/gamefreak_logo.png",
+  "width": 16,
+  "height": 24,
+  "checksum": "796dccc0ff73c8a21bfca039ccfd25ef49a1255d"
+}

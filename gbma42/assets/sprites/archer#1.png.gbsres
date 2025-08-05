@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "bae66b38-4e02-4b63-b9da-7a449c7b628c",
+  "name": "archer#1",
+  "symbol": "sprite_archer_1",
+  "states": [
+    {
+      "id": "5362a3fb-753a-4e7a-ac21-29b04f2920c7",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "d470ac42-dc44-4a12-8e4a-64a6735427e1",
+          "frames": [
+            {
+              "id": "3abcbf05-337a-4f60-825c-4d7c8c128724",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "96754772-2afc-4f69-a844-f455daac8bf3",
+          "frames": [
+            {
+              "id": "a806f611-eec3-4fd9-b6f4-02cbeac80685",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "c7d177a9-ec27-43f4-9a1a-e391ce744eca",
+          "frames": [
+            {
+              "id": "739c1289-263d-4a8c-8a9d-1411dc103f6a",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "004b8b2e-29d7-40c3-8ef3-9f0ee6f144ef",
+          "frames": [
+            {
+              "id": "b501d7a1-33b8-4d14-8fce-8cf1468e1400",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "2b90a84a-c527-4adf-9094-4f373d2dbcee",
+          "frames": [
+            {
+              "id": "ea516575-5a55-415a-8215-e147c8c4e7b8",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "df236294-8265-435b-806c-985467ef6e86",
+          "frames": [
+            {
+              "id": "9eda6b6d-0424-4745-9750-3ecc93d4b100",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "79fd1e64-0154-4211-9ecf-bf808a301f88",
+          "frames": [
+            {
+              "id": "62028d7f-5bb5-416f-8cbd-14d6aba5a36c",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "a05b9206-8234-4d67-9a91-ae973886ed47",
+          "frames": [
+            {
+              "id": "551d5f69-ffaa-4d88-a9be-8a051011ed49",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "archer#1.png",
+  "width": 16,
+  "height": 48,
+  "checksum": "79c4b7ee394f1d0de21710842228e65be0b924cb"
+}

@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "f8dab773-ed7c-495d-b05f-8d36505f896d",
+  "name": "25tagz/granny",
+  "symbol": "sprite_25tagz_granny",
+  "states": [
+    {
+      "id": "291207b3-1f1f-411a-8c51-61004c779096",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "60cb6131-74ab-45d8-b693-771009f7f393",
+          "frames": [
+            {
+              "id": "dbca9ec5-d2a3-47d3-a749-4f7afc202905",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "976a4b8e-577a-4806-aaa9-57c15b481f29",
+          "frames": [
+            {
+              "id": "76848598-47aa-4259-b9c0-7146c312bb2a",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "02dda843-d2d5-4570-bc06-f3301d700c13",
+          "frames": [
+            {
+              "id": "9955533d-e09d-4ba7-90e8-959eb30d027e",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "ba4d03ee-d22e-4aaf-bab5-17a8d5fe1ae7",
+          "frames": [
+            {
+              "id": "c3c6b291-7041-4443-b2da-49070b82cdcd",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "5d8e422a-5ccf-4171-ac40-310319b496f9",
+          "frames": [
+            {
+              "id": "e3cb2992-cd0b-4759-96df-0b36a739848a",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "cc7447af-27d6-4b41-a74f-9acc05b5744c",
+          "frames": [
+            {
+              "id": "8165ac42-7cfb-430d-a9c6-112240ed5766",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "eeb1aeae-8783-4257-93ff-0379df49fa31",
+          "frames": [
+            {
+              "id": "45c42fd7-0d14-4a26-8572-7354945f8003",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "f5a2bc29-6806-4465-b427-2b379baae1c8",
+          "frames": [
+            {
+              "id": "6c542e5b-dfa6-40d7-a334-bcf56adef5ac",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "25tagz/granny.png",
+  "width": 16,
+  "height": 48,
+  "checksum": "ce4d2fe4a1a107c825ae9585d92b0868d55830a6"
+}

@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "86ba1881-6e90-470b-863d-537cf51b9ecc",
+  "name": "Parker PKMN style ",
+  "symbol": "sprite_parker_pkmn_style_",
+  "states": [
+    {
+      "id": "cb09a328-6d55-4492-9b16-4aa300cd7a0f",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "43e62f26-5143-4232-920f-ecf633475dd6",
+          "frames": [
+            {
+              "id": "25fe2439-798e-4e4c-b233-feb53973d28a",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "313ae81a-9213-4c9a-806c-e451e1cec421",
+          "frames": [
+            {
+              "id": "71d59c43-81e5-4267-9b23-c5be23b48574",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "684c7919-d586-4113-8fb6-3f9456e1573e",
+          "frames": [
+            {
+              "id": "f196e1ad-c0f5-4943-90fd-319907155ae8",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "bbcbf336-b73c-4b1b-aa16-18bbcbcb8073",
+          "frames": [
+            {
+              "id": "cc036fe5-5b81-450d-b46f-af3a6b86db2f",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "f270a16a-746b-46cb-9fd1-bddbcd99e630",
+          "frames": [
+            {
+              "id": "1b58ea0a-64ab-4d52-90a8-fa50431755fd",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "15861023-a952-408c-be26-d967d19ccd05",
+          "frames": [
+            {
+              "id": "44a1a2fc-7941-4bf9-bac3-1e838f4dbe4a",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "ec4d0be4-873e-4cba-ac24-940b3af15e62",
+          "frames": [
+            {
+              "id": "cf80fb39-61c8-43be-aef0-ceb023c0c32c",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "2c11bb39-abfc-4081-aaca-5199f3444d2a",
+          "frames": [
+            {
+              "id": "b4896700-64ac-4495-899c-c771da71095b",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "Parker PKMN style .png",
+  "width": 20,
+  "height": 54,
+  "checksum": "fec0514c4104ae852c45bb7bff617baf4a6970e0"
+}

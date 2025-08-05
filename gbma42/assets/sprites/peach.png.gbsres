@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "7122261d-9b58-45a0-88e6-fd59562aa503",
+  "name": "peach",
+  "symbol": "sprite_peach",
+  "states": [
+    {
+      "id": "7a60cdb5-dcf9-4fa6-9c4d-a928c8052a86",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "0183d858-b790-47c5-a0df-70e098388c62",
+          "frames": [
+            {
+              "id": "7c7ad0f5-a4f6-4d0b-ac75-4d2358e79e49",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "0364c137-66d2-42af-b7ca-c70f68c71451",
+          "frames": [
+            {
+              "id": "b4d895a5-3f5a-4682-b403-66224301413b",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "637a2ad2-78d8-4cd9-92a2-b5d0a81142c9",
+          "frames": [
+            {
+              "id": "8bb6e87d-7383-449e-a7d1-dedd6162183b",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "6c05ec5d-1ab9-4a6c-aefe-d380a60e0b03",
+          "frames": [
+            {
+              "id": "081c3605-52e3-4e3c-8863-86096249d2c1",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "4df690f6-cbd2-43f3-925b-8cd83c1d99bc",
+          "frames": [
+            {
+              "id": "aae04ab9-0a6c-4d97-8de8-d0d95776ba5b",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "5532493f-3cd7-4409-8128-ca83e0206263",
+          "frames": [
+            {
+              "id": "53055e32-ef5a-4601-b89a-91678477c89d",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "6451dfb5-7c9a-4d09-bc52-e23ff042063e",
+          "frames": [
+            {
+              "id": "476b020b-c5c7-424b-adc1-0bc06a8381fd",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "3290e58e-9959-4963-9ff3-6e11550b260c",
+          "frames": [
+            {
+              "id": "c5f2db48-013e-4074-befc-2164ae9f10da",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "peach.png",
+  "width": 48,
+  "height": 32,
+  "checksum": "8a7e944bf48acd06b1143bc2018f0ae23f3ca542"
+}

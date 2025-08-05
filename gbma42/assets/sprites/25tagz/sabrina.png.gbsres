@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "91d4ccd9-90b7-4cde-a636-2a20fda10c30",
+  "name": "25tagz/sabrina",
+  "symbol": "sprite_25tagz_sabrina",
+  "states": [
+    {
+      "id": "53bf165b-a46b-408e-b977-28f96603a462",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "289ed31d-39ee-44ba-bc52-6d6788d9485a",
+          "frames": [
+            {
+              "id": "28180240-d4e9-42d7-94c6-43ff045ddfd0",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "763b99fc-2c99-4087-9d54-f4b11e0def18",
+          "frames": [
+            {
+              "id": "ccb7134f-9c88-4136-b4f5-db1629fecc15",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "b1425809-a83d-42db-b7a2-c18bfa070e0c",
+          "frames": [
+            {
+              "id": "95943b5f-4218-4735-b925-ac84eba8e47a",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "420dafb3-8b3e-4296-aae0-cfe49fd92791",
+          "frames": [
+            {
+              "id": "a4843718-e5a4-4e55-a012-7f2b86605488",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "9b118108-8edb-47c7-ae93-e9f08b78c817",
+          "frames": [
+            {
+              "id": "d1fd8184-982b-42c6-ad17-2ef66e718435",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "43e05865-7e0e-49e9-b283-ef8048a024eb",
+          "frames": [
+            {
+              "id": "de2351c3-5c01-402b-b744-c532d6cc1bcd",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "b1e35196-529d-43cc-80dc-726ff3c65118",
+          "frames": [
+            {
+              "id": "11f28487-1dd7-47cc-9724-7b159bc2d4c9",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "9c352b0e-21df-41a7-bd52-e0282aff42ab",
+          "frames": [
+            {
+              "id": "3b2d5b8b-1441-4791-8e77-433454d3e159",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "25tagz/sabrina.png",
+  "width": 56,
+  "height": 56,
+  "checksum": "b821d7297d6ff6da137d786dc3573827a869b5cf"
+}

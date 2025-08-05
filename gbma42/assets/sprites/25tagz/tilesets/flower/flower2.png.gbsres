@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "82808003-4049-4f50-8043-5e4480e254e3",
+  "name": "25tagz/tilesets/flower/flower2",
+  "symbol": "spritetagz_tilesets_flow_1",
+  "states": [
+    {
+      "id": "9bc9546b-3eba-49eb-ba13-9d580140b831",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "3f98e5aa-b2c0-47de-b1d3-65e0f3e1f51c",
+          "frames": [
+            {
+              "id": "a3fce686-3784-40af-a670-57c5a2443ee1",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "e79b1c39-38a5-46d2-90b9-9cdfe055c711",
+          "frames": [
+            {
+              "id": "c95777ab-5c3f-4ba6-a39e-bd1850a0351a",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "68856b85-0775-4463-9097-4ca474b03b50",
+          "frames": [
+            {
+              "id": "a47feed1-aab7-4312-8667-8313564387e8",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "7ee73ce7-9db7-4d59-ab28-6c1401c22132",
+          "frames": [
+            {
+              "id": "b27db7a4-72a2-4c87-92d4-0fd0d1742823",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "c60b382d-c0ee-41fd-83d7-4c47c6162ac0",
+          "frames": [
+            {
+              "id": "9330dd5d-45b1-487d-9287-054b08db2225",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "2f1592cf-6353-46d0-a2e7-c7e109d58b3f",
+          "frames": [
+            {
+              "id": "a644175a-0d92-47e4-bcf8-571675bfdbcf",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "32757c26-4ad7-4397-80ea-1b9d60c66706",
+          "frames": [
+            {
+              "id": "827d9f04-d2e8-40d9-bfdd-8eee9a896a37",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "b2341e66-5e80-4192-8feb-9acf0322a2f8",
+          "frames": [
+            {
+              "id": "27508c6a-918d-45d6-adb5-3fdfda48c231",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "25tagz/tilesets/flower/flower2.png",
+  "width": 8,
+  "height": 8,
+  "checksum": "9f672cf5babb2413c99e988fe7f062c8be388151"
+}

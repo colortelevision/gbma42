@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "fbe813f4-40f5-4c1c-935a-9a7d7126bd07",
+  "name": "25tagz/tilesets/facility",
+  "symbol": "sprite_25tagz_tilesets_faci",
+  "states": [
+    {
+      "id": "576226a7-e784-432d-b5f1-256b8ffefaf7",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "167c35a1-31e7-4a60-af7d-d098efbe1ca7",
+          "frames": [
+            {
+              "id": "0a964080-83b8-4f55-8b0c-2b1a4cd8d596",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "eaf1fd4f-7816-42d8-bff7-eab9435d2d81",
+          "frames": [
+            {
+              "id": "e4610aa7-683b-40e5-8565-1a8d8e63ad00",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "2b262ae5-6379-410a-b1e1-e1744ccc184e",
+          "frames": [
+            {
+              "id": "0f1eb4bf-e0ea-4911-a68d-e0e7c1ab561f",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "ee5860c1-95af-4420-bf8c-423fb15cfcc2",
+          "frames": [
+            {
+              "id": "9b55b569-2178-4d0a-812a-5a81e0b49a7a",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "ed5a6714-5ba4-4408-b1f2-fd25b91f2c39",
+          "frames": [
+            {
+              "id": "2f5dfd8c-3a9a-4d34-ae6e-402b3ff4b5a7",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "56aab350-0caa-4290-9980-6ee30a21f98a",
+          "frames": [
+            {
+              "id": "8f7ded29-35be-4e3a-ae62-03eec4295cc8",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "85204597-0b57-415a-8acb-7c630a12b3fc",
+          "frames": [
+            {
+              "id": "bb11aab9-df8f-46d2-8c11-2a1637041809",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "6e7f0ba9-d87c-4dd1-86b0-fd31da6e4096",
+          "frames": [
+            {
+              "id": "96f559ac-40a3-4797-9a84-547e9639e996",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "25tagz/tilesets/facility.png",
+  "width": 128,
+  "height": 48,
+  "checksum": "bec9e30aaacff6498bd55484e699eace05427665"
+}

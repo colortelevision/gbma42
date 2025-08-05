@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "2ddeb845-1734-4473-b3e2-5bc1f8a5d3f2",
+  "name": "25tagz/badges (2)",
+  "symbol": "sprite_25tagz_badges_2_",
+  "states": [
+    {
+      "id": "22102f57-c06a-44ad-87cc-03fdcd30bb3a",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "f5ad2ebd-a58a-4f31-aa82-fd7cfe44027c",
+          "frames": [
+            {
+              "id": "18d2ac50-428f-4664-8991-5e6b738ab7c9",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "980b3708-f118-4876-8bee-ba34cdb70496",
+          "frames": [
+            {
+              "id": "a1b8e93f-5ab6-41b7-bd28-9789e9992cbf",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "86166698-e08a-4e66-9d49-07e3369c2874",
+          "frames": [
+            {
+              "id": "d2a804f4-b586-4fa0-8523-8cf399915b21",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "b66d8501-d97d-4276-8765-d75704606a63",
+          "frames": [
+            {
+              "id": "3631d3a3-37f3-46e4-83d2-c1a12687ad16",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "a1332a3f-f406-406d-94c3-ba77175628e8",
+          "frames": [
+            {
+              "id": "6556c5a8-efd2-45bb-a368-1a4787844fb0",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "c30386a5-a591-4bd2-bfba-49a28857e984",
+          "frames": [
+            {
+              "id": "88aac834-914e-4c93-8a65-e18314933bb4",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "2cf623ae-98be-416e-b472-27ee3d44ace5",
+          "frames": [
+            {
+              "id": "8452f1f3-6177-41fa-adee-3824adaf8352",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "5d06de88-60ae-4397-80d0-141ad0a287f7",
+          "frames": [
+            {
+              "id": "e4064142-b80e-45ee-8db2-592c5f759715",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "25tagz/badges (2).png",
+  "width": 16,
+  "height": 256,
+  "checksum": "c7176e0cf02ac1bf87066671425abcace6b2d391"
+}

@@ -1,0 +1,12 @@
+{
+  "_resourceType": "background",
+  "id": "fe59b1ce-58dc-45ae-a4df-536eba8b08eb",
+  "name": "bomberman1",
+  "symbol": "bg_bomberman1",
+  "tileColors": "",
+  "filename": "bomberman1.png",
+  "width": 100,
+  "height": 80,
+  "imageWidth": 800,
+  "imageHeight": 640
+}

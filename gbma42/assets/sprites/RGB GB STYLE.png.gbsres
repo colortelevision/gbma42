@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "17f530fc-e7d9-4328-becf-2780960c519e",
+  "name": "RGB GB STYLE",
+  "symbol": "sprite_rgb_gb_style",
+  "states": [
+    {
+      "id": "7bbdef47-f766-41a3-8e42-9a4a76a3a4d0",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "b6bfec63-3b87-45b7-881e-ae5432b3f97e",
+          "frames": [
+            {
+              "id": "06b8315e-bacc-4088-a493-06d806f02b2c",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "3f43e1c8-c0dc-42ad-9439-8832c76563fe",
+          "frames": [
+            {
+              "id": "cfcaf618-6685-46b4-bfe9-14b6623aceeb",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "0bb0b2e1-1483-4999-91e0-8ef05308eeed",
+          "frames": [
+            {
+              "id": "3557d75d-0657-4f08-b479-81470694bca5",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "8da9e7d7-92e3-480a-aebc-e785b693cb1f",
+          "frames": [
+            {
+              "id": "6caf56bf-74de-423a-8a22-1048c40ca3a4",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "8292e8f4-ae7a-44b6-b2b9-4ffeec71d4f6",
+          "frames": [
+            {
+              "id": "9d76dd79-0669-4f04-924f-00cc3c7204b2",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "8595462e-743b-488f-b39f-5b8531630afa",
+          "frames": [
+            {
+              "id": "2bf48f43-4c3b-4a00-86a5-f2a11e0aaf4f",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "c3249dc8-9bab-456f-b1b2-c251c55c4bc6",
+          "frames": [
+            {
+              "id": "179ee89b-7df9-450e-ad3e-9ea33a8fcd23",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "666bee43-2fd0-40e8-9572-672e50ac09cb",
+          "frames": [
+            {
+              "id": "3b293359-db53-4829-a732-08f798de2f13",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "RGB GB STYLE.png",
+  "width": 160,
+  "height": 144,
+  "checksum": "ef009e1fe1dc4ede7356527fd607d304cfc1d622"
+}

@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "56a556de-5a1a-45fa-9c3e-ea6c8cc81189",
+  "name": "UNT_ORLANDO_RPG",
+  "symbol": "sprite_unt_orlando_rpg",
+  "states": [
+    {
+      "id": "c3d3c9fe-741e-4614-a9d3-6d67f003d94e",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "a84a0b83-650a-44bf-861c-7af659edef6b",
+          "frames": [
+            {
+              "id": "aab4e4b2-05e1-4c23-9838-cd7df52edd26",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "3e842819-5434-4c65-86f4-2108969b4349",
+          "frames": [
+            {
+              "id": "9b310ddb-c35e-4950-ae08-d472655dad36",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "dc7c6367-ff58-4d2d-a16c-c57f508d23da",
+          "frames": [
+            {
+              "id": "24adf1d8-3507-4d38-9258-10e48770a614",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "a328a479-bd08-4e7b-abb4-23dd870da12c",
+          "frames": [
+            {
+              "id": "7aa79e37-9666-402c-8d8b-3bf6e71c3606",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "bc8044c9-2d54-4bd6-8880-afbccbb9c904",
+          "frames": [
+            {
+              "id": "0f340981-456c-46fd-85f1-6069b578f855",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "102512c7-6d68-4cd1-bfeb-7eafa05dbdc8",
+          "frames": [
+            {
+              "id": "644d1d73-479c-47b1-aeb4-96eb740518ca",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "1d3b2a72-b28a-4130-9791-2ad7181d264c",
+          "frames": [
+            {
+              "id": "0e4bd6fb-0c3e-49d8-bef7-00eb9806079a",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "a82d3478-f9d6-4cdd-b80d-ac03176f708a",
+          "frames": [
+            {
+              "id": "0f4b6647-a74f-4b8b-8273-c605a592b9dd",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "UNT_ORLANDO_RPG.png",
+  "width": 16,
+  "height": 96,
+  "checksum": "959f7d8cedca422d8c6343deea807d3a154a3f93"
+}

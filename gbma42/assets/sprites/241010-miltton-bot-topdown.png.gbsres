@@ -1,0 +1,220 @@
+{
+  "_resourceType": "sprite",
+  "id": "f70d745a-4dca-4847-b93c-c3765c4890f0",
+  "name": "241010-miltton-bot-topdown",
+  "symbol": "sprite_241010_miltton_bot_t",
+  "states": [
+    {
+      "id": "510076df-194f-4774-b706-2caef28734dc",
+      "name": "",
+      "animationType": "fixed",
+      "flipLeft": false,
+      "animations": [
+        {
+          "id": "01f39784-6665-4974-a068-173082aafdfc",
+          "frames": [
+            {
+              "id": "b70724c6-c3fa-483a-b756-84f2fac90ab8",
+              "tiles": [
+                {
+                  "id": "a3faf93d-227e-4ade-8652-817eaea0350c",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 0,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "498dbadc-f9c8-4e8e-9f59-5b50c258aa1c",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 8,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            },
+            {
+              "id": "1aae721f-e573-473a-8e09-4afb12783c43",
+              "tiles": [
+                {
+                  "id": "80ad1cb1-32b2-4390-8692-76ad01aa1e75",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 16,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "725a3b07-20a2-4e30-8426-825cd77577f6",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 24,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            },
+            {
+              "id": "1e28d90f-4565-4cb8-88a9-8285b4036f3b",
+              "tiles": [
+                {
+                  "id": "da8ceb24-e95f-4a20-acd5-46cd7aed0698",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 32,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "38d4b1ef-e67d-4b86-93cb-c8fdbe5559ba",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 40,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            },
+            {
+              "id": "201dfc74-1d60-47b7-8e5c-6b7f3802feb1",
+              "tiles": [
+                {
+                  "id": "d00221af-4b85-4fdb-850d-e415f22ea70c",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 48,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "3b8ec962-4468-4756-a441-40fc548d7e55",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 56,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "d5d1c769-cdca-4594-a01f-338f04712905",
+          "frames": [
+            {
+              "id": "c6f7cc22-9644-4952-89a5-d7d23605af4a",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "5f19e2ee-4b4c-4d6a-9cd7-b0861f17116e",
+          "frames": [
+            {
+              "id": "f2a8c231-6d88-4378-be36-e4839750325d",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "c7fc2bb4-5408-49d8-adb7-b914272f437d",
+          "frames": [
+            {
+              "id": "e8d971d8-a556-46e0-b4c6-2a07bc18995c",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "425be7e3-524e-46bb-ac09-a8dba063c8fd",
+          "frames": [
+            {
+              "id": "baaf7745-36f4-4cc1-957c-19176c3e65ad",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "655fded6-cf2b-4821-83b0-6a460680fe6c",
+          "frames": [
+            {
+              "id": "36f26a71-67ea-4e62-b8fd-f8be3f148c8e",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "1e35b43d-1ca4-4c6b-b989-8dbcd11f9246",
+          "frames": [
+            {
+              "id": "58c1698a-1882-4e13-9cef-b8b3aebcfd4a",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "2b38e486-598d-40e8-a378-55220004ccd0",
+          "frames": [
+            {
+              "id": "b5970a21-d9b8-4580-899f-86b581d018e0",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 8,
+  "canvasWidth": 16,
+  "canvasHeight": 16,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "241010-miltton-bot-topdown.png",
+  "width": 64,
+  "height": 16,
+  "checksum": "783de3c724cafe6f5aadf1c3b5b95ecf0fc23167"
+}

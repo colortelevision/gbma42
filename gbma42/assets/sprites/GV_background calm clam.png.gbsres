@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "065a15f6-2a11-4620-b61a-eed9f60687f6",
+  "name": "GV_background calm clam",
+  "symbol": "sprite_gv_background_calm_c",
+  "states": [
+    {
+      "id": "a185e608-9dbf-475c-9dd2-53a367edd5dc",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "ef3fde4f-1597-4b3e-81b4-656f9820ac16",
+          "frames": [
+            {
+              "id": "f26441fa-440b-41f5-a05a-be9362187a22",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "35c61029-4fc5-4a77-87ce-00a76d671dc5",
+          "frames": [
+            {
+              "id": "f0527233-f7f7-4179-be6c-b3a050d0b6c1",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "7715eb91-da89-450a-8381-652bef97f781",
+          "frames": [
+            {
+              "id": "123027ed-8b75-4ff1-9b91-78b4525cdb29",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "e1cec3ca-cece-4b79-9c9c-71bbf58bb47d",
+          "frames": [
+            {
+              "id": "496953ec-1c45-4231-b5c6-a4f0ca89bddc",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "3ebb8774-363c-4a0e-8742-11edb90f20cf",
+          "frames": [
+            {
+              "id": "be0bb258-0a90-451e-82c7-628420b8f2c1",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "9d521bd0-64ae-46dd-9a5f-a680b408a50a",
+          "frames": [
+            {
+              "id": "782d37f7-d06d-4714-84e5-396f43ac4803",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "97c041f8-2f21-48ac-adc5-ca8e056ac5a2",
+          "frames": [
+            {
+              "id": "82679483-6ed7-466d-8954-7f96b98b35cf",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "8b91fdda-8e4f-42dd-8a50-bc7a00bed695",
+          "frames": [
+            {
+              "id": "fa0d9e93-21ac-4163-bcaa-aa4b876ca2f0",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "GV_background calm clam.png",
+  "width": 160,
+  "height": 144,
+  "checksum": "8c202f536654f43d3ab101910d57ddf5d753f3d9"
+}

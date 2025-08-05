@@ -1,0 +1,127 @@
+{
+  "_resourceType": "sprite",
+  "id": "23981a90-af41-4019-b6f3-42e88084b0fd",
+  "name": "hidden_stairs",
+  "symbol": "sprite_hidden_stairs",
+  "states": [
+    {
+      "id": "cce48ca1-2078-465a-ae8e-431d9aaaa14d",
+      "name": "",
+      "animationType": "fixed",
+      "flipLeft": false,
+      "animations": [
+        {
+          "id": "3b804399-b78f-42da-8a09-6e66600eb35e",
+          "frames": [
+            {
+              "id": "53f624f7-17e3-4321-80f4-02e6170cc612",
+              "tiles": [
+                {
+                  "id": "d373e14b-12b6-42dd-a0d1-270d73b2ac52",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 0,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "0a80a97a-2e29-4c19-aecd-fcb958c24ec9",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 8,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "8f1babbb-e2a2-4da9-84da-7764c8e2d232",
+          "frames": [
+            {
+              "id": "4ebac31e-1f01-478d-b173-334853e9b487",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "421777ae-66a0-4fd8-8a83-bd72b13c4a3a",
+          "frames": [
+            {
+              "id": "e448c028-72a5-4922-9a4e-11cac6c7db98",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "582a530c-afce-400f-90ec-ab4b774fd090",
+          "frames": [
+            {
+              "id": "9f363a77-8be4-43ac-9d30-a79f7c60a3f5",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "70f7f2bc-1a49-4139-8f7d-b19f978983e0",
+          "frames": [
+            {
+              "id": "fd48404f-010f-4dc8-8d25-0aa1957c847d",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "4d1a36fa-c54d-40dc-aae0-b622e516f191",
+          "frames": [
+            {
+              "id": "61851c20-67b2-4862-bd90-318f05664164",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "7e1233ca-a8f4-4bfb-9791-0b49482a5cd1",
+          "frames": [
+            {
+              "id": "02b7be6c-9344-4948-a1dd-59eedb4fc61f",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "4389cd3a-8ad4-4557-b156-09692296b3ca",
+          "frames": [
+            {
+              "id": "7d6b3454-981c-4678-9782-74fc4344bff7",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 1,
+  "canvasWidth": 16,
+  "canvasHeight": 16,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "hidden_stairs.png",
+  "width": 16,
+  "height": 16,
+  "checksum": "958c815a9dff5938722bb9a6d012a10249134190"
+}

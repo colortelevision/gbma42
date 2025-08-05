@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "d619ff9e-24bb-4aef-9ff4-07f706018e12",
+  "name": "25tagz/balding_guy",
+  "symbol": "sprite_25tagz_balding_guy",
+  "states": [
+    {
+      "id": "89f6bf7f-30db-4ae5-91de-acf11d299dd2",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "3ff38ba0-e601-4b11-99fc-60aa353a692e",
+          "frames": [
+            {
+              "id": "9ee7b172-891d-4c41-8643-51c4728646f2",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "f1ee6f6a-37d2-4567-bb56-d1454032e18a",
+          "frames": [
+            {
+              "id": "3dbc0d1e-43aa-42f8-96bc-6ad228e0f7c0",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "4c73656f-7887-4604-b312-27bbf1cae66d",
+          "frames": [
+            {
+              "id": "3c2e946e-1500-4012-bb28-b9e7356897af",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "aeda7bea-07f6-4925-a5fb-0c0474e83d05",
+          "frames": [
+            {
+              "id": "2893abb8-e55f-4471-81de-57ba65f6a9d6",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "6fcfe18a-55e4-43c8-85df-108a3dfde4e5",
+          "frames": [
+            {
+              "id": "b2e62f35-77b2-4d35-a664-4ebed2dec70b",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "fd8155c2-7e11-4d09-af86-f6a63efaeabd",
+          "frames": [
+            {
+              "id": "f8dbf6f2-a4ee-4c85-a4d2-a8b0bc264fbe",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "101215a8-5e60-43d6-8880-9a37bf7fd82e",
+          "frames": [
+            {
+              "id": "e2284801-d7c3-4623-b497-ffa1c5c52e9b",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "9ede2730-d8b6-4471-8458-3a183f37dbb0",
+          "frames": [
+            {
+              "id": "535e8800-d55d-4f79-bb2f-764c67d99e7b",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "25tagz/balding_guy.png",
+  "width": 16,
+  "height": 48,
+  "checksum": "469b453c903d115ed9126da80e9092a2df4e512c"
+}

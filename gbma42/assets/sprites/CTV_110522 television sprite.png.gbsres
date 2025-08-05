@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "4e0c2c28-81a5-46c9-b790-d29920d3e231",
+  "name": "CTV_110522 television sprite",
+  "symbol": "sprite_ctv_110522_televisio",
+  "states": [
+    {
+      "id": "7c89f817-fe04-4c47-badd-9262fb3cd453",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "105cca58-6056-4943-8de6-6f0b4cc3d985",
+          "frames": [
+            {
+              "id": "2a3e4f81-ded8-4cf2-b864-216d6bdec997",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "679dc493-5221-498a-93b7-d51d8867004a",
+          "frames": [
+            {
+              "id": "4f6d659b-5603-42bc-80b5-ae52c1e54407",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "b51c9498-f535-49f9-af4a-535509fdb8ec",
+          "frames": [
+            {
+              "id": "353d2c2f-67fc-4aaa-acce-ed4a9033bab1",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "679e977e-319f-4bd9-bea7-1cdd24797c57",
+          "frames": [
+            {
+              "id": "d46cae2c-c3f2-4834-bd12-6e9227c1c18c",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "d794bfbb-72c5-484d-8654-d60978dfaef3",
+          "frames": [
+            {
+              "id": "e0e86087-c66a-42ea-81c1-3a24573e7f2f",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "a97bef48-e7e1-4d9d-bd76-3fdb00759987",
+          "frames": [
+            {
+              "id": "a9baf985-4c9b-45fe-be5e-8a8b1d64bb49",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "2b0777fe-09c7-48ec-aba4-7bf536470337",
+          "frames": [
+            {
+              "id": "e2d85af8-6f7a-4e0c-834f-75eb649ac573",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "216abf09-a373-4be8-b2db-b3b0c04e8c0c",
+          "frames": [
+            {
+              "id": "08b165e0-1cc0-40dd-b549-a6681613e9d9",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "CTV_110522 television sprite.png",
+  "width": 64,
+  "height": 64,
+  "checksum": "80620a43cb3515825996d622e5afb1091a7febfc"
+}

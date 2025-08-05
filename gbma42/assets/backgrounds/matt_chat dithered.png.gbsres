@@ -1,0 +1,12 @@
+{
+  "_resourceType": "background",
+  "id": "1adba5d0-4fcb-4d41-9ef4-307948f8daa4",
+  "name": "matt_chat dithered",
+  "symbol": "bg_matt_chat_dithered",
+  "tileColors": "",
+  "filename": "matt_chat dithered.png",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144
+}

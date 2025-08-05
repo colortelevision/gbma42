@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "dafca697-3e5d-4e66-a896-e7b6c169f4d8",
+  "name": "CTV_102222 nickey spritesheet",
+  "symbol": "sprite_ctv_102222_nickey_sp",
+  "states": [
+    {
+      "id": "a112ab69-2541-42df-bca8-7075624a35c6",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "9017274f-3740-4a64-8f96-6ce0dd95d2cb",
+          "frames": [
+            {
+              "id": "97bd4f6e-c363-4033-a580-fa964cbe7889",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "9ef7616e-7759-436f-85cf-11de74001274",
+          "frames": [
+            {
+              "id": "17ba0c38-8902-40dd-817d-b5c59bb74420",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "bfa36f3f-74c9-484f-9827-03c2d391adc7",
+          "frames": [
+            {
+              "id": "0a807383-8e32-4773-b3ab-85bef068c57b",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "26e26405-792f-4ef0-ae9e-d5d5fe176b5b",
+          "frames": [
+            {
+              "id": "6d198274-a1d7-4a91-b8f1-dadafc0bde57",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "3eea504e-5bdd-4e5b-991e-1db7d5babbae",
+          "frames": [
+            {
+              "id": "6b5d1abd-3d0a-49e9-853b-ea6669b46b53",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "b8d67ceb-d8bb-4095-b53c-ec1a0b8b2cd2",
+          "frames": [
+            {
+              "id": "ef59dcb1-68dc-47e2-b8bd-84ddf2f7cef5",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "acb31804-f59d-4e65-b26c-78af7611c224",
+          "frames": [
+            {
+              "id": "10bc10a4-4f47-4166-95c9-7cd507244edf",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "f00fb8e5-0ce8-4846-9e8d-7112a71caad8",
+          "frames": [
+            {
+              "id": "af15a523-efbf-40ad-9198-e6148f19ed70",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "CTV_102222 nickey spritesheet.png",
+  "width": 112,
+  "height": 32,
+  "checksum": "e00b5956d91734f4ad473006685569ff26ed02ad"
+}

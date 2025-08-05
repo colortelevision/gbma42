@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "4af9a3aa-8328-4d6b-98a5-4f20a55f1f7c",
+  "name": "firebreather",
+  "symbol": "sprite_firebreather",
+  "states": [
+    {
+      "id": "0a1d793a-d7a9-4a31-a811-3899cc2326ad",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "65c1d1a9-ff3f-44df-a441-975163dea1cc",
+          "frames": [
+            {
+              "id": "683c8aec-79da-4c75-8c09-bbfa3df29d34",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "7d69cb00-e416-4c00-9277-90a689e64c88",
+          "frames": [
+            {
+              "id": "7051453f-9383-43a2-8e2f-ab129292c4d1",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "51ef11e6-d571-4074-a35b-7d28ab35cb49",
+          "frames": [
+            {
+              "id": "e2c02516-36a3-42ae-b99c-8aa3f4133fd3",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "97c8fdae-c536-4e44-aac0-b871650aea94",
+          "frames": [
+            {
+              "id": "436dccb2-ab85-4131-84ac-eaef70bea8e6",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "3a6f0a35-1e48-48cf-b6b9-6ec59653f70d",
+          "frames": [
+            {
+              "id": "102a107d-90e3-437f-98d1-4eaec1b5936b",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "50145372-8096-4079-bccf-a419efc8ccb4",
+          "frames": [
+            {
+              "id": "5454637a-0eaa-4882-9757-5032f33e842d",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "f551af0d-22a5-4254-8b64-e39c9d5b0909",
+          "frames": [
+            {
+              "id": "2d34da3c-b102-4992-8c35-22fed72b8b9d",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "bacc26e8-80f4-4fb8-97eb-74f828686aff",
+          "frames": [
+            {
+              "id": "45f03453-3e6f-466e-8f60-f50819491a21",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "firebreather.png",
+  "width": 16,
+  "height": 96,
+  "checksum": "3e67734c002b23180ecb83616e1c91a834882b86"
+}

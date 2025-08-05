@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "54c74198-b64f-4332-86c9-52374feef830",
+  "name": "25tagz/game_boy",
+  "symbol": "sprite_25tagz_game_boy",
+  "states": [
+    {
+      "id": "5fd3f98a-ed12-423d-9394-858efae4d1fe",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "a50e2fcb-6ee8-4e27-8708-2f750ac59939",
+          "frames": [
+            {
+              "id": "b6f75d80-1d7f-4ecf-afa8-93ac51d37611",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "6205ceae-926d-4215-a447-5c3939357a47",
+          "frames": [
+            {
+              "id": "5dadd58d-969a-42e7-9057-79af7d92bae0",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "db88f60e-37db-4ecc-afef-a53223a8d3ba",
+          "frames": [
+            {
+              "id": "1951b6cf-5af1-4c62-b4fd-6c158c76cce7",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "38a6cd3c-9e0c-4290-b607-1aa6df9cc20a",
+          "frames": [
+            {
+              "id": "3cc7de27-226e-46fe-b025-c031ef213bc7",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "bbd014b7-ca65-452d-af9a-afc0540d2eb4",
+          "frames": [
+            {
+              "id": "c856e211-00bb-4763-94d5-fb4c88ab1fbb",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "73645c1f-0ef8-4a71-972a-ba286c376ede",
+          "frames": [
+            {
+              "id": "295850f9-c31c-46e4-89bd-967b84b1b298",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "b2fed5d6-20ac-4aa5-b89f-748a85c6ad80",
+          "frames": [
+            {
+              "id": "5745c1f4-5377-4106-af2c-8ce35703f9e9",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "20bc57b8-f078-4dd5-9893-8ebf79e5a142",
+          "frames": [
+            {
+              "id": "3a7153af-0673-494b-9572-40f92c3347fb",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "25tagz/game_boy.png",
+  "width": 48,
+  "height": 64,
+  "checksum": "1adbddeb24b5b8663d1e955fffcae45c2ef41441"
+}

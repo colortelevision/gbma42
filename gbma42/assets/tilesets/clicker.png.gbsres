@@ -1,0 +1,11 @@
+{
+  "_resourceType": "tileset",
+  "id": "4b51ba84-46dd-44c6-950d-e6874699628a",
+  "name": "clicker",
+  "symbol": "tileset_clicker",
+  "width": 14,
+  "height": 2,
+  "imageWidth": 112,
+  "imageHeight": 16,
+  "filename": "clicker.png"
+}

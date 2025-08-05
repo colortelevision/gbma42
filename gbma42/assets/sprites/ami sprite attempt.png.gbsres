@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "43a3eb27-c744-463d-a110-b33014825c87",
+  "name": "ami sprite attempt",
+  "symbol": "sprite_ami_sprite_attempt",
+  "states": [
+    {
+      "id": "1369e0a1-309b-44f7-bfac-1bce90362f8f",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "f240d55d-e345-484d-8fe3-7bb8a4742a37",
+          "frames": [
+            {
+              "id": "2638719f-62cd-4cd5-9343-4d92a7a02642",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "4d27e1b2-5d8e-44e5-9399-aad4831e09de",
+          "frames": [
+            {
+              "id": "05acf716-4ac0-487d-9033-c4c4352c4189",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "9052072e-1ce8-418e-8346-3b49cc82ad84",
+          "frames": [
+            {
+              "id": "720f9980-ce38-4932-8115-0b8736097164",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "aa433991-41b2-4472-a5a1-5c23ccf26637",
+          "frames": [
+            {
+              "id": "c5110515-0a11-4dcd-b2fe-b106c9d14528",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "d76451f7-e45c-4aa5-af01-37228dad21dc",
+          "frames": [
+            {
+              "id": "3fdf0c96-0fae-45a8-864e-ad978eaeaaaf",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "9bb52e45-8e4b-462a-9ead-9277314c7440",
+          "frames": [
+            {
+              "id": "5aaf9c07-631a-46cd-b67d-3f2c6e65fb58",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "16e443ee-35a4-433a-aa1b-71acc965c85e",
+          "frames": [
+            {
+              "id": "385017d5-845a-4974-bcf7-4243e7a3e299",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "6ff07985-a9a8-46be-bfd8-3b21cc83e598",
+          "frames": [
+            {
+              "id": "fd724db3-13ff-4a9f-a55c-311d7b9f3a80",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "ami sprite attempt.png",
+  "width": 24,
+  "height": 40,
+  "checksum": "339417916cb9275c563bbcb6d3f27dfeba9b62fe"
+}

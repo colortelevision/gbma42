@@ -1,0 +1,127 @@
+{
+  "_resourceType": "sprite",
+  "id": "2eb117b1-e03f-45e0-8cc4-5627e2a2c5f7",
+  "name": "25tagz/poke_ball",
+  "symbol": "sprite_25tagz_poke_ball",
+  "states": [
+    {
+      "id": "3b2d9b36-ceff-4e85-af66-2841f6e28073",
+      "name": "",
+      "animationType": "fixed",
+      "flipLeft": false,
+      "animations": [
+        {
+          "id": "8a461379-2a3a-4711-b094-c533ef527827",
+          "frames": [
+            {
+              "id": "eb90a039-c575-4487-95aa-fdbca7a648f8",
+              "tiles": [
+                {
+                  "id": "dc237e48-b486-4c14-a6f4-dc84e6c0fcec",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 0,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "b9ea6c5f-412b-4398-b89b-2e2341e7a7c9",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 8,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "202046fa-180f-4243-900d-bf965c402893",
+          "frames": [
+            {
+              "id": "5dcc4ead-821e-4ee1-9960-73168a39eda7",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "ded9f599-3cc1-46f5-88c5-002f90c2f97c",
+          "frames": [
+            {
+              "id": "19036f91-e1dd-45d9-ac3f-56c0f4c880aa",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "049470ed-df0a-4807-b74a-de41038ca7cb",
+          "frames": [
+            {
+              "id": "790dd767-7851-47b1-a835-8f1d85062e5e",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "238ee431-e8a7-4e7b-8af8-677a2e951b5d",
+          "frames": [
+            {
+              "id": "1c500dd3-3d68-444f-a732-a85522302d5f",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "5205d083-729f-49ce-a116-27aa14434f90",
+          "frames": [
+            {
+              "id": "e6537d30-4a46-4c64-bcca-a0605db50fa1",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "3e8c6b70-1ce0-4095-81dd-798febdee5bb",
+          "frames": [
+            {
+              "id": "0b4556c7-acc1-4b5a-aaf0-d1520fc1f89f",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "f040de21-59cd-498f-bc7e-9601d30eedae",
+          "frames": [
+            {
+              "id": "c237d657-a7fc-45c1-9784-b73cbabf7f03",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 1,
+  "canvasWidth": 16,
+  "canvasHeight": 16,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "25tagz/poke_ball.png",
+  "width": 16,
+  "height": 16,
+  "checksum": "5ccf82efdc9d2a868d6eafe11c7cb2d3b1e61d33"
+}

@@ -1,0 +1,12 @@
+{
+  "_resourceType": "background",
+  "id": "6ac76896-e499-4d07-ba6f-29072b02749f",
+  "name": "outside",
+  "symbol": "bg_outside",
+  "tileColors": "",
+  "filename": "outside.png",
+  "width": 32,
+  "height": 32,
+  "imageWidth": 256,
+  "imageHeight": 256
+}

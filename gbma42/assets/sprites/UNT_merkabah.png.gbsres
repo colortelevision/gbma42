@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "4d106cb5-626e-4995-bf26-4295bd39f9b9",
+  "name": "UNT_merkabah",
+  "symbol": "sprite_unt_merkabah",
+  "states": [
+    {
+      "id": "80b25453-e290-4e60-bec3-47099f2336c4",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "652075f6-1157-4c46-8abb-adc25f8ee433",
+          "frames": [
+            {
+              "id": "2b590b20-950f-497f-a348-4ab91d89e455",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "fcb52b48-f7cf-4559-9721-dc5a7346b3e8",
+          "frames": [
+            {
+              "id": "3c2d6109-c4ee-4646-9ec5-4d3fc40baf6d",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "dd37200d-1012-413f-a296-0c42ee4b2352",
+          "frames": [
+            {
+              "id": "287dc517-417e-4a39-b130-7d81733e5b29",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "ac932bf5-7efe-4869-90ad-76716e2bc575",
+          "frames": [
+            {
+              "id": "34be5392-2a8d-4f13-9429-a01c44ff57c3",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "ea66e0bd-3bbf-4455-9017-08e1ca8c929b",
+          "frames": [
+            {
+              "id": "73269603-5e43-4189-ae57-a475e6f9eb24",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "9696f254-9745-4a12-ab94-7709057741e0",
+          "frames": [
+            {
+              "id": "0e646a65-9a6a-4dc7-b6b9-f7e79eee179c",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "6161b5ac-eeb3-4d9c-9c79-4b49772613c1",
+          "frames": [
+            {
+              "id": "98174fd1-a4b8-4971-bb99-92f138f51c4e",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "a20569cd-c99a-4a09-977b-11c36a4958f6",
+          "frames": [
+            {
+              "id": "7d4ee566-c5e8-4359-8028-68a0ecffc815",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "UNT_merkabah.png",
+  "width": 192,
+  "height": 192,
+  "checksum": "6687fc84f40677351260ecf9da8e01e40ef8c7cf"
+}

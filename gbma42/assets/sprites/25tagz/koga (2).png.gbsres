@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "987239b1-798e-41e4-af1f-0e86890f728b",
+  "name": "25tagz/koga (2)",
+  "symbol": "sprite_25tagz_koga_2_",
+  "states": [
+    {
+      "id": "e3e68a9e-28c8-4d29-89af-2941f799f6d6",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "1841864b-35c6-4a6c-b876-5aae328b076c",
+          "frames": [
+            {
+              "id": "d014798b-7b7d-4503-8f98-6c3d8eb44122",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "3bd766f4-315a-42c4-bba4-99df3f957e14",
+          "frames": [
+            {
+              "id": "3e1af436-fec6-4c88-978a-c95f94303c3c",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "998c07b7-0892-4ec1-a195-2fb0c99b8efc",
+          "frames": [
+            {
+              "id": "e6cf92c4-f2c7-4556-90ce-16744b6475cb",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "b70cfef0-8370-446f-9bc5-77a4a7dd3a60",
+          "frames": [
+            {
+              "id": "d140c905-bbd5-4821-affe-9ea41324b1de",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "d2678227-be9d-426a-bd43-4b93897b20cc",
+          "frames": [
+            {
+              "id": "160c3bbb-c234-4505-8384-2b849db8481e",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "874c0802-0804-4981-94f5-5cb5d7e594e0",
+          "frames": [
+            {
+              "id": "15c4f7a7-ee71-4038-9355-517e0aebb0d7",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "9032b650-36ff-40df-b06d-28b9218a4571",
+          "frames": [
+            {
+              "id": "6c8381f7-d084-4d1d-99ed-0149bdc98ae8",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "9c16fab4-faa4-47ff-bd77-4ccbb235eb39",
+          "frames": [
+            {
+              "id": "29b99b41-8371-476b-b15a-779d4a2ec385",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "25tagz/koga (2).png",
+  "width": 56,
+  "height": 56,
+  "checksum": "a7d3ecb0a9e58ec455a24c5a130554d21d8547b7"
+}

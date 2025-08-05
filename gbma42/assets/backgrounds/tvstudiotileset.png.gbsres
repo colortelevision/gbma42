@@ -1,0 +1,12 @@
+{
+  "_resourceType": "background",
+  "id": "050ff560-c8bd-42d4-a878-1493b1669a14",
+  "name": "tvstudiotileset",
+  "symbol": "bg_tvstudiotileset",
+  "tileColors": "",
+  "filename": "tvstudiotileset.png",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144
+}

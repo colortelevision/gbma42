@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "29dd4780-8fc7-4f32-bfe8-b1d6a3ef32dd",
+  "name": "25tagz/1/GREENBACK",
+  "symbol": "sprite_25tagz_1_greenback",
+  "states": [
+    {
+      "id": "65bb0a94-a300-4189-90f4-04fc467ec76d",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "48c129ef-5a56-4a61-8cf8-b3a1161cc719",
+          "frames": [
+            {
+              "id": "3ef01530-9686-45e3-86e1-7a27feee0a3a",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "a7ba111f-6b01-4b74-af30-c57ff01d3875",
+          "frames": [
+            {
+              "id": "e81a5495-3a2b-44fc-a72e-65c989563010",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "2e767892-967a-4eeb-af9b-a3951e84d603",
+          "frames": [
+            {
+              "id": "e96a05f1-0dff-4d32-aa46-b1e555e8c7f2",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "52215ac5-0bc6-49d7-b59f-c87895c66fb7",
+          "frames": [
+            {
+              "id": "597c4e72-b959-4490-9d0c-e083bafd5f80",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "1d881b2e-e891-47a8-9fb4-07bb344a7b37",
+          "frames": [
+            {
+              "id": "c925a112-4096-4731-ac1f-7a0e7d1e7f71",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "77e79433-c28b-4461-93aa-74d445e3a71e",
+          "frames": [
+            {
+              "id": "042164a9-487a-4272-bee6-825e42106048",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "d387e420-01cf-4167-b44f-5a3976de0cee",
+          "frames": [
+            {
+              "id": "48f0d951-9d3b-47b3-ba27-a652c3a2f4a4",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "29eb363d-1d8e-4d92-9a0d-c660f7d7d348",
+          "frames": [
+            {
+              "id": "97dec76a-fa2f-446e-9b02-6e6f0a215a14",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "25tagz/1/GREENBACK.png",
+  "width": 24,
+  "height": 8,
+  "checksum": "fcd30babc5ca9be0468dc96105284b4b2f961418"
+}

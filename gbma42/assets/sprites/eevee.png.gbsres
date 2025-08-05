@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "8d9a1eb0-613b-430f-832f-23788dfe5ebd",
+  "name": "eevee",
+  "symbol": "sprite_eevee",
+  "states": [
+    {
+      "id": "1a1b116c-7bdb-476e-9216-dc8fd485a087",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "92ebd288-c924-455e-9cd0-4e9c43c465f1",
+          "frames": [
+            {
+              "id": "6dd7f4b5-2ad7-4071-9566-e59d5a23be94",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "297b885f-a1d1-4b3a-b3eb-a3b125120ac8",
+          "frames": [
+            {
+              "id": "ae6ecc78-d2b9-453f-9c57-b2058bb9e6a3",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "42792da7-8be3-4056-8e4c-9d2904c416aa",
+          "frames": [
+            {
+              "id": "7d9d6a46-0772-4f1e-a1e5-1f10da2e472a",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "d726c533-d311-4797-b0f2-5117a9baa004",
+          "frames": [
+            {
+              "id": "3d264d36-6be3-45e6-9ed3-0c09e070a202",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "9a1748fb-67ec-492c-ab4d-1b7d9a45f476",
+          "frames": [
+            {
+              "id": "2a0ffd16-b625-4ee5-9b80-2c964c0f7744",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "c0346e47-08c2-4476-a9e0-9a28978ade43",
+          "frames": [
+            {
+              "id": "c5525988-2dd6-4b30-8755-6c1c718fb318",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "00aa4fc8-7161-49d7-972c-193ac20e1cf6",
+          "frames": [
+            {
+              "id": "4e77e4be-c036-46f5-9988-9184092ba866",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "a146de6f-2aa1-40ed-9764-7188db83d49e",
+          "frames": [
+            {
+              "id": "471290a8-45c3-402a-8112-de1fd2af6557",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "eevee.png",
+  "width": 16,
+  "height": 96,
+  "checksum": "07b6cd89ecaa70ad30e12324376f52c3ea082cd5"
+}

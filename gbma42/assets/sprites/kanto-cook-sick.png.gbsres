@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "0830d703-39e2-4a62-b186-5aff926b8142",
+  "name": "kanto-cook-sick",
+  "symbol": "sprite_kanto_cook_sick",
+  "states": [
+    {
+      "id": "1d76cf1c-a956-45ef-a695-23e317b5d566",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "6f91790c-8d2f-4840-b461-733913053c5b",
+          "frames": [
+            {
+              "id": "2067ab5a-a5cd-4ee9-b927-9a053586aa51",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "69d15b86-bb66-4341-952f-8595e5a4d0b2",
+          "frames": [
+            {
+              "id": "507d8ab3-fa1e-41f5-9c02-eb408ba5daea",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "0feb8084-9099-468b-8dee-50ce7d6ffad5",
+          "frames": [
+            {
+              "id": "b7c920f3-8592-4ab7-87ae-2e6ebf226f81",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "6c31675a-7691-430c-9fc7-2f1edad35184",
+          "frames": [
+            {
+              "id": "722ca7a6-30b8-4620-ad15-385d48a80587",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "b79793b9-0e69-4d02-9fe2-a31dc1e1a8ab",
+          "frames": [
+            {
+              "id": "176afc0b-a08f-4d24-bf78-5c127708e7cc",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "cb551942-f161-4d4c-97f1-850814abdc15",
+          "frames": [
+            {
+              "id": "6afadb57-0467-48ef-a375-47c1ac6c7a70",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "27b05919-e515-4a81-b0c0-fcc5a40849be",
+          "frames": [
+            {
+              "id": "3e580a71-ae05-4093-83bb-6e39179aec80",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "40f8ecd0-6c21-49ef-81b5-d4d0b230d212",
+          "frames": [
+            {
+              "id": "e6c88eed-8334-4849-a73b-26318cbc184d",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "kanto-cook-sick.png",
+  "width": 16,
+  "height": 96,
+  "checksum": "239b770f51c39a8b70d89533946c4a7ecef3790d"
+}

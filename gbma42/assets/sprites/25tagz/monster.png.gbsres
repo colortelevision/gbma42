@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "c405f07a-8901-41f0-9327-6d826b9d9c38",
+  "name": "25tagz/monster",
+  "symbol": "sprite_25tagz_monster",
+  "states": [
+    {
+      "id": "7536abf7-a364-4df3-a8da-f3182eb10093",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "628c4b38-a78f-4d09-90e5-93767020c414",
+          "frames": [
+            {
+              "id": "2874a706-5288-4134-baa3-1582c2897e6d",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "62d90980-b9b9-4680-80ca-474bcfa07702",
+          "frames": [
+            {
+              "id": "b42ba612-f25a-4e00-b88a-3d93121a8973",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "4dd22229-afc2-4071-b8b7-42de8798f670",
+          "frames": [
+            {
+              "id": "fa2b6e67-3d15-4fe8-89da-2bf6f7bea6d9",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "43373f72-d604-4a06-9d44-5027c85cca0a",
+          "frames": [
+            {
+              "id": "b3bd4602-a7b7-4493-9dcf-b6038cb0dc3a",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "ca04609f-835f-4f85-9fd4-08b9d55c5da8",
+          "frames": [
+            {
+              "id": "e78daa5c-d652-40e2-8b26-2feac1b0ac1d",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "dfd12fa7-0187-49c9-91c8-2bf48992a527",
+          "frames": [
+            {
+              "id": "c6a02da5-ee41-4a0d-81bf-5fe2b49d0fa9",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "c9499d43-3f9a-46b6-83c9-3a4ed128d1bb",
+          "frames": [
+            {
+              "id": "37cacdaf-1eff-48cb-a503-41f02cfd4828",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "4b099860-0936-421d-8c36-49d7d5b385ce",
+          "frames": [
+            {
+              "id": "d9ca9971-bbc0-483f-9993-7bf0873c31f4",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "25tagz/monster.png",
+  "width": 16,
+  "height": 96,
+  "checksum": "faa50ac3e823d02d694a2a096b1e0497e29ba0ef"
+}

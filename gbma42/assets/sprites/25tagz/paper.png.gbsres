@@ -1,0 +1,127 @@
+{
+  "_resourceType": "sprite",
+  "id": "1d98073d-053a-423b-b982-883800e77ee5",
+  "name": "25tagz/paper",
+  "symbol": "sprite_25tagz_paper",
+  "states": [
+    {
+      "id": "d293ab86-60a8-425e-b509-a72efecc3dc5",
+      "name": "",
+      "animationType": "fixed",
+      "flipLeft": false,
+      "animations": [
+        {
+          "id": "369bee3b-51bc-40fa-8a1b-037494e8c74b",
+          "frames": [
+            {
+              "id": "04b22df9-1b65-417d-8f28-b2d8e95ad15d",
+              "tiles": [
+                {
+                  "id": "a044f663-e573-4abe-b538-2617bdd5bc75",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 0,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "1bf8573c-80e9-4abf-87cb-d062cf5ac399",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 8,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "14c4fd34-361f-46a9-9bed-1bd30602b9d5",
+          "frames": [
+            {
+              "id": "d7392b91-ef70-49c2-8369-14b5a4e919d1",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "98983118-33c8-417d-9d72-653e4d9b8c34",
+          "frames": [
+            {
+              "id": "c6c27348-3c45-47b7-b2d6-512e9788ec58",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "9aea04db-e0a1-468f-a8f0-042a79b7004b",
+          "frames": [
+            {
+              "id": "61badd0f-1935-4fb9-8cd4-b807c05a779f",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "f294b48d-c113-4022-9f88-24d37c303263",
+          "frames": [
+            {
+              "id": "36715e92-d834-42d5-abb1-8516f75c33de",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "29e8a8bb-e8e5-4c4b-a5df-32694eaec697",
+          "frames": [
+            {
+              "id": "c5079469-3130-4022-8ddd-04c5792ec69b",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "2e4c708c-8acd-47cc-9be5-02b051c054dc",
+          "frames": [
+            {
+              "id": "49e35117-f88c-441f-874e-7accdbfb6d9b",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "8700f9a3-dac7-4bf0-af88-8b761755721d",
+          "frames": [
+            {
+              "id": "91ce513f-8443-46a9-9901-90e1eeb918b2",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 2,
+  "canvasWidth": 16,
+  "canvasHeight": 16,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "25tagz/paper.png",
+  "width": 16,
+  "height": 16,
+  "checksum": "e94af6ea271b81105ba28566f8f1118e4ff197c0"
+}

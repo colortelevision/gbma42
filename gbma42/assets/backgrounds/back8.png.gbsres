@@ -1,0 +1,12 @@
+{
+  "_resourceType": "background",
+  "id": "a3e8da71-7d0d-473e-a1c2-f888d1da6969",
+  "name": "back8",
+  "symbol": "bg_back8",
+  "tileColors": "",
+  "filename": "back8.png",
+  "width": 80,
+  "height": 18,
+  "imageWidth": 640,
+  "imageHeight": 144
+}

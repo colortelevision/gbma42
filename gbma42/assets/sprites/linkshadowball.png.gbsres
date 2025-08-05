@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "3fa0c578-603a-4c43-a989-1c9423ea9deb",
+  "name": "linkshadowball",
+  "symbol": "sprite_linkshadowball",
+  "states": [
+    {
+      "id": "40b4f846-c280-4a27-800e-fac30726067f",
+      "name": "",
+      "animationType": "fixed",
+      "flipLeft": false,
+      "animations": [
+        {
+          "id": "6d7c9ec7-4b9a-42ad-88bd-bc8b459cc523",
+          "frames": [
+            {
+              "id": "6a50a0d6-38d2-4fa2-86b2-a10473b276c9",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "1b6f4a8c-df04-49ab-b217-41209cd56a5f",
+          "frames": [
+            {
+              "id": "1cb57f34-6987-46ce-815e-046056ebdf7f",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "a5662072-8432-49fc-b4e3-888bf3a6f0a6",
+          "frames": [
+            {
+              "id": "472b9548-9fa7-4653-9bcf-c84952821ef3",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "29b5f00f-d4d2-4997-bd30-0c556e769738",
+          "frames": [
+            {
+              "id": "a671937f-7221-4554-a536-17d68e6bba0c",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "44f89f2a-b561-4d9b-b8d3-eb15ec29be6b",
+          "frames": [
+            {
+              "id": "f03e7110-c8d1-48a5-a8e9-5579fef12b1d",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "99593526-aada-4261-928e-a37964f0fc1b",
+          "frames": [
+            {
+              "id": "ad58184c-0a70-4da9-bb24-f036c50fa5f2",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "ffca024a-8924-4435-8817-ed0587a26e3c",
+          "frames": [
+            {
+              "id": "cf52df1c-e76d-44ed-985a-f56c3acf4acc",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "26789635-294c-44b3-92e4-b819ac766776",
+          "frames": [
+            {
+              "id": "a34f9399-71d5-4866-9c21-d18b7fb19739",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 16,
+  "canvasHeight": 16,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "linkshadowball.png",
+  "width": 8,
+  "height": 16,
+  "checksum": "dea21ccdcf38d6e1da1c2d257e0eb355f96233a4"
+}

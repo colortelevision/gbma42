@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "39fbdcd6-7852-4042-997c-871fd9bb8f0c",
+  "name": "rpgchick",
+  "symbol": "sprite_rpgchick",
+  "states": [
+    {
+      "id": "6e746666-f8fb-45b6-96b3-39e23b9572ed",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "e613ce75-dc80-4643-b3e7-54b71146170b",
+          "frames": [
+            {
+              "id": "701c9878-d0c9-4781-a178-4b49e381b204",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "dfa167e9-fc38-43da-a855-ba38c32a49f3",
+          "frames": [
+            {
+              "id": "b263d7fc-d626-480a-b7a0-ef2fb9a45d6c",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "1e2a824b-3245-4e04-9288-2a506ecc8be5",
+          "frames": [
+            {
+              "id": "1d4d04bb-f9b5-48dc-b802-aba600b7e15e",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "93b142d3-ca74-4d94-9916-f0168d3a2e20",
+          "frames": [
+            {
+              "id": "53457eab-1d97-4271-834d-cb66c599572e",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "bb2f3829-0f60-473c-a4f3-fb0861b4d447",
+          "frames": [
+            {
+              "id": "a637f78c-ec78-4aba-8e88-4bf8f90db08e",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "30978760-04c9-4ea3-a274-7897f6d2a9b9",
+          "frames": [
+            {
+              "id": "b88604ed-1446-4a63-bf6f-5b3e8e81d504",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "83b62f7d-614f-43e7-b591-d41939c20baf",
+          "frames": [
+            {
+              "id": "2e03f990-d325-43e0-86b9-994ba831db33",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "0766eb11-24ad-4675-9e1b-389efb25e576",
+          "frames": [
+            {
+              "id": "db38e7da-cda1-4ca5-a98a-084c6e964558",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "rpgchick.png",
+  "width": 32,
+  "height": 48,
+  "checksum": "f9284cbd9140131bd0a45cbf4071e62c36218690"
+}

@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "65171364-19e0-434a-ab4b-a57dbadb3854",
+  "name": "captain#3",
+  "symbol": "sprite_captain_3",
+  "states": [
+    {
+      "id": "f16525db-2909-448f-9afd-4a92eb97e4f8",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "91ff27e2-3804-47a1-9ed1-4ae559620a6b",
+          "frames": [
+            {
+              "id": "6f1fdf41-9a68-4347-8a8d-9ddd53f4fcea",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "5e25c995-fab6-45f3-981e-057e1ccbdd03",
+          "frames": [
+            {
+              "id": "89c1cf47-7cf5-4af3-83f0-83676157843d",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "6deecb5d-ab8c-442e-9f7b-002da792577a",
+          "frames": [
+            {
+              "id": "0603251b-fff7-47c2-bddb-7a4a6116961f",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "347e020c-a148-4de6-8386-6297660c216e",
+          "frames": [
+            {
+              "id": "d6f769e8-916a-4311-aa37-92fa56f6c873",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "b4d9e25b-8e0a-4751-b24e-acf8187a1a92",
+          "frames": [
+            {
+              "id": "cf739452-8b63-4330-9039-8288d0e0527b",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "3f0ef01b-960f-4a67-a96a-c4b2ea7cb79f",
+          "frames": [
+            {
+              "id": "d2a73654-da67-4d6e-870d-cfc85db4549b",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "e7860df0-ce34-49a6-840f-d72f39a3f2d4",
+          "frames": [
+            {
+              "id": "d582492b-c990-48b7-a419-aa70a8e5b023",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "348b367a-1685-4397-9585-af523a681248",
+          "frames": [
+            {
+              "id": "6de0f8a0-351e-4df8-9266-74c7adb7582a",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "captain#3.png",
+  "width": 16,
+  "height": 48,
+  "checksum": "563f6dc7badea8de23f80263d837be898dd57903"
+}

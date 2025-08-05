@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "c60438d6-326c-4d12-95fd-2d0b9a795b1c",
+  "name": "250114-gb-ami-talking-",
+  "symbol": "sprite_250114_gb_ami_talkin",
+  "states": [
+    {
+      "id": "3754b684-a0b7-4a92-ad3a-a693336825a4",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "0791db9d-ed91-4183-9521-1c322b7b3a38",
+          "frames": [
+            {
+              "id": "502ffb8b-bb71-4b2c-a715-4d80d72769c3",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "44ea5970-3085-4c08-aff1-43e9db6caa64",
+          "frames": [
+            {
+              "id": "843af9ef-e023-4879-a42c-ef57bdf6e891",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "fb348945-bb3f-4a76-980c-c26a4974f7d2",
+          "frames": [
+            {
+              "id": "1bac437a-adfe-49ba-903c-f03616297811",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "b34250e4-fd92-4289-8321-23ceb7606e9a",
+          "frames": [
+            {
+              "id": "a5a43cfd-332e-4eac-a20c-b1c47b147f52",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "930cc1a8-e5bf-4d13-9d67-8ea168aa7a97",
+          "frames": [
+            {
+              "id": "a6bdd3f4-149d-43da-bbb8-c2069c25c6ca",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "ec884ad5-17a5-4bf6-80bf-ce8296ae67b8",
+          "frames": [
+            {
+              "id": "b0dfce50-11c7-41e6-a37e-e18632eb5488",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "c8a51fc9-4b44-48c5-8547-970ee0a5896b",
+          "frames": [
+            {
+              "id": "06501308-85c2-4304-9051-2c8e1d8d7368",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "50a9f39c-b5fb-4ec1-8d25-d6818bf537d2",
+          "frames": [
+            {
+              "id": "239ccf69-e3d9-4330-88a1-ac273e4c0829",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "250114-gb-ami-talking-.png",
+  "width": 64,
+  "height": 64,
+  "checksum": "ab160540c96202f4c7717d21c1c8d0c886615c2d"
+}

@@ -1,0 +1,12 @@
+{
+  "_resourceType": "background",
+  "id": "e4d5ac7b-9a33-417b-88da-325f87176657",
+  "name": "cave tileset",
+  "symbol": "bg_cave_tileset",
+  "tileColors": "",
+  "filename": "cave tileset.png",
+  "width": 16,
+  "height": 59,
+  "imageWidth": 128,
+  "imageHeight": 479
+}

@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "e0f47bd8-c2cd-47ab-b28e-5e40a5683dd7",
+  "name": "25tagz/bugcatcher",
+  "symbol": "sprite_25tagz_bugcatcher",
+  "states": [
+    {
+      "id": "b90c45f1-6e0f-44c2-9211-681c823661c6",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "98626e11-3135-4238-9b60-65f01511733e",
+          "frames": [
+            {
+              "id": "8c86dbd9-417d-4b1d-bb3c-6646f0fc284a",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "cb6a9c7e-abec-452e-b0e3-ea8e4550539c",
+          "frames": [
+            {
+              "id": "639d6005-517a-4bb4-9cb4-eade38c7bc22",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "7209911d-f3a4-417d-990b-c5fedc83066d",
+          "frames": [
+            {
+              "id": "94962370-e88c-46c7-aa4c-081bef3ae5b2",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "3e2f5c3c-fa83-49ef-91a8-1c854e87d784",
+          "frames": [
+            {
+              "id": "77a11217-a1fb-487a-8fb2-82edee06caa4",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "749c0ba5-e0e0-402d-b0f0-abecb1fd2b77",
+          "frames": [
+            {
+              "id": "cd8f48a6-a75d-418d-87d1-55a29b000ec0",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "24b20af3-3236-46c1-acd0-16a39e34d632",
+          "frames": [
+            {
+              "id": "88b6c892-300d-4897-8659-b6473adb7465",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "94a799f0-bdb9-4940-a293-fff1f8c7dd10",
+          "frames": [
+            {
+              "id": "f231db22-aab2-47da-8e8e-5b25a3099177",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "717a89c5-f6e7-4302-bf24-bbb63c41ca32",
+          "frames": [
+            {
+              "id": "0f3ba665-a931-43d0-9a65-3871eb19baf2",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "25tagz/bugcatcher.png",
+  "width": 56,
+  "height": 56,
+  "checksum": "c6202b89f2d4336fe2c7ee1820b54231b3db287e"
+}

@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "df41ee16-963d-42f3-aa8e-280826f27f17",
+  "name": "willow#1",
+  "symbol": "sprite_willow_1",
+  "states": [
+    {
+      "id": "be5e5023-3924-4299-a627-766bb0625c10",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "c281d7c3-b3c3-4f5f-982d-61c2dc8ecf89",
+          "frames": [
+            {
+              "id": "19c82edd-f0a7-48ef-adcb-1eb621821750",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "be31bb47-0b53-4fbc-8ece-cac9253c3d21",
+          "frames": [
+            {
+              "id": "2ccc264e-04d7-47b0-9cb3-f4fb354b4f9e",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "08558145-1f8c-456e-91f2-6657582c2f8a",
+          "frames": [
+            {
+              "id": "027fcaf5-785b-490e-8a34-a4d8c78c9f6d",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "29d8655c-4094-4908-8920-1179fba02726",
+          "frames": [
+            {
+              "id": "ed1bff02-a1ef-4d46-b868-d4097149712f",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "acdbeb2a-9ae0-41fb-a6d0-034950585c41",
+          "frames": [
+            {
+              "id": "fb20aba1-52a7-4d56-bfc2-1236fbb27eb6",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "f5225fc5-ac98-456c-9c68-c04572a7671d",
+          "frames": [
+            {
+              "id": "d75b5f10-74f7-4946-9efd-6e05e6972e02",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "38ed40ab-e83b-47a2-a886-1192014cc5d7",
+          "frames": [
+            {
+              "id": "5f564a1d-e146-4eed-920d-a30f2502bd52",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "25aa00bb-b723-42c7-bbb7-de0d932a6f18",
+          "frames": [
+            {
+              "id": "92e17598-a056-413b-be11-beee42274d32",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "willow#1.png",
+  "width": 16,
+  "height": 48,
+  "checksum": "0a60b3aa5d563d5efaeaaafe3a557aad0b013599"
+}

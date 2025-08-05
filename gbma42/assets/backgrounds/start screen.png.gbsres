@@ -1,0 +1,12 @@
+{
+  "_resourceType": "background",
+  "id": "a1c4aa4e-69a8-46c2-a26a-15a0dac1461f",
+  "name": "start screen",
+  "symbol": "bg_start_screen",
+  "tileColors": "",
+  "filename": "start screen.png",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144
+}

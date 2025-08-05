@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "bdaad9fe-8c57-443d-a214-d1f7ed9c5693",
+  "name": "conner rpg",
+  "symbol": "sprite_conner_rpg",
+  "states": [
+    {
+      "id": "141e082c-5994-4110-8408-db4a0b726cb6",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "564df063-e599-4732-91c0-0e2545ef2788",
+          "frames": [
+            {
+              "id": "2e41f534-be68-4849-9cc1-e356729c057f",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "ce4aed12-2a06-4b56-a502-b5d08287d17a",
+          "frames": [
+            {
+              "id": "a3e87a04-2ee0-4144-b817-9b7669ef2d84",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "7bed4051-f465-44af-8751-309398bb1729",
+          "frames": [
+            {
+              "id": "017a4870-d45b-42bd-bb0b-6fccd3923f67",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "7192f4b2-3465-4ed4-9fe4-f6fccc54a4e1",
+          "frames": [
+            {
+              "id": "73523a3e-4d4a-45b0-8d1f-ce66f3a23dbd",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "eb45ffc4-bb0b-49a0-8180-05f23fe6377a",
+          "frames": [
+            {
+              "id": "b501a0c6-c2a7-4694-8849-72aa0aeb5eda",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "a124a7de-8b5c-4675-ac50-07ac2e296a7f",
+          "frames": [
+            {
+              "id": "099ecc4b-ab26-4836-828c-e33e1922eaff",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "62aeaa0c-0ddf-4792-9cbb-4a1867ad55a1",
+          "frames": [
+            {
+              "id": "bb0d22d2-dd0f-4ced-8258-535baac40a21",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "ed746e11-b7d3-4df7-9b67-5b36e009abeb",
+          "frames": [
+            {
+              "id": "5a81f19d-1859-4c8f-a957-795227fa66f7",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "conner rpg.png",
+  "width": 88,
+  "height": 12,
+  "checksum": "4fa4f0ab976a045cedbb374f53b3f56393112f1b"
+}

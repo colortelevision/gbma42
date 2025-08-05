@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "21027c45-5819-4db8-ad0e-9e4b230ce68a",
+  "name": "player_platform-winter",
+  "symbol": "sprite_player_platform_wint",
+  "states": [
+    {
+      "id": "ce8bd2d1-312b-444d-a734-03e3c4bd85b5",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "29f539e3-c576-4ed4-89c6-b71530ad2589",
+          "frames": [
+            {
+              "id": "1894f0f2-965e-4b17-9cf2-da7a0367fdc9",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "66d5b8ea-2aba-47d9-a095-6057e13136e4",
+          "frames": [
+            {
+              "id": "8df0121f-a1fb-4d00-80e2-b4401c10700e",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "079fc60d-a8df-40ee-8f5c-d5574a083b1e",
+          "frames": [
+            {
+              "id": "4b131dfe-6e39-4776-b42f-0fb80109a089",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "8729172a-66dd-40a7-b4a0-e371b873ce40",
+          "frames": [
+            {
+              "id": "5bd3cc8a-d44d-405f-8810-12c14bc95389",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "6d295509-c412-4ce3-92d0-e79ff3122f86",
+          "frames": [
+            {
+              "id": "d71dc6d6-ce74-4386-85e7-4a3cc9a407b4",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "ddf3d977-c7ad-4aae-9f29-ea80eebea327",
+          "frames": [
+            {
+              "id": "a6b50daf-4860-485e-9473-1c625fd6e02e",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "17cff299-771f-44bd-b64b-8f1173be528f",
+          "frames": [
+            {
+              "id": "4fd9365e-30ce-43a4-a09c-89bb0beec78f",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "1b869623-180a-4111-8534-274c985a0055",
+          "frames": [
+            {
+              "id": "3375fdd9-0443-4fab-8e1e-63cc8e601852",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "player_platform-winter.png",
+  "width": 88,
+  "height": 160,
+  "checksum": "27aa9664a568c00468c5d178e076aa2f15d78fb0"
+}

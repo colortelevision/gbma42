@@ -1,0 +1,127 @@
+{
+  "_resourceType": "sprite",
+  "id": "39a8ec16-9c03-4811-9006-4f38589589cf",
+  "name": "25tagz/old_amber",
+  "symbol": "sprite_25tagz_old_amber",
+  "states": [
+    {
+      "id": "8ecf5bb6-ea56-4f4c-872b-c84c1e3f3c27",
+      "name": "",
+      "animationType": "fixed",
+      "flipLeft": false,
+      "animations": [
+        {
+          "id": "0800f8b7-c29a-4fd6-8880-8d09a8a162c2",
+          "frames": [
+            {
+              "id": "3a6716b2-944d-482d-8811-7c4d0eb9f485",
+              "tiles": [
+                {
+                  "id": "9448ed54-bd49-4572-8a18-4344b267daa7",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 0,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "72760a72-d534-431f-b2b9-c9488ac5f0f6",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 8,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "7b52513a-3fd7-41bd-b931-b76b9cf91184",
+          "frames": [
+            {
+              "id": "2757b400-7201-4c0e-b375-15746f59ce4f",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "d39b6e87-0c9b-4910-ad29-0f9419273ace",
+          "frames": [
+            {
+              "id": "8976c2b1-08a8-4dd6-8223-3fb4badd913f",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "dade41a1-9823-434a-b7ba-22dba5060269",
+          "frames": [
+            {
+              "id": "ac01584a-9c53-4873-baa4-13d9d69732a4",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "f1823327-2bb7-4a2d-9f0f-f875cc5656ea",
+          "frames": [
+            {
+              "id": "aca4b7f7-703f-4932-9033-e292ba221075",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "d720c32c-0ae5-47e4-af3e-3f281cfb0692",
+          "frames": [
+            {
+              "id": "06983920-1033-4c38-9087-63360cfe7bc0",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "f2303645-f529-409c-8ded-40d97196a6fb",
+          "frames": [
+            {
+              "id": "32ca21ed-9277-400c-8de3-742ad1501496",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "019a2ead-19a0-4b91-b022-ec6d988f7622",
+          "frames": [
+            {
+              "id": "af25cf5d-b01d-4dbd-ac43-9f0ccdbff2af",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 2,
+  "canvasWidth": 16,
+  "canvasHeight": 16,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "25tagz/old_amber.png",
+  "width": 16,
+  "height": 16,
+  "checksum": "21843f1d6d656fe0f5f1abfe70e3bc5675a764ec"
+}

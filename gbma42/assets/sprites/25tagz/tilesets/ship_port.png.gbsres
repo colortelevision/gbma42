@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "b4a60749-f613-49fe-b938-007320d7339f",
+  "name": "25tagz/tilesets/ship_port",
+  "symbol": "sprite_25tagz_tilesets_ship",
+  "states": [
+    {
+      "id": "31fb48cf-cb73-48c1-baff-d8fd1d9af64f",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "c4ee1f17-fba5-469d-b883-5573a709624c",
+          "frames": [
+            {
+              "id": "495ccd01-56b6-4203-bc88-a8b24726b394",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "2ea71752-3a5e-4426-b6e6-215805ae6e95",
+          "frames": [
+            {
+              "id": "7475b384-717f-4146-990e-ecdd24c38322",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "324a1c4c-c17e-4f05-9cd4-236182e72ec1",
+          "frames": [
+            {
+              "id": "4c60aa1d-c507-487a-b321-53c860d8a758",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "f165dc17-d363-4c5b-9e71-bbd32566ca3e",
+          "frames": [
+            {
+              "id": "db8680b9-7f98-4b1e-9033-1fe67f8b7dee",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "7f4c660e-94b9-4589-91b0-32816328cb86",
+          "frames": [
+            {
+              "id": "03428d7f-4979-46ca-9b33-8ad5d5f5e670",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "09f7b650-7896-421c-8120-b3a0674eaafe",
+          "frames": [
+            {
+              "id": "d4f2d48f-de38-47a4-9808-e43543553173",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "bd4c053f-0458-4df8-95e2-2c27440cf8d1",
+          "frames": [
+            {
+              "id": "0e3eda5b-436e-48d9-8319-0a73572dceac",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "f2624892-d62b-44ed-b36c-877d24fcefa6",
+          "frames": [
+            {
+              "id": "a9244170-6c78-4ed1-8c0f-92b264d69550",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "25tagz/tilesets/ship_port.png",
+  "width": 128,
+  "height": 48,
+  "checksum": "0a79bec3db9529ab72fac23bd7db88efbdea11a8"
+}

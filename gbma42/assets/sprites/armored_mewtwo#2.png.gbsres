@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "aed7cd18-1f62-482c-8446-1e56aa8a452b",
+  "name": "armored_mewtwo#2",
+  "symbol": "sprite_armored_mewtwo_2",
+  "states": [
+    {
+      "id": "e56114b9-9dce-41b6-b50c-1f7ad5f27337",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "018ed547-ea5b-4e8b-8f3f-08ff1c0b66b7",
+          "frames": [
+            {
+              "id": "98921025-a047-4dd7-8237-d6b84cc0963c",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "cff68925-d5ae-46e7-b233-287b668f7744",
+          "frames": [
+            {
+              "id": "5281f55d-f627-4411-913f-7c091c90afe0",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "bb7a0358-0567-4a1e-ae33-03c5cd3a1b43",
+          "frames": [
+            {
+              "id": "abebab2a-1178-4bd3-8a90-ad290d07ffe9",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "ec6d287b-b88e-4405-9773-f9ab8c9b54b8",
+          "frames": [
+            {
+              "id": "019df0a8-c8ae-463b-a9e9-caa8df778b88",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "2484bb5e-fcfd-49d4-8d5e-6185c1373980",
+          "frames": [
+            {
+              "id": "8f9e0f3c-47bc-45e2-926b-5475c1ce037a",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "df74ba6a-e8ea-4ecb-a7b0-3d0931799b9f",
+          "frames": [
+            {
+              "id": "b744f769-ea8b-4af4-9207-ea56419f7a09",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "49a58960-77b5-4f02-843e-45558f52a623",
+          "frames": [
+            {
+              "id": "2bf211ab-83c1-439f-9437-8cc8d79052ae",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "5de9eef2-b63a-4357-8fea-cfba7c70b66a",
+          "frames": [
+            {
+              "id": "8d939f3c-7e31-4f27-908c-2535a7fb4fb2",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "armored_mewtwo#2.png",
+  "width": 16,
+  "height": 96,
+  "checksum": "fbafc51e56c0c61e067785577e33aa266c101b90"
+}

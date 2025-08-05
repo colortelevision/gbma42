@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "4c604a03-69be-4abe-a196-c0a07e116ea0",
+  "name": "IRL_bulbs spritesheet",
+  "symbol": "sprite_irl_bulbs_spriteshee",
+  "states": [
+    {
+      "id": "e2c7a8a5-f311-413c-a582-3c5b18f2da9e",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "a6f16a20-c080-4660-a3a9-cae3d81a0a14",
+          "frames": [
+            {
+              "id": "85f9807c-f679-48e2-8a16-9a4c23809240",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "c228216e-ed92-4d17-a6e6-48b2eb0a9a8e",
+          "frames": [
+            {
+              "id": "6ccb7ec9-0995-4578-b1d3-ba9c7599888d",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "ab679af6-642a-4cc4-a425-554a3a8cc652",
+          "frames": [
+            {
+              "id": "bf69dbc6-71fd-4d1f-b5e0-0f5672f14587",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "bd8897eb-cdb1-4287-8c9c-c6bb833b3c80",
+          "frames": [
+            {
+              "id": "18fc7869-89c2-4543-8578-b180aada655d",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "11332322-37a1-4584-982a-240f682ef8e4",
+          "frames": [
+            {
+              "id": "521ec7f5-ccac-48f3-9228-c6e322673946",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "995d6b0b-bec4-4451-9772-2eb4d2a392bd",
+          "frames": [
+            {
+              "id": "91516bb8-24c0-436d-8def-d6ee9a1cb5c3",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "c6a0b5d3-c2e4-478a-8b62-ec10da15ca98",
+          "frames": [
+            {
+              "id": "424ada8c-5c25-45bb-ab91-85ea4a1a361b",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "2d997b02-04fa-4c57-8e5e-8d546c669c0b",
+          "frames": [
+            {
+              "id": "6894c7a5-405f-419c-a4d0-f474c6415770",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "IRL_bulbs spritesheet.png",
+  "width": 64,
+  "height": 64,
+  "checksum": "a3c054cd038d6dc2c350b45eef503678934bacaf"
+}

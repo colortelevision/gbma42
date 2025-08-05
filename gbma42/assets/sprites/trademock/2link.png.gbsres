@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "7671a34e-058c-4d7f-8e8b-1458a05af2c4",
+  "name": "trademock/2link",
+  "symbol": "sprite_trademock_2link",
+  "states": [
+    {
+      "id": "472fd1c1-f354-458a-93ec-499b92ef6f0f",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "7cd0e41d-03dc-4265-b9e3-37ca58ac0334",
+          "frames": [
+            {
+              "id": "cd0c7171-8fc4-4d3e-9a5a-49c4a5d7d4ba",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "3fd612cc-f82c-4833-89e9-89832af876ed",
+          "frames": [
+            {
+              "id": "d231330a-45c6-4b1f-8b13-ff64cdb52537",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "a258da3e-f7a7-4d23-a83c-dfa337f520db",
+          "frames": [
+            {
+              "id": "d6393482-6330-4fa7-8709-0db814c0cfb7",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "44378800-1024-4a70-a683-423540a5fb07",
+          "frames": [
+            {
+              "id": "32e7ee26-a565-42e5-99a7-4587a34988c6",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "277892d9-26f9-4a69-ba3e-c476696a76d5",
+          "frames": [
+            {
+              "id": "15c95157-d742-43c3-9da4-a66d0419786f",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "dfdf03a6-a2de-4896-835c-43d6f565a240",
+          "frames": [
+            {
+              "id": "a4bba9f5-b2e2-4a30-b777-0c1af769e349",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "156bc625-f6e2-482f-8d93-b77985424444",
+          "frames": [
+            {
+              "id": "97563c01-6d93-4300-a596-dded17ce1543",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "a07e56b9-6357-404b-94a5-09791c908e22",
+          "frames": [
+            {
+              "id": "2095ae4b-371f-45a7-ad6b-01c73a0ec5bf",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "trademock/2link.png",
+  "width": 64,
+  "height": 64,
+  "checksum": "34e2108fcd0e429a7b5ae1f3ea478499f4144250"
+}

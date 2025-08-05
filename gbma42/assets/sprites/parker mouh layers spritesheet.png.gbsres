@@ -1,0 +1,181 @@
+{
+  "_resourceType": "sprite",
+  "id": "d25838d0-4fdc-4013-9f6b-c068551a359b",
+  "name": "parker mouh layers spritesheet",
+  "symbol": "sprite_parker_mouh_layers_s",
+  "states": [
+    {
+      "id": "4f0a6497-72c8-4e87-be4f-209c3c37de5b",
+      "name": "",
+      "animationType": "multi",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "4d3f6855-7ca2-47af-a020-485d943bb637",
+          "frames": [
+            {
+              "id": "2a6f3694-2d75-4cef-a4ed-cfc3ec53c6a1",
+              "tiles": [
+                {
+                  "id": "935e44e1-e0f0-4caf-91ee-ebe6b0c3fc97",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 32,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "fd1d4087-9211-4323-8dc7-bd6c64c6d221",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 40,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "446f5258-2918-48d2-835e-2481e5ed0571",
+          "frames": [
+            {
+              "id": "935c58bf-abcb-4b10-b109-642f720aa7c7",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "5e6e6081-e631-455e-b983-97cf155b589b",
+          "frames": [
+            {
+              "id": "222428fb-6b8f-4131-9d10-af223ac90aef",
+              "tiles": [
+                {
+                  "id": "affc0bd4-ed51-4e1a-86a3-ddf7f8d61d2b",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 16,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "e94fd6e0-456d-49a3-a4e5-18f74e21b208",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 24,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "38856fdb-1912-48ea-93dc-ec0ea6175a7a",
+          "frames": [
+            {
+              "id": "ce72e8e6-e673-4555-898e-683dbbef5ec7",
+              "tiles": [
+                {
+                  "id": "3665bd0c-d9fd-4782-a38c-3f6d46169e20",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 0,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "70f25493-3bb8-4995-b46b-9ae573a34d86",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 8,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "89037796-a649-49aa-844a-68a6e3f8a25d",
+          "frames": [
+            {
+              "id": "c1014a6d-3496-4fd3-aa6e-d0cf9da62348",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "f1a8905b-a344-4317-b32c-cdaf400b463b",
+          "frames": [
+            {
+              "id": "297b1a21-9d80-4a1f-9ca9-fc4ec991dba0",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "caac9b97-ab54-4260-ad87-2a73caea66b2",
+          "frames": [
+            {
+              "id": "a16bf0f7-0f5d-4ee7-ae4f-296c68a8361d",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "59758565-55f2-4104-b4a7-fcf9308fc3e4",
+          "frames": [
+            {
+              "id": "03c99970-bee2-43e3-899e-40854cba15e4",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 6,
+  "canvasWidth": 16,
+  "canvasHeight": 16,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "parker mouh layers spritesheet.png",
+  "width": 48,
+  "height": 16,
+  "checksum": "6aad76464e3e0b8a2d1b1491b37c4938008c9575"
+}

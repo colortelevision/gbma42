@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "5c30dbae-456f-4597-8f2e-d9a21caca202",
+  "name": "25tagz/erika (2)",
+  "symbol": "sprite_25tagz_erika_2_",
+  "states": [
+    {
+      "id": "fa7f0601-0b35-4fc0-8a11-4143bb3d809f",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "2c8f3db7-6189-459c-acaa-42f76255454c",
+          "frames": [
+            {
+              "id": "60f4290f-e4d3-4aa7-9772-9b04bccd9813",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "d75cc71a-7070-4ef4-9c31-048c4736315a",
+          "frames": [
+            {
+              "id": "c747a661-5a2c-4e7c-8015-f9037edaf991",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "0b549e6f-fb0f-4ee8-86b2-f3cf7b8fee24",
+          "frames": [
+            {
+              "id": "93a6eb98-d19f-4c7e-a8c9-a5ae56f7a6da",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "1e381f40-efa0-4df7-98f4-17aa64a5fa62",
+          "frames": [
+            {
+              "id": "3d3cc78d-3977-4735-afc0-3adcaf6990ad",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "95da0454-f207-4e0b-9b60-9fef0d6e5551",
+          "frames": [
+            {
+              "id": "0a877584-53b1-4690-bc77-3e35aa2c1a31",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "889a2d51-4c9b-49be-a404-b374e9336b81",
+          "frames": [
+            {
+              "id": "38bd2ff2-0461-4b92-8c7a-65bb56c5772b",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "f01ba153-a322-490b-aa54-63722b549214",
+          "frames": [
+            {
+              "id": "e546636e-9b7a-449a-b970-0d529c603da8",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "703ad047-dad9-41d9-b32f-d29cfa892cb7",
+          "frames": [
+            {
+              "id": "1ab028a7-d58f-4e4d-bc1d-4a548efc662c",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "25tagz/erika (2).png",
+  "width": 56,
+  "height": 56,
+  "checksum": "5a17b74dfe2ce336a679331cf85a449dd2490648"
+}

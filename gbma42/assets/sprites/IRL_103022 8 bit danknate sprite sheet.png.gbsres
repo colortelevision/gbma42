@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "3e9c9038-b33e-42d2-ba17-1d853568d463",
+  "name": "IRL_103022 8 bit danknate sprite sheet",
+  "symbol": "sprite_irl_103022_8_bit_dan",
+  "states": [
+    {
+      "id": "7cd6b369-de38-4165-8756-74f1c466ec6c",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "25c2ec2b-978d-465c-afd6-4581e260b182",
+          "frames": [
+            {
+              "id": "fe79538b-0f3b-400f-8106-b6e9643338f1",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "a9d76ca8-97c3-43bc-9677-26be69170823",
+          "frames": [
+            {
+              "id": "7888e765-a7b1-4cb0-9052-dbb02f8aa9ac",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "26ecf837-0793-4848-bda5-e01b076c9360",
+          "frames": [
+            {
+              "id": "26315497-65a1-4bb3-b733-56609293dfd9",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "838fc54b-07d5-432e-8ac1-91199abad29f",
+          "frames": [
+            {
+              "id": "51c52659-0e9c-4681-9f4f-c5bba0a2424e",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "18ba1526-1d84-4e91-8f0a-9173f5b36edb",
+          "frames": [
+            {
+              "id": "990116ff-e96b-4700-901e-3457963155ae",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "dd6a8cb4-ff4e-4ed1-bb87-3a6bdec76554",
+          "frames": [
+            {
+              "id": "19935867-2f31-4012-b7da-13ef0bd2e7ea",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "b8de0347-7144-48a7-b7c8-19b0f8c365d5",
+          "frames": [
+            {
+              "id": "419c4306-f0d8-4efc-9072-7d90d1af3202",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "ea382015-5cc8-42e1-84e9-abfe9aab1772",
+          "frames": [
+            {
+              "id": "80ed80f1-d60b-40d9-bcf6-de418a129943",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "IRL_103022 8 bit danknate sprite sheet.png",
+  "width": 96,
+  "height": 32,
+  "checksum": "cd730c4498e707846133a90fca6d6356307760e7"
+}

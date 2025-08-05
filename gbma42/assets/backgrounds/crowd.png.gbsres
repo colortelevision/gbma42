@@ -1,0 +1,12 @@
+{
+  "_resourceType": "background",
+  "id": "e473192e-5a5e-4638-b516-c53313fef5bc",
+  "name": "crowd",
+  "symbol": "bg_crowd",
+  "tileColors": "",
+  "filename": "crowd.png",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144
+}

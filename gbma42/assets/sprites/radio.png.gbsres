@@ -1,0 +1,127 @@
+{
+  "_resourceType": "sprite",
+  "id": "b44f8249-1756-4504-98b3-85f8d21dbad8",
+  "name": "radio",
+  "symbol": "sprite_radio",
+  "states": [
+    {
+      "id": "a2ae77ca-49e8-42d7-991a-7ea0986665e2",
+      "name": "",
+      "animationType": "fixed",
+      "flipLeft": false,
+      "animations": [
+        {
+          "id": "ef2ac37a-ca94-43b4-aa0c-3c329b49c2af",
+          "frames": [
+            {
+              "id": "fa248a75-04d4-4048-9e3a-da8bd05f3c0c",
+              "tiles": [
+                {
+                  "id": "d304c1cb-8a7d-4286-a382-5b4d355ba616",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 0,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "eeb920fb-9c0f-45cb-80d3-3b51a6514060",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 8,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "7c41718a-f819-4d13-a1c3-0733dfe84a0c",
+          "frames": [
+            {
+              "id": "7f8904e0-614a-45cb-a05f-b9a0037fe393",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "9e01bf15-d70b-41e1-af61-9e6adfed746f",
+          "frames": [
+            {
+              "id": "025c8e81-d32e-4cd0-9fe3-d5e82e0b0d42",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "7c556495-ac37-4f6f-849b-b09b20fca7ba",
+          "frames": [
+            {
+              "id": "64519d9a-9bb5-42dd-9ec1-0032ae091441",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "03316f42-41ba-4cb2-aea5-127ab7370ac1",
+          "frames": [
+            {
+              "id": "e88a8a8c-0e0a-44e9-9144-8ed4f667ec97",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "6e3f146a-9ad8-41f6-a0cb-24f04b9c7b77",
+          "frames": [
+            {
+              "id": "d88d0a4a-e8fe-4fe0-a5db-3f2914a11dd5",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "33b1119c-312d-4d90-941c-bfc1ff132350",
+          "frames": [
+            {
+              "id": "89021dc7-7d9a-43bc-9966-cfdd904053e6",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "28446087-6647-45ef-8a53-1559eaecb075",
+          "frames": [
+            {
+              "id": "720df1d5-6502-414d-9927-7010a0cd1f54",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 2,
+  "canvasWidth": 16,
+  "canvasHeight": 16,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "radio.png",
+  "width": 16,
+  "height": 16,
+  "checksum": "9c063b49d0e054cca97948bf8c4c55fd138c5b56"
+}

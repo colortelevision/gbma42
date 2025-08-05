@@ -1,0 +1,12 @@
+{
+  "_resourceType": "background",
+  "id": "b174c291-113b-4350-8e11-c419e6a51c72",
+  "name": "room 2",
+  "symbol": "bg_room_2",
+  "tileColors": "",
+  "filename": "room 2.png",
+  "width": 16,
+  "height": 16,
+  "imageWidth": 128,
+  "imageHeight": 128
+}

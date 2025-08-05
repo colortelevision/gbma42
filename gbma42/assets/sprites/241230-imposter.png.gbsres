@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "a1671d91-2008-447f-b0e5-a9958b6c27c4",
+  "name": "241230-imposter",
+  "symbol": "sprite_241230_imposter",
+  "states": [
+    {
+      "id": "cf66582e-afb1-476f-a66d-3468dce92b07",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "bda32541-a818-4746-833f-b59ef45c8d35",
+          "frames": [
+            {
+              "id": "2b3aae86-57e8-42f9-bb63-d3a7f9837ee7",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "9a3b93e5-df87-4f17-9bd3-45b5cf0c5474",
+          "frames": [
+            {
+              "id": "3b35fed9-a7fb-47ae-87ad-419a96285a89",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "ed6d7722-56e4-4bee-b6b0-e558c887c076",
+          "frames": [
+            {
+              "id": "1dc64b70-82d0-4934-8ede-fc07caf776b8",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "f884a73b-c0f3-448c-94ac-1277dce6a9a1",
+          "frames": [
+            {
+              "id": "1f238676-9cd2-4d2f-a7fe-418de73c9886",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "fb7dd1fe-78a4-4976-aec4-c36627e8c7b1",
+          "frames": [
+            {
+              "id": "4a6b1587-8aee-415d-9005-94f9f76a8034",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "c852f9c1-1e7f-4226-8e2d-66435c0d27ca",
+          "frames": [
+            {
+              "id": "fd4463ad-3c27-4db6-8c24-d3b13edc4f8b",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "bccc4fd4-1de1-4c33-916e-e13269d34215",
+          "frames": [
+            {
+              "id": "2b293b93-f3f2-4093-bcdc-6f6b38122dd6",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "c6b8b86e-4468-466f-9e02-69192741cc87",
+          "frames": [
+            {
+              "id": "b5a41e8b-a890-4ce2-b23d-0fe6b592bbed",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "241230-imposter.png",
+  "width": 64,
+  "height": 32,
+  "checksum": "ce065e3bf927fa39831efb1a9fc5a7871b3a9730"
+}

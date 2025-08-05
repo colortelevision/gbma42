@@ -1,0 +1,127 @@
+{
+  "_resourceType": "sprite",
+  "id": "3fb43044-6ecb-4756-8030-2042e5dc08d1",
+  "name": "25tagz/snorlax",
+  "symbol": "sprite_25tagz_snorlax",
+  "states": [
+    {
+      "id": "95b42b82-1bd3-4707-ace9-a1b5cbb9d171",
+      "name": "",
+      "animationType": "fixed",
+      "flipLeft": false,
+      "animations": [
+        {
+          "id": "d7f3bf13-f4bc-49dd-8085-d99f5c8d8c46",
+          "frames": [
+            {
+              "id": "4c01bd31-9c3e-40b5-867d-90fca9d423b5",
+              "tiles": [
+                {
+                  "id": "2d5ab9ef-c41e-40f7-8c8f-daf2ed8b6c0a",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 0,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "d7640939-294b-4db0-a976-198659e8026d",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 8,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "d4fdfdea-c5f4-45b1-850a-df5e7b320913",
+          "frames": [
+            {
+              "id": "b9567dad-8b80-4c98-869d-165c47ff0d92",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "9e414da6-8415-40ae-a6a0-54279c3f06ae",
+          "frames": [
+            {
+              "id": "f5179b28-1e49-4b7d-9152-54a9b2f75e57",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "242428c0-0df6-449c-a52b-3ffc4774cf24",
+          "frames": [
+            {
+              "id": "e794fed8-9d66-4d1e-a548-8231dda3c638",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "1cf52e76-1ce5-41c3-8927-43ea0751c3c0",
+          "frames": [
+            {
+              "id": "3e8c7030-93c6-46e7-b4ca-879378ed404c",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "0fd758ca-324f-4576-a21b-f7de8af2a4c8",
+          "frames": [
+            {
+              "id": "8ad7ca56-f435-47bd-a1e2-2af3e5ecb493",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "3bc59c3d-4400-4b6e-91a6-81b4f2d46b54",
+          "frames": [
+            {
+              "id": "27fc1e21-d31e-4fd5-8445-38147a1cdecc",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "4824f5a3-9020-489f-a165-6364de49a48e",
+          "frames": [
+            {
+              "id": "d8a0c774-1563-4755-8573-b0f198d6b996",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 2,
+  "canvasWidth": 16,
+  "canvasHeight": 16,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "25tagz/snorlax.png",
+  "width": 16,
+  "height": 16,
+  "checksum": "4060c64ac895d5d7641db16b1379df68ebc87179"
+}

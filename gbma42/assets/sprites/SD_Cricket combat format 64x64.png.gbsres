@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "379f9f23-c864-432a-a89f-6e197198d441",
+  "name": "SD_Cricket combat format 64x64",
+  "symbol": "sprite_sd_cricket_combat_fo",
+  "states": [
+    {
+      "id": "85022835-e16c-47b1-88b4-0153486d4137",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "f4a72e81-f58b-4864-a478-16667bf558d5",
+          "frames": [
+            {
+              "id": "0c2e15be-07e0-4a43-981f-c9ac6b7b3d69",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "c37b875a-e7f5-4eaa-a32f-5a15b57aeb52",
+          "frames": [
+            {
+              "id": "0e03254e-a2f4-4b4f-a4ae-8dee8952096b",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "1e3e24d7-9446-4fed-8c67-cae91b0c061d",
+          "frames": [
+            {
+              "id": "52ef90f4-ac46-4152-81ca-c52461483108",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "17d51c76-7254-43b1-874f-d8327c181a9a",
+          "frames": [
+            {
+              "id": "8b253ced-149c-4930-873b-ee450e9fb7d5",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "b2c85889-04ec-4b87-aaa7-52c9ef343457",
+          "frames": [
+            {
+              "id": "61252ba8-ac7d-41af-8608-52b81961db79",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "e8dfc423-c461-4b03-a2ed-e7ad286bb27b",
+          "frames": [
+            {
+              "id": "756a0d33-1aa7-4cac-91ef-1ac0b046d71e",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "aa787b7a-43c8-4040-8e12-45a0545cab4d",
+          "frames": [
+            {
+              "id": "e08cee3c-5dd0-4888-8961-a1fe3d60c0ff",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "55a40506-7f18-4ae7-bfa5-5835d85171ca",
+          "frames": [
+            {
+              "id": "2ad1fee6-7d92-4d3c-9e34-4606d52d760b",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "SD_Cricket combat format 64x64.png",
+  "width": 64,
+  "height": 64,
+  "checksum": "1fa9747ee8e72c5f05f8fd0caa648505c2f3c452"
+}

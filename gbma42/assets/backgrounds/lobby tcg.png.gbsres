@@ -1,0 +1,12 @@
+{
+  "_resourceType": "background",
+  "id": "8872b114-5b71-47c7-9797-1b358af6832e",
+  "name": "lobby tcg",
+  "symbol": "bg_lobby_tcg",
+  "tileColors": "",
+  "filename": "lobby tcg.png",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144
+}

@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "ce67b979-8209-47ee-a4a9-a8313a1c1860",
+  "name": "UNT_110122 untitled portraits gameboy 4x with doodies parker fixed",
+  "symbol": "sprite_unt_110122_untitled_",
+  "states": [
+    {
+      "id": "c5ea83fb-6df3-4d98-b6c9-06c047e80a33",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "757fb1f9-e0e6-43d5-bc22-b843b1598b85",
+          "frames": [
+            {
+              "id": "69ab8dae-dcbb-46f3-9826-80114f774f1f",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "6817b87c-43a4-4690-97bf-519b63224f7a",
+          "frames": [
+            {
+              "id": "5b818780-f0f0-45a5-8c2e-7ea59f189a5c",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "b4ed6323-df47-40ca-b630-8123e0334184",
+          "frames": [
+            {
+              "id": "fb4d0d70-9969-46fb-b8e5-19947a18ae58",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "936778ec-8745-4573-a99e-f5351620ab5c",
+          "frames": [
+            {
+              "id": "4e349722-035f-4da7-905c-0f955bcdb878",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "62139c6c-e803-4694-a9d0-1a55703e6133",
+          "frames": [
+            {
+              "id": "390544a2-c246-4d95-b79a-cd45c5372ecb",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "418927d5-ba5e-41ba-8f5e-629110252998",
+          "frames": [
+            {
+              "id": "aea6bdff-d516-4495-af6c-783107c14450",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "f82a509d-0906-44c3-b7a1-08c8f8dbcea2",
+          "frames": [
+            {
+              "id": "cedd0151-59c8-4802-a5ab-48624a6ad305",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "fa1b1f1b-957e-49bf-a4c2-b333e73b34ee",
+          "frames": [
+            {
+              "id": "d65b27a8-bf13-49b9-896b-daf7cbfc1102",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "UNT_110122 untitled portraits gameboy 4x with doodies parker fixed.png",
+  "width": 160,
+  "height": 144,
+  "checksum": "9f5263e3217baa9deb21febde52de04b12b44528"
+}

@@ -1,0 +1,12 @@
+{
+  "_resourceType": "background",
+  "id": "9e3bd4a1-de39-4604-a98e-47894da53d44",
+  "name": "bck3",
+  "symbol": "bg_bck3",
+  "tileColors": "",
+  "filename": "bck3.png",
+  "width": 80,
+  "height": 18,
+  "imageWidth": 640,
+  "imageHeight": 144
+}

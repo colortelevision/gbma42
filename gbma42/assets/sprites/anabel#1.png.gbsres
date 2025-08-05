@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "bffa57f0-3380-4bef-b191-64b39be782f0",
+  "name": "anabel#1",
+  "symbol": "sprite_anabel_1",
+  "states": [
+    {
+      "id": "7650de60-8ff1-49e3-afb3-970e4b69e5cc",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "00ab3182-9365-47e2-be12-487eed9bc674",
+          "frames": [
+            {
+              "id": "71b58dca-2227-4edb-9ab4-5df2b92918f9",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "1df00344-ec5c-444d-9ab9-7a720a1ebe1c",
+          "frames": [
+            {
+              "id": "3928ac15-d3a7-40ef-b295-d6b6fcd2a928",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "039eb209-f38a-44da-85d0-fb86af219313",
+          "frames": [
+            {
+              "id": "d6aac66f-30e3-4997-95c8-d78b532475f7",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "d414d1c5-5e53-4b0e-9ff9-e5d22fe65076",
+          "frames": [
+            {
+              "id": "89e1edc4-aa65-48ba-904e-d095a84cadd2",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "b3bc8b40-c2b8-4a8d-b9d8-abd5a10c14ca",
+          "frames": [
+            {
+              "id": "1c06326a-1cb5-4ec4-8be8-a637faaba563",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "03861e72-1136-4927-a8e1-3c6863ae7ea2",
+          "frames": [
+            {
+              "id": "6054bc7c-9a4a-49ed-a691-9144a41ea579",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "37b0037b-69bc-4688-a467-0edc21d344a3",
+          "frames": [
+            {
+              "id": "4bc8f6c8-a198-47d5-a3d9-86f5ca0d6084",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "d233b6ae-7a01-495d-a321-97a9f87c5c85",
+          "frames": [
+            {
+              "id": "531c45bc-e123-4077-b111-942957cc6615",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "anabel#1.png",
+  "width": 16,
+  "height": 96,
+  "checksum": "237a6ee92620ac7b9ed4c40fa3717e1d565d10ce"
+}

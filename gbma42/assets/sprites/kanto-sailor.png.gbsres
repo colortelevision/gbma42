@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "373e7c9b-eb28-43e6-b0d1-c8adea21a6f4",
+  "name": "kanto-sailor",
+  "symbol": "sprite_kanto_sailor",
+  "states": [
+    {
+      "id": "c5e56649-b6a3-441f-9fb7-50b509a95dda",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "af78c822-28c3-4b2b-915d-ab4668c6e388",
+          "frames": [
+            {
+              "id": "33acff1c-a680-4466-99e4-e9d9ba86a8b4",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "02b3cadc-bc16-45c9-87cf-2ab0f1c048df",
+          "frames": [
+            {
+              "id": "c5f3b2de-637b-457d-8e38-0e9f6bc0ca32",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "9223ad24-6f88-464c-9c21-8ea4dba199a5",
+          "frames": [
+            {
+              "id": "5fb54e77-8cb5-4d0f-b8eb-ea8fb65f6d1f",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "509ecbd3-3c34-4282-9327-12eb97a9d0ba",
+          "frames": [
+            {
+              "id": "3567d6f4-8c16-4571-8230-adb4cf5567d2",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "7f96a694-9045-43d9-961e-644c72c1573c",
+          "frames": [
+            {
+              "id": "0c0de8b4-6572-4fd2-9353-380cc5221e44",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "072f9736-8f45-4988-9cf6-7bcd9328fde2",
+          "frames": [
+            {
+              "id": "64d420ce-d2c6-437b-96e2-b782e16f0338",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "f3d37f61-aa45-4508-9725-02d3175a7931",
+          "frames": [
+            {
+              "id": "7339c474-8da8-496c-9354-3098c89c41c5",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "e2f35f2c-b75e-41d4-a49b-45b5978da031",
+          "frames": [
+            {
+              "id": "5e779a77-3a9f-4177-9f72-f16b9a638ac7",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "kanto-sailor.png",
+  "width": 16,
+  "height": 96,
+  "checksum": "1608fd091824047dd2498e799ed964c8303c6f45"
+}

@@ -1,0 +1,12 @@
+{
+  "_resourceType": "background",
+  "id": "80165c05-a80a-47c2-9386-2f4d4cabab73",
+  "name": "ratings",
+  "symbol": "bg_ratings",
+  "tileColors": "",
+  "filename": "ratings.png",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144
+}

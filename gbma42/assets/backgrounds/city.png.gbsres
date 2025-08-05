@@ -1,0 +1,12 @@
+{
+  "_resourceType": "background",
+  "id": "4e198d32-85e7-4831-be61-5fc913abd61f",
+  "name": "city",
+  "symbol": "bg_city",
+  "tileColors": "",
+  "filename": "city.png",
+  "width": 80,
+  "height": 60,
+  "imageWidth": 640,
+  "imageHeight": 480
+}

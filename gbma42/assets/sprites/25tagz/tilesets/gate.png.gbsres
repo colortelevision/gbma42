@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "45327e79-5ccc-4c80-b7fe-02181fd06230",
+  "name": "25tagz/tilesets/gate",
+  "symbol": "sprite_25tagz_tilesets_gate",
+  "states": [
+    {
+      "id": "1eff390a-e0d8-4071-a1df-1009a5f13ab6",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "7c60b44b-ec09-4b9b-bf5b-a4b9eb348c12",
+          "frames": [
+            {
+              "id": "3d944222-64fa-47b6-afc3-d887f9d830b2",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "446a1220-e9ad-4019-b54c-4abb8fd761a3",
+          "frames": [
+            {
+              "id": "5e628f92-e103-479e-9e0e-23fb860ed8f0",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "c34a3492-7d14-4d52-8882-33fef6fcc165",
+          "frames": [
+            {
+              "id": "d5df3832-aecb-46fc-8aa8-c1b39dec31d9",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "6189392f-bbf6-4d9b-a9dc-c700de2c3fca",
+          "frames": [
+            {
+              "id": "c9d12f22-723e-4c42-b081-2842c837c017",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "226b2724-31a7-4380-ab4f-0d915290aaba",
+          "frames": [
+            {
+              "id": "6cb03977-fd22-4c8d-ab35-f882609ca90c",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "ffa2bedd-4808-4ba9-9205-f47e96efc4df",
+          "frames": [
+            {
+              "id": "11f747f8-dbb6-48b5-ae51-ac8e00ebe4c5",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "ea01d6ac-3663-4fbe-956c-d78e7a29948e",
+          "frames": [
+            {
+              "id": "ddfe3a30-6aef-4781-ac87-8aa61c431291",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "3f1e339d-8902-4a40-9519-ebfbe3d4f2b2",
+          "frames": [
+            {
+              "id": "d73a53bc-2033-4cd8-bbb8-5c3100dda0a4",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "25tagz/tilesets/gate.png",
+  "width": 128,
+  "height": 48,
+  "checksum": "7eda3431fd4e71bbe2457e134810717da9d6349b"
+}

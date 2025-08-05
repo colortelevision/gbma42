@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "597c8d1a-4ecd-4349-b484-8fb68df5bbbc",
+  "name": "25tagz/rival2",
+  "symbol": "sprite_25tagz_rival2",
+  "states": [
+    {
+      "id": "3de01211-ec20-45a2-a505-ecb6e9bd19c4",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "15096801-004e-4344-93d7-62f6c70a6d12",
+          "frames": [
+            {
+              "id": "08634f53-af2d-4c7f-ae19-0bdba8131694",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "0aa7c829-6807-4aaf-bbb2-cc907823cf46",
+          "frames": [
+            {
+              "id": "7ae81243-3936-4d52-ad7c-0a6d78f84bb2",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "4cc0515e-9ec1-4143-b00d-00287aa1bfb9",
+          "frames": [
+            {
+              "id": "31ebe878-d316-4020-b994-637f47bf8900",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "c21bcfe5-7f6c-4c65-bb1d-be0f0687f5a8",
+          "frames": [
+            {
+              "id": "7c9b4136-b3ec-4ae3-8445-f83e755bbf5a",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "1f1969b3-ed12-4a57-8cf7-431ce14e9c34",
+          "frames": [
+            {
+              "id": "f7b63bda-f0aa-42d7-939b-7b0692bde2b8",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "5ea4902b-7e8c-457c-a027-a050dc321161",
+          "frames": [
+            {
+              "id": "44780c40-4c18-49e3-a02f-2a99ff9d24c8",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "5fa0b05d-c229-4228-b225-2d1371d25cf1",
+          "frames": [
+            {
+              "id": "17c99e18-f5bd-47d6-8c25-560d3b9d0a7b",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "bc9cfc03-fb44-4982-97b0-3b28a9e1c1c7",
+          "frames": [
+            {
+              "id": "83a5014f-e6ca-4ba8-94ae-4be11f9c7807",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "25tagz/rival2.png",
+  "width": 56,
+  "height": 56,
+  "checksum": "61325205551eebe0af40e5a9f538282ae996295c"
+}

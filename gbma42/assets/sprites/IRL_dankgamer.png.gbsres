@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "af02c373-765d-4d77-b85d-86d92ce0612b",
+  "name": "IRL_dankgamer",
+  "symbol": "sprite_irl_dankgamer",
+  "states": [
+    {
+      "id": "690f95fc-ad59-47de-a3f7-c4cc8c86caa7",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "ee73a8b6-689f-4b11-8a2e-f45bb2e94c08",
+          "frames": [
+            {
+              "id": "1a011c1d-82aa-4e9c-8e89-5c59b4f1688e",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "455ed361-2719-4ae9-ac6b-6a7ef388291e",
+          "frames": [
+            {
+              "id": "8592d49e-4d9e-4f3a-b1b7-05a9dbecb863",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "90dbeac2-ba66-4ec2-87c3-f3a1846efea6",
+          "frames": [
+            {
+              "id": "16ca2767-ca0c-46b0-a419-753391a0af0c",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "cc803894-6d21-406d-a038-a1aba278b0fe",
+          "frames": [
+            {
+              "id": "fcea6ca1-06f2-452d-8779-4f3fcbba9a74",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "54144287-cdad-45c6-a3f7-1a624d33332f",
+          "frames": [
+            {
+              "id": "35d49e99-d74f-4961-9321-2ce93f8691b5",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "0dfb321e-6b21-4f9b-a1d4-97bcc737e95d",
+          "frames": [
+            {
+              "id": "df6b0ed2-7c5e-4130-95e6-1379965323e0",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "b1f0960e-ad81-49e8-8515-e98c7a760de9",
+          "frames": [
+            {
+              "id": "d9919815-a0bb-4cc8-b72e-0db50f434b6f",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "5ea82657-7832-4424-bfef-72e3adc11b5f",
+          "frames": [
+            {
+              "id": "1f7ec67b-3a60-4222-bce8-8dee43c79cb0",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "IRL_dankgamer.png",
+  "width": 32,
+  "height": 32,
+  "checksum": "8ca1453739a18245b0a6947cf007c833986a1d89"
+}

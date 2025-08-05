@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "8b00038f-3de6-46de-ac9d-af3a2f4b3b9d",
+  "name": "matt mouth spritesheet",
+  "symbol": "sprite_matt_mouth_spriteshe",
+  "states": [
+    {
+      "id": "776e26d2-bb8e-43a3-8c4f-f321611aa121",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "da1dadc5-8867-4590-a22c-813fe6ea342f",
+          "frames": [
+            {
+              "id": "9da84ed8-9fe3-4621-bce3-5fb849e13027",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "e02bdca1-6994-417e-970b-c94e8beee78b",
+          "frames": [
+            {
+              "id": "b69986dd-ed36-443f-b023-f6431a7f644d",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "3b2edb42-d527-490c-b607-3109438807f1",
+          "frames": [
+            {
+              "id": "aeea8a53-9034-4544-b56c-70ad6c7d72b1",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "eca9d454-59da-4d1c-9400-0ecd9dd6b985",
+          "frames": [
+            {
+              "id": "85e40b78-6e50-41ea-9f1b-bfb10dc668cc",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "c05dd9be-1858-4261-9f6b-8cc7512ea4eb",
+          "frames": [
+            {
+              "id": "2e928446-f0c7-474b-b0d9-2ebf6f4d50b0",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "7400239a-3e6c-4b2e-8284-05accfdd393b",
+          "frames": [
+            {
+              "id": "b9d15374-d293-449a-86b5-d47ed5de653f",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "471d6aa1-8446-4905-b36f-bf7ddc328441",
+          "frames": [
+            {
+              "id": "ed2c2687-ab75-43a2-82b7-362299db28a1",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "8c13e09c-d210-42a6-bffe-f08fe178942e",
+          "frames": [
+            {
+              "id": "29335f1b-484b-4da3-b3dc-3150a67f25b3",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "matt mouth spritesheet.png",
+  "width": 32,
+  "height": 32,
+  "checksum": "c3988bb9bfda1808f6bbbff98749ecd7b45c7d7c"
+}

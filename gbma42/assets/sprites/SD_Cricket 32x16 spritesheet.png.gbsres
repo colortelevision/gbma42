@@ -1,0 +1,158 @@
+{
+  "_resourceType": "sprite",
+  "id": "b7d0d430-b169-4c33-af4b-f82bd8230ad4",
+  "name": "SD_Cricket 32x16 spritesheet",
+  "symbol": "sprite_sd_cricket_32x16_spr",
+  "states": [
+    {
+      "id": "139a42f4-5ff3-4467-9e97-9b02df1bc013",
+      "name": "",
+      "animationType": "fixed",
+      "flipLeft": false,
+      "animations": [
+        {
+          "id": "fe82d533-428e-4cf3-97fe-a8021bd4445f",
+          "frames": [
+            {
+              "id": "8c172ea2-3e85-4c9e-80cb-f06aac17d427",
+              "tiles": [
+                {
+                  "id": "0f403ba7-89cc-47c4-8b3b-627f6092cc88",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 0,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "22ba2624-039e-4ea0-825d-d3710d27bafa",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 8,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            },
+            {
+              "id": "3f13a945-9bfb-4f4f-a44c-bbb70546f906",
+              "tiles": [
+                {
+                  "id": "e64d9ba8-843d-476b-bfac-22824e4153ca",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 16,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "f194db25-2195-48a1-978f-42889717916a",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 24,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "5c6fdcc2-8972-4b24-ac3a-6fef29536e4b",
+          "frames": [
+            {
+              "id": "d25723e3-57a0-4792-a70e-aa7643a0b63d",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "7a983c5c-d9de-4a3c-a669-99b2b1d09fb7",
+          "frames": [
+            {
+              "id": "8c8f2e1b-5275-409e-9d93-34f74d9f5439",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "cdd01468-e17f-42ab-885b-966ad20e3db7",
+          "frames": [
+            {
+              "id": "2b0ca274-619e-4686-af9b-b182770f8c0e",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "a9ac2b93-6c1c-4104-be82-bc7cf38a62b9",
+          "frames": [
+            {
+              "id": "6db12d8b-6a99-49f9-a8a4-1ec2d4c943eb",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "9cd2dc6d-92a6-4812-a584-67dabbb23cb2",
+          "frames": [
+            {
+              "id": "8d32aa15-15b2-4063-9802-502bb87d0fb0",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "9f6b3543-9eac-49cf-8581-57c2802469f6",
+          "frames": [
+            {
+              "id": "7eab2318-c61e-4e29-8664-3d5a4d175e74",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "c870a1d0-1d0c-4c7d-9073-0c774c4577f2",
+          "frames": [
+            {
+              "id": "91adce9b-2962-4757-8b03-279dddfb942d",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 4,
+  "canvasWidth": 16,
+  "canvasHeight": 16,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "SD_Cricket 32x16 spritesheet.png",
+  "width": 32,
+  "height": 16,
+  "checksum": "ab3a9e906173ac0cf8b953b3b274dd6990ff63a6"
+}

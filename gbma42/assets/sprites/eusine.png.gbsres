@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "0ff2ef45-9fee-4809-b7d9-0dce3ceb1a6f",
+  "name": "eusine",
+  "symbol": "sprite_eusine",
+  "states": [
+    {
+      "id": "ce8d700a-4cfd-41b2-b986-9bf5ddf95e1b",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "6d3f9fd4-2d40-42e2-918b-4ec6aab99b16",
+          "frames": [
+            {
+              "id": "992a0f89-5454-4342-9932-63500f45267d",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "3f0c679a-898c-421c-ba80-af029dce8e80",
+          "frames": [
+            {
+              "id": "b097513e-c23f-4c5a-a6ba-3c5d6e5f5edb",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "59461e6d-cce0-40c0-9c52-3dc8f020f698",
+          "frames": [
+            {
+              "id": "adcea746-befc-4c91-8074-067b63edff0d",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "2154df1d-9076-41b3-96cf-83338832d21b",
+          "frames": [
+            {
+              "id": "d72f8749-eaf2-4057-b6b9-037df9c35be7",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "757f6621-0202-4cf2-8d2b-bf1bcad24553",
+          "frames": [
+            {
+              "id": "a3afc620-5d0c-4ae5-a06f-b37c8e8c126a",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "881ed97c-d79f-473f-95bf-8d997f200a73",
+          "frames": [
+            {
+              "id": "d9264cca-366f-4123-bb3a-a666c886dba0",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "14047ccf-c034-459f-b737-071b7919f3c3",
+          "frames": [
+            {
+              "id": "5b2129de-839a-465f-8677-bc343008b234",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "0672c5bf-aebe-4e74-81bd-21877b564282",
+          "frames": [
+            {
+              "id": "7157f476-4e29-45a7-ae1b-d9e710accac3",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "eusine.png",
+  "width": 16,
+  "height": 96,
+  "checksum": "38f92f6fdd4dca527d9afab8039fe64435f4ecdf"
+}

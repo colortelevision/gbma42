@@ -1,0 +1,12 @@
+{
+  "_resourceType": "background",
+  "id": "21c9f56d-72ee-4577-a123-0a9c90c9830e",
+  "name": "windows_xp_160x144",
+  "symbol": "bg_windows_xp_160x144",
+  "tileColors": "",
+  "filename": "windows_xp_160x144.png",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144
+}

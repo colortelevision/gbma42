@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "b7f4243e-ac97-43bd-b697-403cd94c555c",
+  "name": "ivy#1",
+  "symbol": "sprite_ivy_1",
+  "states": [
+    {
+      "id": "6cd8db88-278e-46aa-b061-a3d5c9ee095e",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "6d2ee77c-8f3d-4526-b382-14caf01c65e2",
+          "frames": [
+            {
+              "id": "6f8d1a2f-9e49-4fdf-9bc3-61598fe8e112",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "e81b90ca-6537-4c8e-b6f0-8341d00a5fef",
+          "frames": [
+            {
+              "id": "29dbcb15-81e9-43fc-9bdc-9341b7b131e3",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "4b499193-7aae-4566-9f36-234d82def8d6",
+          "frames": [
+            {
+              "id": "5afe5bb1-d837-46ff-bd6d-443b633d9ad2",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "d9d34327-24af-4cdf-91be-bbf813b9c25b",
+          "frames": [
+            {
+              "id": "2f16674e-6a2a-42c5-abf7-d903da95b7fb",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "4fbcc9f7-49ca-408c-a74e-a07de1dc2858",
+          "frames": [
+            {
+              "id": "500c33e2-ea29-43f6-abaa-1635115bae15",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "580794a4-fbed-4d48-b0b3-0d8e294baa89",
+          "frames": [
+            {
+              "id": "f24e3104-da39-41ac-bae1-fdf52366978d",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "59ad3976-4260-44e8-b783-565e24831bec",
+          "frames": [
+            {
+              "id": "6a9808ac-62a9-4046-a8b5-c8477e66c0ef",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "67b932f4-145e-4a9f-b52a-3ee2f87c76c8",
+          "frames": [
+            {
+              "id": "1c35a88a-5c2f-4dd4-bffd-9354c3c4d32a",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "ivy#1.png",
+  "width": 16,
+  "height": 96,
+  "checksum": "f57b62f4b33f6830a30ff584564fd2e89f4c6734"
+}

@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "cf94a859-c796-4229-92df-84a85c3783f7",
+  "name": "25tagz/gameboy_kid",
+  "symbol": "sprite_25tagz_gameboy_kid",
+  "states": [
+    {
+      "id": "f58ee4d8-648f-413a-8995-1389703d7ff6",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "801b996b-1561-4919-9a7c-1fe669c27801",
+          "frames": [
+            {
+              "id": "e96910e9-4e01-4f29-bf45-0eca614c97cb",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "2bbda938-c92a-4420-b1da-67d43ece9bbc",
+          "frames": [
+            {
+              "id": "b32602ec-f768-48db-9c41-c9f0174d9407",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "cbc7991e-9688-4921-8b1c-07fc51059092",
+          "frames": [
+            {
+              "id": "7aa4cbce-1904-4604-8e1b-973893093f71",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "afe1220a-c59b-4967-a66a-0b8989ece340",
+          "frames": [
+            {
+              "id": "d1fec31a-716a-4854-8f0f-4746b70f2a3a",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "ccd51ca4-614e-4bd2-8999-d487e9fde1e7",
+          "frames": [
+            {
+              "id": "b2e4eac0-55d8-4636-a09a-9ba5f2675673",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "e71a5c9c-bfac-47bf-8343-7a85d9342e53",
+          "frames": [
+            {
+              "id": "8e42067b-85cf-4544-a9e7-8f7314a984e1",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "33a3d905-9f92-47e5-bba3-72c72261b1f6",
+          "frames": [
+            {
+              "id": "b6e7d018-33bd-4eae-82fe-7a8406af924a",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "d2f2f7d3-b8e5-4674-b5bb-d80c9863c6b6",
+          "frames": [
+            {
+              "id": "1bcf4a0b-ff79-44dc-b401-7e5d721bf604",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "25tagz/gameboy_kid.png",
+  "width": 16,
+  "height": 48,
+  "checksum": "266d34b3f03d7fbf8b592536248e39d9938d3654"
+}

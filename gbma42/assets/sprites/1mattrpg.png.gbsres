@@ -1,0 +1,181 @@
+{
+  "_resourceType": "sprite",
+  "id": "d3d16422-3b00-4696-815a-b4b056955a15",
+  "name": "1mattrpg",
+  "symbol": "sprite_1mattrpg",
+  "states": [
+    {
+      "id": "17e173d1-7362-4a61-9b29-e09d04900871",
+      "name": "",
+      "animationType": "multi",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "491e59e7-5b74-44c5-b04e-93e5e3031403",
+          "frames": [
+            {
+              "id": "ccfee4e4-812c-4dd1-8992-89659af54cb4",
+              "tiles": [
+                {
+                  "id": "632aee11-5cde-4b13-9291-24da6c9e6926",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 32,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "289df5a3-a4bd-4c19-be31-1d827dc41d39",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 40,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "92b6c07c-fd40-4550-acc2-20aa98f7954c",
+          "frames": [
+            {
+              "id": "7a0d0137-d970-466d-b3d5-2cac3d0f7bb9",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "fefbf3ba-080b-4082-ac1a-89c6b93a0443",
+          "frames": [
+            {
+              "id": "906fa63f-355e-4626-ab78-6eda24247d94",
+              "tiles": [
+                {
+                  "id": "51951a3b-95c3-4864-9648-d40a55a1f289",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 16,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "ae7b537e-430e-467f-8c0d-f054781924d2",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 24,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "7443e6ab-073a-4009-82a3-81f4fc10aa29",
+          "frames": [
+            {
+              "id": "69c5d885-377a-4e35-83db-66dd5d851d4d",
+              "tiles": [
+                {
+                  "id": "368e60ae-1556-4bdd-9444-f6c180852049",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 0,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "6eab46cf-7c65-4521-9dda-d22ab00cb089",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 8,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "0fbf0e5f-4cc4-41cd-8575-4f0d150c493c",
+          "frames": [
+            {
+              "id": "4665dde4-e600-4832-8e74-70100a2fdf35",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "6ba88858-120c-4cc0-80ce-320c90e31fe7",
+          "frames": [
+            {
+              "id": "bcf46280-14c9-457a-b976-21a150f0299b",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "6af5fd22-4f79-46d1-8b73-4c717a817cd7",
+          "frames": [
+            {
+              "id": "c6a883e7-79c0-493c-ba70-1ce462ba0ef7",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "f4658158-57b0-4f1e-ae9e-494ad3c64f7c",
+          "frames": [
+            {
+              "id": "1ca07975-748e-4369-9c73-feb71a676eda",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 6,
+  "canvasWidth": 16,
+  "canvasHeight": 16,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "1mattrpg.png",
+  "width": 48,
+  "height": 16,
+  "checksum": "b85bf76e3aca35de29b2eba9387455cdbb26d103"
+}

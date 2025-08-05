@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "448b9347-25ec-4810-b25a-5ae92e30fa96",
+  "name": "robotsandsheetmusic",
+  "symbol": "sprite_robotsandsheetmusic",
+  "states": [
+    {
+      "id": "be810cd5-a284-441f-a2e0-f3f085382e62",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "57c9854c-982a-4a0e-8477-fb2ff5e4aac2",
+          "frames": [
+            {
+              "id": "fea0c0dd-50bc-4b60-9fef-a7dfbac1188a",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "163a969c-92db-4cc6-8cc3-4e7de7534453",
+          "frames": [
+            {
+              "id": "be22b621-b4d4-43f3-b1c2-cdf2b7f16fff",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "f1d8b95b-34d0-45b9-972f-911e9bcb118a",
+          "frames": [
+            {
+              "id": "ee312bca-f8d5-4ac1-913f-f5792038ea35",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "201a7e78-ad49-4b65-a0c0-c4b73011626f",
+          "frames": [
+            {
+              "id": "a94b5d8c-c198-46ff-a187-fb978890ce0c",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "4fc6cbfa-dc15-4952-a970-10735ac33752",
+          "frames": [
+            {
+              "id": "fea422e7-0ac8-4c1f-a11e-ef3cbf55f080",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "0ea1f8ca-72a5-4135-8126-14df7e8d2752",
+          "frames": [
+            {
+              "id": "8f5d8eeb-5a0d-4b97-943e-e4989cffbd6c",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "b139fa3d-3d05-4709-a4e2-c8ed9690e08c",
+          "frames": [
+            {
+              "id": "e08d6b14-3336-45dd-9f2c-4966ff6766cc",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "9ad847c2-8340-428c-b99d-a440a99b947e",
+          "frames": [
+            {
+              "id": "f1cbf595-8a2a-4954-87eb-cec2b461b643",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "robotsandsheetmusic.png",
+  "width": 64,
+  "height": 64,
+  "checksum": "5761ac6090dce45eab10fb1b03bdebf48d2bda14"
+}

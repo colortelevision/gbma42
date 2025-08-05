@@ -1,0 +1,127 @@
+{
+  "_resourceType": "sprite",
+  "id": "d67a84d9-f77e-4e88-8cdc-04e954be7668",
+  "name": "25tagz/fossil",
+  "symbol": "sprite_25tagz_fossil",
+  "states": [
+    {
+      "id": "c6f1fd1f-63f1-4669-b122-6e2d6fe215ad",
+      "name": "",
+      "animationType": "fixed",
+      "flipLeft": false,
+      "animations": [
+        {
+          "id": "e31a377a-13f7-480d-af90-0bf1dabf71d7",
+          "frames": [
+            {
+              "id": "76d6cb1f-6c06-4a07-957e-eeebae794ac4",
+              "tiles": [
+                {
+                  "id": "d3117085-7beb-4b72-b7be-568b8941b283",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 0,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "c34b763b-3107-4389-8c35-72297db0192f",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 8,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "52d42f9b-7bb2-4fec-80d0-89b10a2bd320",
+          "frames": [
+            {
+              "id": "4575f911-c5f9-40ae-9578-3fd2c7127f69",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "ee0f61f7-d8db-4b35-8479-768f1ae0d862",
+          "frames": [
+            {
+              "id": "cc0fdd4f-9664-4293-962c-037c67d1f4bb",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "3867ab22-34dd-4613-ab5a-7ac32fe1be8f",
+          "frames": [
+            {
+              "id": "5f879b91-0e39-4cf1-a635-254935d66707",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "d4816dd1-699b-48b2-9ba1-f1eabd916a61",
+          "frames": [
+            {
+              "id": "2113deef-8b9a-4834-82b6-f1a07f00f745",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "cd6051c3-0ed5-46c1-98d4-6c1bdf218e83",
+          "frames": [
+            {
+              "id": "826369cd-3daf-4783-a0d7-22277955b751",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "05a9bca9-3ee7-4a98-b152-8ff2aa94a90a",
+          "frames": [
+            {
+              "id": "c63ef9ff-0d0e-43b5-9351-3c133d31f5c6",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "e623417d-8e8a-41d2-a8e1-733e98978b5d",
+          "frames": [
+            {
+              "id": "cb3cfa85-c76a-4cd8-a577-d674dd24b927",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 2,
+  "canvasWidth": 16,
+  "canvasHeight": 16,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "25tagz/fossil.png",
+  "width": 16,
+  "height": 16,
+  "checksum": "d356279761460fe32d6de7372b4bafdfb6ff6f46"
+}

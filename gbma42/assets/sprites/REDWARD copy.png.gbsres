@@ -1,0 +1,158 @@
+{
+  "_resourceType": "sprite",
+  "id": "7427924d-a0f5-4eba-8193-efaf7ae3d00e",
+  "name": "REDWARD copy",
+  "symbol": "sprite_redward_copy",
+  "states": [
+    {
+      "id": "abb4e2ee-da8f-428e-9772-f6fb66312dde",
+      "name": "",
+      "animationType": "fixed",
+      "flipLeft": false,
+      "animations": [
+        {
+          "id": "34283544-deac-4b36-a48c-98e937d951fc",
+          "frames": [
+            {
+              "id": "d8ad3c4c-f286-4089-af05-3b8280bd7b15",
+              "tiles": [
+                {
+                  "id": "dcae9d27-d1cb-4cc6-b369-4039e24719ac",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 0,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "a78277bf-893c-4c7d-a98d-bc3e2416f458",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 8,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            },
+            {
+              "id": "632fb6bd-1c6c-40e9-95e7-c5b48943a4c5",
+              "tiles": [
+                {
+                  "id": "a3339db4-470d-43fa-b092-c32b73b3e97b",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 16,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "436c857c-94fb-4331-b04c-1380823092c9",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 24,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "30a133f5-b6ba-4064-92ce-01ea3c0f2e60",
+          "frames": [
+            {
+              "id": "30c35ab2-9009-46d8-85f8-fd60e60c7a21",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "ee3965a6-f919-4f3a-b8b8-baeb41eb6abb",
+          "frames": [
+            {
+              "id": "5479d92b-5cad-4ee9-9b19-b40fcd53c170",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "b5518fae-a4af-48fb-bb50-a96fc809daef",
+          "frames": [
+            {
+              "id": "bc0fe9c6-f648-49ae-bbc0-f713f81f5b7f",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "1434e312-dec0-4eda-b628-bf9ea0db2153",
+          "frames": [
+            {
+              "id": "5aa16e49-4c61-4791-bb17-5c617fd155c1",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "65d1cb03-b97f-495e-9b48-db7949225d60",
+          "frames": [
+            {
+              "id": "44596362-42dd-4682-a7fb-c8f5e32e8b9d",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "356fa578-61fb-471e-b53e-40fd11f3e629",
+          "frames": [
+            {
+              "id": "7837a544-6318-4056-bd81-b149e71614d9",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "4cd4572f-1955-4615-9c0d-540d33395996",
+          "frames": [
+            {
+              "id": "fe3e2fc3-f4f7-421f-aa16-9942a882419f",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 4,
+  "canvasWidth": 16,
+  "canvasHeight": 16,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "REDWARD copy.png",
+  "width": 32,
+  "height": 16,
+  "checksum": "ef47e6f2bebce78c29a292c5e6e956aab426db2a"
+}

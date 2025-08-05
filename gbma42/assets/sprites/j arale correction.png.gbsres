@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "5cf1795b-75d1-4929-8178-0a69b9cefbff",
+  "name": "j arale correction",
+  "symbol": "sprite_j_arale_correction",
+  "states": [
+    {
+      "id": "b5846711-8c25-4dbc-b51e-f5bc5b1d2630",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "88e0bd45-b236-4500-b667-35c921862e5c",
+          "frames": [
+            {
+              "id": "1e1c0a80-76bc-48f7-b67d-8d2e4964f18f",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "9ddd8fa3-b044-40bb-baed-a2ceaf2aeb2d",
+          "frames": [
+            {
+              "id": "0a073cb7-147b-4989-91bd-a5f79ebbb28b",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "e6010280-1cea-4e6c-93a6-ec561607b36c",
+          "frames": [
+            {
+              "id": "41475e84-c212-467f-a8c8-ca0acf74be77",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "5bcd9e1e-8309-455c-ac74-dec828f71840",
+          "frames": [
+            {
+              "id": "bce87867-2ba5-4f98-9be0-376f1ab213d2",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "2c5ef51b-7b2c-4463-b2b2-bef645f612fa",
+          "frames": [
+            {
+              "id": "c754c8e0-e86a-4ef5-a685-9fc247740e78",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "3eb37fee-70f2-4032-8b2c-c4240494b6f3",
+          "frames": [
+            {
+              "id": "6b1bf57e-c018-49fd-bb1d-d967f15c3f04",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "10c27e7a-9b91-48d2-abab-055598df9766",
+          "frames": [
+            {
+              "id": "5c418a9f-9768-4cf8-953e-827537d44d9a",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "f404a8dc-eab1-48d0-9e3a-c38c76f1f26c",
+          "frames": [
+            {
+              "id": "5c64aadb-ef9f-493c-8980-873bb048e0e6",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "j arale correction.png",
+  "width": 200,
+  "height": 50,
+  "checksum": "f4c719eced5254e3492dfa17fa7aaf426f8b7bd0"
+}

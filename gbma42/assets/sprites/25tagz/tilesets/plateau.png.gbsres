@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "e7829fc7-052d-4fbe-a9d3-f2a7c398301a",
+  "name": "25tagz/tilesets/plateau",
+  "symbol": "sprite_25tagz_tilesets_plat",
+  "states": [
+    {
+      "id": "3c45bc93-d41e-4d1d-9f38-7bae7be8ad1f",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "f4c71eb7-81a5-4785-8d62-9a85c3b89c20",
+          "frames": [
+            {
+              "id": "a73997ce-1950-4a36-801a-64efe764d5d1",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "75ed8abb-4a18-4728-aa33-760420514f48",
+          "frames": [
+            {
+              "id": "2b2ea930-c8f4-4272-b752-e86bd7e5637b",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "0d05ab71-57a7-4d6f-adaa-91801631c7c7",
+          "frames": [
+            {
+              "id": "74e50332-f357-4408-ab01-36190caa7da0",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "d5fb16b7-da18-4f87-81b6-f1b7d2807153",
+          "frames": [
+            {
+              "id": "6d770d68-e964-46f4-b2d4-9e967c64da18",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "bfa0eb98-d3ca-4814-b253-a5c330af7225",
+          "frames": [
+            {
+              "id": "d22d539c-5722-4738-bda4-cdd109c65a94",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "857e15d3-794f-4d2c-aa78-b2d299fa8553",
+          "frames": [
+            {
+              "id": "287c8ef7-2403-4719-9088-392a241b383d",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "54123a36-4ae5-4bbe-abcf-44dec71e9604",
+          "frames": [
+            {
+              "id": "58623276-dfe2-4b99-bfb2-20dc7345802c",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "a0c54db3-1541-4f7f-800f-bd271ef9c96d",
+          "frames": [
+            {
+              "id": "c7c42839-23ef-4fed-8af3-4692a020ca4f",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "25tagz/tilesets/plateau.png",
+  "width": 128,
+  "height": 40,
+  "checksum": "8867ccd957f99d5482513cddd12dcb62b2c2e956"
+}

@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "929fd167-f15e-4f42-9d85-98e220d32cc9",
+  "name": "UNT_110122 x4 portraits and doodies",
+  "symbol": "sprite_unt_110122_x4_portra",
+  "states": [
+    {
+      "id": "faeee4c7-ee83-4667-bc92-e214f44f51d0",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "3c801ff2-6d8b-4fb8-abcd-012f90a2d71a",
+          "frames": [
+            {
+              "id": "fa3aa62c-b7fd-45b4-b6ed-6fdcf6afcf21",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "e3b4a3af-9ffd-4a0b-a113-9ea916c41a24",
+          "frames": [
+            {
+              "id": "f7c0448a-4e43-4d0b-a404-a6e7d164b0b6",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "b2322b5b-f41d-4317-aafc-d67147cf31cd",
+          "frames": [
+            {
+              "id": "1afcedf9-5025-470e-9236-8dfc1c70a1d8",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "4a23246f-9fe0-415a-8c51-e21bbedad14d",
+          "frames": [
+            {
+              "id": "5e424070-1af9-4059-aa4e-001093aaca45",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "5f2e24eb-0363-472e-beb5-32ccdd7121ba",
+          "frames": [
+            {
+              "id": "1d173f51-8168-4110-bedf-f338de218dcf",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "768f11a9-8ed2-4be1-9d8c-d8cc7a6b37da",
+          "frames": [
+            {
+              "id": "84af6193-41ff-45a1-8592-f8c0a920fdee",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "82a2fe14-623e-47e5-96e9-c48b1f76dce8",
+          "frames": [
+            {
+              "id": "5eecfeb7-3452-44b5-a499-e57d73e6df7a",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "c7db9d2c-81f7-4536-aa1c-cbf8dc9309a2",
+          "frames": [
+            {
+              "id": "2f74c1c3-bbd3-4cd3-90a2-e7a8c6983601",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "UNT_110122 x4 portraits and doodies.png",
+  "width": 160,
+  "height": 144,
+  "checksum": "e16fd45f5ec535ae85a1610d935e2a2289ec484b"
+}

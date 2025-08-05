@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "54de3eed-f911-4fc9-9017-a629b3c1d977",
+  "name": "tv",
+  "symbol": "sprite_tv",
+  "states": [
+    {
+      "id": "f7860d93-a9d9-4d36-ad7f-68a40a350449",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "5d64fc69-67d4-42cc-ae72-beb37ed89f87",
+          "frames": [
+            {
+              "id": "7180db82-e471-48fc-bec5-d0a348b62c3b",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "92ba1b64-2823-4bc5-a719-0fc7692a3c9f",
+          "frames": [
+            {
+              "id": "7cb37436-52ec-4b18-b42d-9b3ebb7a5076",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "818ea361-b0e4-45a2-919e-84cb78fbf4fa",
+          "frames": [
+            {
+              "id": "689592dd-1cb0-4319-9028-48a8cd7fa847",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "e5c650c8-79fd-4d3a-ac64-4f63c69f15f0",
+          "frames": [
+            {
+              "id": "a92d64e7-04b9-4bc6-941a-8a71869b5144",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "bbbcc9d0-6c1e-4eeb-ab74-70bd63ae5e9d",
+          "frames": [
+            {
+              "id": "0eb1a676-4fed-4095-8729-1240162ba972",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "efb62c1c-5285-4ffa-9f8c-82ec6e4bcb48",
+          "frames": [
+            {
+              "id": "58c79f2e-512d-484f-b1f1-8f9468ee3654",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "14cad395-4568-420d-9606-1067804349f6",
+          "frames": [
+            {
+              "id": "8b4214bd-4f12-44c8-8f65-e94ecc983745",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "aea6590c-1506-46a5-8828-c8a906fd7a48",
+          "frames": [
+            {
+              "id": "73a6f3aa-5b23-4fd4-b2ee-01bc69eb1537",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "tv.png",
+  "width": 32,
+  "height": 32,
+  "checksum": "fc9e805884b0df6cbc91125090e63d8270356334"
+}

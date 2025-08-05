@@ -1,0 +1,12 @@
+{
+  "_resourceType": "background",
+  "id": "7c47278a-8071-487b-a54a-1e2df0dd7425",
+  "name": "sp404test",
+  "symbol": "bg_sp404test",
+  "tileColors": "",
+  "filename": "sp404test.png",
+  "width": 20,
+  "height": 30,
+  "imageWidth": 160,
+  "imageHeight": 240
+}

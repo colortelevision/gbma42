@@ -1,0 +1,12 @@
+{
+  "_resourceType": "background",
+  "id": "130aaef3-ed71-44c7-a90b-fe0eb6df6f6c",
+  "name": "altergb",
+  "symbol": "bg_altergb",
+  "tileColors": "",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144,
+  "filename": "altergb.png"
+}

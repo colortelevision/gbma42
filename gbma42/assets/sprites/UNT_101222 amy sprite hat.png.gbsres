@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "9d4febc8-eff6-4833-be2e-e8dbfa4e9cae",
+  "name": "UNT_101222 amy sprite hat",
+  "symbol": "sprite_unt_101222_amy_sprit",
+  "states": [
+    {
+      "id": "7d0fb7ef-9a7b-4ab9-beea-5d3d62d5441c",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "a8ea2ba9-9e80-4330-8986-27c980c95cbd",
+          "frames": [
+            {
+              "id": "03c646d0-8812-4baf-82e3-0bf9e3ce9a8d",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "11e40d4e-3ef2-495c-acd3-42c35e13df3c",
+          "frames": [
+            {
+              "id": "19c6930c-8554-4cef-991e-2b82f181a5cb",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "75853bad-c76e-42c6-ab74-bfa6c9cd37e1",
+          "frames": [
+            {
+              "id": "356ef2b9-6f0b-4ab3-9de6-19b55c2ef109",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "7be510b3-fb8a-4780-82e0-4b06d1cbe699",
+          "frames": [
+            {
+              "id": "119dc420-eab4-4fb7-bdf2-25cf7f74175d",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "51d21f9a-e822-42ca-9443-53e294dde471",
+          "frames": [
+            {
+              "id": "87c0194d-8e0e-4c06-86ed-b33c354c5177",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "7534a3d0-f0bc-4ba8-990a-48fde5fcfd4f",
+          "frames": [
+            {
+              "id": "06673fed-7c0c-4884-9dee-9fbf23cdd932",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "ece7e0a1-85c2-4b33-879a-9ef231ab346c",
+          "frames": [
+            {
+              "id": "7a84b628-c9e6-4585-9736-dffd75055cdc",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "c767ed10-e82b-4f01-a5c6-6bca910c401d",
+          "frames": [
+            {
+              "id": "631edb40-307a-449a-80dc-d75ed3e11770",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "UNT_101222 amy sprite hat.png",
+  "width": 36,
+  "height": 62,
+  "checksum": "7e23c50ec7daa2a6ae1204cd19dd927bcdf0a6a1"
+}

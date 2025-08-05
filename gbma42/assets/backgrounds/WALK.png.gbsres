@@ -1,0 +1,12 @@
+{
+  "_resourceType": "background",
+  "id": "ad11df13-4c81-4ebc-b281-6b3ff33bb667",
+  "name": "WALK",
+  "symbol": "bg_walk",
+  "tileColors": "",
+  "filename": "WALK.png",
+  "width": 255,
+  "height": 18,
+  "imageWidth": 2040,
+  "imageHeight": 144
+}

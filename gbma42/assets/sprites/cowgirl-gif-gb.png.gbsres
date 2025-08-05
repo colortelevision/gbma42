@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "38459dfd-8f75-4171-92b8-914b6db6c62d",
+  "name": "cowgirl-gif-gb",
+  "symbol": "sprite_cowgirl_gif_gb",
+  "states": [
+    {
+      "id": "eb9c6673-641d-4d8d-b757-061ed10e4f95",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "85d9d998-8cca-4c57-966b-4b9a7b3649bd",
+          "frames": [
+            {
+              "id": "f9bf4b44-9b6b-44c4-b739-6bee47b95923",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "082e5b2e-433e-445c-8f2b-07ad515f6018",
+          "frames": [
+            {
+              "id": "b74c249b-1688-4d7f-a237-a5d308d4ebde",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "99a67dc3-f336-4fcc-9dc7-f016bfb9ac8e",
+          "frames": [
+            {
+              "id": "f1144741-427b-4af4-9f6b-b183d4a5833b",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "d42cf185-d80b-47b8-aa51-be5e33a390eb",
+          "frames": [
+            {
+              "id": "36fdcdd6-1391-418a-97bd-413102f74cce",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "df48227b-56db-4c02-b247-32197e11ac21",
+          "frames": [
+            {
+              "id": "bbee4b11-714a-4aba-8be7-03af5e311201",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "4969df92-999b-4ff6-a9e3-198f47f73954",
+          "frames": [
+            {
+              "id": "060dfac2-bdd0-4a28-95b9-0933c01f919a",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "1a22c89d-b56a-4cbf-8301-875f2326d4da",
+          "frames": [
+            {
+              "id": "5249c03f-54e6-4f7e-a301-f792730e3340",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "949fc69c-6db6-4006-98bc-3e10109fb713",
+          "frames": [
+            {
+              "id": "32c2f076-07b0-4795-b807-1233b6096652",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "cowgirl-gif-gb.png",
+  "width": 96,
+  "height": 96,
+  "checksum": "0b6f031cb19860b892ec7160b0aeb49e9d06f3ff"
+}

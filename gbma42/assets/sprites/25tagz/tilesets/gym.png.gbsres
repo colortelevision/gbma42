@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "c89be1f0-4516-4a41-8b05-8585c5446356",
+  "name": "25tagz/tilesets/gym",
+  "symbol": "sprite_25tagz_tilesets_gym",
+  "states": [
+    {
+      "id": "5cfea732-11eb-4c8d-8a87-6cac2044f1f0",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "f025de7d-f95f-45aa-a96e-78e9fb9ca036",
+          "frames": [
+            {
+              "id": "ff4978cf-202c-4dce-a645-07ca598d8529",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "37ea30b1-40f9-4aa4-a26e-bca6698578ce",
+          "frames": [
+            {
+              "id": "ef0e9246-1af6-4558-91a3-d70db80a7b01",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "623d26bc-a5aa-4ee5-a3a0-94eb2e385725",
+          "frames": [
+            {
+              "id": "773ca00e-00d6-4caa-b3f9-1fa877b577a6",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "b342f87d-d279-4e8c-ac0c-ace4c2a05d99",
+          "frames": [
+            {
+              "id": "b7f3e73c-4300-4384-80db-489e536fb96c",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "bfe8f6e4-b9be-474e-a5ac-d0d841a1782d",
+          "frames": [
+            {
+              "id": "92a3bcce-1d4c-4398-905f-b6d105b68e3a",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "56aae2d6-ffba-4c57-b28c-8a35e90effb8",
+          "frames": [
+            {
+              "id": "d26b07df-8ff5-43e6-a9d5-8393a50ff22b",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "de0b2890-f19a-49a5-98fd-e061f921c01a",
+          "frames": [
+            {
+              "id": "dd8defb2-e53e-4aa3-8b16-53ace7095c6c",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "5c337811-5329-4da3-9ea0-b31997ad90a7",
+          "frames": [
+            {
+              "id": "6749800a-c7fd-437f-8ace-b921866d426a",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "25tagz/tilesets/gym.png",
+  "width": 128,
+  "height": 48,
+  "checksum": "bd0cd62ccc3d44ea69b3555270caaefa60a15549"
+}

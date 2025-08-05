@@ -1,0 +1,12 @@
+{
+  "_resourceType": "background",
+  "id": "b457bb13-f1f1-4222-9983-1e1d4e3cf58b",
+  "name": "launch_site",
+  "symbol": "bg_launch_site",
+  "tileColors": "",
+  "filename": "launch_site.png",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144
+}

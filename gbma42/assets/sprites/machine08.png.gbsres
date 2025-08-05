@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "19b03a35-febd-4a82-aded-d5a4864dd84a",
+  "name": "machine08",
+  "symbol": "sprite_machine08",
+  "states": [
+    {
+      "id": "d6e9256c-875e-4ccd-8cdb-f800179ece71",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "3f8512d9-cd0c-421b-afc5-361673b10c96",
+          "frames": [
+            {
+              "id": "eda5a4b5-08a8-4930-bc22-0ac9c14ad801",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "ef95b18d-6e07-45e4-bc0c-7165883c26e2",
+          "frames": [
+            {
+              "id": "68f40b48-0a50-41dd-a7b6-eb3ca613937a",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "d506c6a5-da5b-4d45-88b4-feb3407bdaa1",
+          "frames": [
+            {
+              "id": "941fa3d1-b0a4-4e29-a683-0e0441a0fe66",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "f5076ee5-40dd-408b-a650-20325668b3cf",
+          "frames": [
+            {
+              "id": "252c5a48-58f2-4f6b-8534-fca55e7ac683",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "163c53bb-2860-4a28-8e0a-dee1de4ab831",
+          "frames": [
+            {
+              "id": "578369ae-6c46-41fd-9422-99fa9be49766",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "79eeb791-a8ae-4962-8ed7-f4794452dfa5",
+          "frames": [
+            {
+              "id": "a8f4adf4-cc52-4201-b16a-69db0e49076b",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "950aad64-8ea5-4ea6-bc81-07f74c1f4592",
+          "frames": [
+            {
+              "id": "3df846f9-2763-420a-9a10-4889264f7014",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "cbc08eb3-2a01-4b48-8786-e779ccbd76e5",
+          "frames": [
+            {
+              "id": "8444015c-2690-4b67-b03d-d8abe4cd10d3",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "machine08.png",
+  "width": 64,
+  "height": 32,
+  "checksum": "1efdf257edf31e91c3eb089d836fab3510287113"
+}

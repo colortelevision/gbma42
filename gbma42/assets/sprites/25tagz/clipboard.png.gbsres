@@ -1,0 +1,127 @@
+{
+  "_resourceType": "sprite",
+  "id": "3f1f740d-7946-4176-9fd4-439898338eb4",
+  "name": "25tagz/clipboard",
+  "symbol": "sprite_25tagz_clipboard",
+  "states": [
+    {
+      "id": "edd8c30b-53c7-4e33-982b-7292bc423eaf",
+      "name": "",
+      "animationType": "fixed",
+      "flipLeft": false,
+      "animations": [
+        {
+          "id": "3be08cfe-d0f3-4704-a5cb-02fc12382be3",
+          "frames": [
+            {
+              "id": "175e8dad-e453-4c2b-85d1-781b96b582f8",
+              "tiles": [
+                {
+                  "id": "f18ac849-5943-418b-bf74-dcdf6647d374",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 0,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "9d923e6c-985d-4be6-9d14-546e34191959",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 8,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "4490e343-ef8f-4f86-a512-6e116b66b49d",
+          "frames": [
+            {
+              "id": "04317309-2cf6-4fa7-b98b-8dd7fc2b8c99",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "7148b62d-2f20-440a-8e3c-3cafce83a8cf",
+          "frames": [
+            {
+              "id": "7617653f-545a-436f-9de8-825849866ffa",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "8d5ea85a-6870-436f-9be5-dc6c945dba63",
+          "frames": [
+            {
+              "id": "dac94aa9-6231-4c0f-963c-027dd83e5001",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "390f32e3-49a1-4eac-b67d-163f1d5f7c5d",
+          "frames": [
+            {
+              "id": "131acba6-9114-490b-8f90-bfb941ddf6e6",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "52ff5027-13da-48a9-bad3-669a23df9d29",
+          "frames": [
+            {
+              "id": "5420a635-9f42-4a62-bda2-0fdc3cb643f1",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "5431aece-4d72-4ecf-b200-3495d795c27c",
+          "frames": [
+            {
+              "id": "8964b75a-7832-42e5-b280-bb1fec4d953c",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "b4775fa4-2d91-4abc-ac0a-25608f2036b1",
+          "frames": [
+            {
+              "id": "b85f6489-0ff1-4e41-b4c6-926cd9be8169",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 2,
+  "canvasWidth": 16,
+  "canvasHeight": 16,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "25tagz/clipboard.png",
+  "width": 16,
+  "height": 16,
+  "checksum": "19a1004da868d64f67f3d9338e6ae92a204c453d"
+}

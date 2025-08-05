@@ -1,0 +1,12 @@
+{
+  "_resourceType": "background",
+  "id": "57d8096d-ba8c-41c9-8748-f110596e966a",
+  "name": "leaving_earth",
+  "symbol": "bg_leaving_earth",
+  "tileColors": "",
+  "filename": "leaving_earth.png",
+  "width": 255,
+  "height": 18,
+  "imageWidth": 2040,
+  "imageHeight": 144
+}

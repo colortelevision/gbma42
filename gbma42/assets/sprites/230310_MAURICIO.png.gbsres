@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "17b9622d-1d40-4077-8c21-db5b523c54ae",
+  "name": "230310_MAURICIO",
+  "symbol": "sprite_230310_mauricio",
+  "states": [
+    {
+      "id": "dc5bc0d8-79bb-4eaf-83cf-ad1dd660c0a7",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "23045974-8fec-4db6-9b68-03d32cd14205",
+          "frames": [
+            {
+              "id": "0060b3eb-6b39-4dff-95bf-62beb0db793c",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "d0a48d06-bf6e-42eb-b364-37ddc74aeaa8",
+          "frames": [
+            {
+              "id": "e9c2f9f1-a128-427b-bc59-03bc15d4ee31",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "31973e7e-8406-43fe-a6e0-f7cd1457602c",
+          "frames": [
+            {
+              "id": "0f64b1d8-9497-4565-8ef3-ecfa2465b872",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "fb509474-6b4e-4563-8e16-71b52e71ac20",
+          "frames": [
+            {
+              "id": "f68e47f2-8044-468e-94c0-f33cac314424",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "dbe50442-b65a-4b31-9afb-d76376d0ad61",
+          "frames": [
+            {
+              "id": "4adafdf2-7e3a-48d5-9680-dfbe1673c576",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "129dcbc1-28ff-4d90-83cf-47d074ebc177",
+          "frames": [
+            {
+              "id": "ceabc4a9-365b-49d0-a8b5-ab9afc2fca92",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "2838a8ef-af2c-4c2a-b937-844300c4e595",
+          "frames": [
+            {
+              "id": "5af02d8f-85bb-4913-a5a0-d80ce1421646",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "3c48da0d-629e-41c5-9203-5c4d2038bf8e",
+          "frames": [
+            {
+              "id": "5ba05fcc-b456-4d15-8e7a-39590356e86e",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "230310_MAURICIO.png",
+  "width": 40,
+  "height": 40,
+  "checksum": "bf4c669578bf03ce016ad8c9525f2ca7c981a3cc"
+}

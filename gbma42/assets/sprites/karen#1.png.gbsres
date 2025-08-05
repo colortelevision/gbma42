@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "8ddcf760-c849-4f65-93b0-37e003ca1287",
+  "name": "karen#1",
+  "symbol": "sprite_karen_1",
+  "states": [
+    {
+      "id": "777046ca-7354-4a25-84e1-e1b224f91b49",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "cc26e743-02a6-49d2-9c80-4e94a790fc82",
+          "frames": [
+            {
+              "id": "c71609e7-a713-4156-aa57-715293df6c66",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "4449a316-dd50-4e0f-8880-ba0189ad81eb",
+          "frames": [
+            {
+              "id": "a125a457-0af9-49b1-95c7-4ad5d1ee64fb",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "e9570d96-996d-4973-bff4-d36bd684a9f7",
+          "frames": [
+            {
+              "id": "b7c1253d-2819-4f17-8d1a-d9f6c8116bf0",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "ce87568a-eaa2-4d3f-b9e3-a166df692a3f",
+          "frames": [
+            {
+              "id": "7126528c-c3ab-4807-8db8-7bf82a3be9dc",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "649a6526-8807-45f6-8860-1f1a2dddeacc",
+          "frames": [
+            {
+              "id": "565ccf7e-a038-47bd-992f-c5b093904e7d",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "74073e40-7236-4d6a-819b-7ff34d658122",
+          "frames": [
+            {
+              "id": "8ee06fad-3484-466c-8cea-3ffc7fd5018a",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "a7a03dfa-1a0b-451b-afca-be50e101f1f2",
+          "frames": [
+            {
+              "id": "dee4f141-ed71-4529-82ba-99c6e0726cf6",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "a3889aae-dca2-4913-a3e9-2b0f07087b3d",
+          "frames": [
+            {
+              "id": "a7922f62-62c7-4e7d-bf34-6e96576467eb",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "karen#1.png",
+  "width": 16,
+  "height": 48,
+  "checksum": "6bf9e0abe31935b1058a8a76871ba2ccf241ae7c"
+}

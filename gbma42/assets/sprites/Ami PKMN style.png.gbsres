@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "0e431ca5-aac0-4581-ab18-dfe1f827d55b",
+  "name": "Ami PKMN style",
+  "symbol": "sprite_ami_pkmn_style",
+  "states": [
+    {
+      "id": "cc46c260-9e5d-420b-a3ae-fa32c67b2b80",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "2ba0d05f-7a2e-419a-9cf4-7606f7d9feb4",
+          "frames": [
+            {
+              "id": "70d8a3d2-5024-469c-898e-03a27a1fb5bf",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "722ba6c3-6359-4270-bc01-edde92dfdabc",
+          "frames": [
+            {
+              "id": "05aa7bee-40c0-43e4-8f5a-2919ba060903",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "fe01c865-faba-49e1-a2d4-d0dfffa3d3e7",
+          "frames": [
+            {
+              "id": "bf12c02f-2a8f-46be-9bf1-fc87aa4a3aaa",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "c2948b06-9eee-496d-b52f-a9aa74c7ba27",
+          "frames": [
+            {
+              "id": "d2d078cf-9991-4e08-b8f0-887ce0e2fe6c",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "94dfc954-d4c3-44a6-8771-b3667186d54a",
+          "frames": [
+            {
+              "id": "f2858f8d-bbac-46c6-b38c-251ab64fad85",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "f9f8d846-a85d-43ca-89f4-731c57da330b",
+          "frames": [
+            {
+              "id": "00e68914-8121-4aab-84a9-00052fd8a069",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "c6f12106-3447-480a-b8ff-a641594618b6",
+          "frames": [
+            {
+              "id": "8233ee1e-2ac8-4d65-9693-86db77403630",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "ca05d818-2602-4209-8aea-6d4728bd0264",
+          "frames": [
+            {
+              "id": "f4337196-387a-418e-b052-e6ab28922b90",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "Ami PKMN style.png",
+  "width": 34,
+  "height": 53,
+  "checksum": "73d11a810a6493cb664406e9b3e1f5d9f5c26df1"
+}

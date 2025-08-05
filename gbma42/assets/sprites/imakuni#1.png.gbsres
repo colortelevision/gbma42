@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "a5f7b886-0fef-49e8-b83a-81b9a8074799",
+  "name": "imakuni#1",
+  "symbol": "sprite_imakuni_1",
+  "states": [
+    {
+      "id": "e18f0400-37e3-4b24-b94f-659e0278fdd3",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "ad66eff0-57ef-474c-b763-b6ce0bb3f8d4",
+          "frames": [
+            {
+              "id": "4e60e205-99a4-4c0e-8197-fead8d17871f",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "af598318-76f2-4fa6-857e-859f592f3ee2",
+          "frames": [
+            {
+              "id": "3169a610-137e-42b7-b72b-fb2a5b854017",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "05eed61c-0de3-45f6-8f3b-c43b6cbd2787",
+          "frames": [
+            {
+              "id": "eda80b1a-91c4-4166-b48e-42adf54bc2b2",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "8cea629a-47ca-480c-b36f-19332e71d670",
+          "frames": [
+            {
+              "id": "7110bb57-5609-4eec-a185-1edfbfa51f9d",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "cacaac58-2186-48ea-b317-701f20bbf5cb",
+          "frames": [
+            {
+              "id": "7748099b-c6ae-4b0c-8959-08a9456b24bb",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "68deb2da-6c64-4f65-ac34-bd06159aa67a",
+          "frames": [
+            {
+              "id": "7f6cac7e-5a55-4ab9-843b-a5692535fca0",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "31271a9f-95c6-4c99-abde-04700e1617dd",
+          "frames": [
+            {
+              "id": "a1079b83-04d3-423a-99a8-5ab729ba0269",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "5abf91ca-cb96-4fc7-beb7-2e014fdbbd58",
+          "frames": [
+            {
+              "id": "6a320ef9-cc90-4c5a-af18-4e03b117f41d",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "imakuni#1.png",
+  "width": 16,
+  "height": 96,
+  "checksum": "2398daf377b75a7795edbd68190d25cf1edda9b3"
+}

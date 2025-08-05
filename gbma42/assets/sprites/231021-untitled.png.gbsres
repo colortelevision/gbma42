@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "31ac80f0-ffbd-4adb-94de-78153f9b1116",
+  "name": "231021-untitled",
+  "symbol": "sprite_231021_untitled",
+  "states": [
+    {
+      "id": "fa2f8038-904e-4a5e-9d9e-cde2caafe2c9",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "968c4cdb-d177-4150-9227-858100e7aaa2",
+          "frames": [
+            {
+              "id": "f755ff23-81aa-4801-b17c-7b021c0d38e0",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "411f51bb-551a-4d2d-8767-465bb727ff0f",
+          "frames": [
+            {
+              "id": "2e90a6d1-4810-4804-ba59-02c07eafb700",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "2d9ae2ba-d726-42d8-9611-06e0b1bb548d",
+          "frames": [
+            {
+              "id": "23d8a835-6838-4cec-a63c-9b4913fd6353",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "657539c0-528a-4f51-8565-ad273a1b4254",
+          "frames": [
+            {
+              "id": "1d26a424-7d27-40fb-9d9d-dd1ea7ca54da",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "780d4ee1-005a-4d3b-ae7c-a7aaafdb7e21",
+          "frames": [
+            {
+              "id": "77167fe2-f832-4c7b-b908-68c6710b0c3b",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "4c12b456-e0ec-4d04-b35e-04bb1af5d8bd",
+          "frames": [
+            {
+              "id": "aa62b87e-cf34-4bb0-8b1e-500a1cc7c5ed",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "11c66715-8380-4e82-b1bf-642010f84fef",
+          "frames": [
+            {
+              "id": "3a833abf-21fb-4496-b777-0976f3fa6738",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "f84b46c5-ddd0-4b02-9744-04043c73cbac",
+          "frames": [
+            {
+              "id": "795a1377-3bbd-42cb-8073-720160ef2fe9",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "231021-untitled.png",
+  "width": 4961,
+  "height": 7016,
+  "checksum": "29ecf3cbbba40d052a63e4a4eb107ccfcdd52c18"
+}

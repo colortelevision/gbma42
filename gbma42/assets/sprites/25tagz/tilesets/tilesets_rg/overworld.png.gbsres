@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "5601d6b4-6fe2-408f-a9b6-5425f68d3be8",
+  "name": "25tagz/tilesets/tilesets_rg/overworld",
+  "symbol": "spritetagz_tilesets_tile_0",
+  "states": [
+    {
+      "id": "403491b5-a966-45fb-b4df-f5c15a6327bf",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "9fcd2a19-e2c4-4beb-ab61-9c7f7b30eb2b",
+          "frames": [
+            {
+              "id": "46368413-715b-4955-bb38-bfb487f0b7cf",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "edf701a9-8e22-498f-91cb-5956b925f6d9",
+          "frames": [
+            {
+              "id": "9b78f5eb-64eb-4351-af97-70254494cf56",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "fa94c6c9-6823-4e13-9532-f848d5a5ca6d",
+          "frames": [
+            {
+              "id": "2850ea9e-c41f-4556-99da-954e13abee3f",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "cb453b39-844b-431b-88bd-122200f5c097",
+          "frames": [
+            {
+              "id": "806b0033-6b2a-4d04-a63f-55bca8a13074",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "16f805f1-6897-4eb6-9309-a1980fa759eb",
+          "frames": [
+            {
+              "id": "c4417e1b-6d98-4f89-a4bf-18fa765ec7d8",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "9b6e6b76-a4ae-453b-8a4b-d668836737a6",
+          "frames": [
+            {
+              "id": "006b63e7-e87f-4196-93ea-f125e9557573",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "29e853d0-90f3-48dd-b92c-de4ac045a6f4",
+          "frames": [
+            {
+              "id": "b3391353-cae7-4b9b-838e-b3922773b069",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "d9735a47-1202-43bc-a14a-8c7929cd2b83",
+          "frames": [
+            {
+              "id": "50217f22-3f3f-4c4f-bf0d-abc8d3a53034",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "25tagz/tilesets/tilesets_rg/overworld.png",
+  "width": 128,
+  "height": 48,
+  "checksum": "32a999a347b4ee7626af93ee67760183dbf6227d"
+}

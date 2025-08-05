@@ -1,0 +1,12 @@
+{
+  "_resourceType": "background",
+  "id": "9dcc70d2-2bef-49f1-a89f-df3ba800f605",
+  "name": "ami2",
+  "symbol": "bg_ami2",
+  "tileColors": "",
+  "filename": "ami2.png",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144
+}

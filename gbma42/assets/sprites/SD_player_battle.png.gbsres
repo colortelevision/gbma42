@@ -1,0 +1,158 @@
+{
+  "_resourceType": "sprite",
+  "id": "0c0591dd-41a2-42d1-a347-d57ede5fe316",
+  "name": "SD_player_battle",
+  "symbol": "sprite_sd_player_battle",
+  "states": [
+    {
+      "id": "30ad5484-ba64-4f85-bc8e-4e12da0022c9",
+      "name": "",
+      "animationType": "fixed",
+      "flipLeft": false,
+      "animations": [
+        {
+          "id": "5fd63045-a41e-46ec-940a-45d492438c5d",
+          "frames": [
+            {
+              "id": "ac2daaea-28a4-4321-897f-71d4e9bdff65",
+              "tiles": [
+                {
+                  "id": "5994f2ee-55b9-4836-b5e2-f54dab7eddd5",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 0,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "b4a92f07-5f23-4b66-9a67-58da3e504aef",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 8,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            },
+            {
+              "id": "c6b3012b-d657-4e2b-be33-e35131a7a10b",
+              "tiles": [
+                {
+                  "id": "d293650b-882f-4303-8ba0-48b879a96187",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 16,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "cea4418c-a2cf-4539-8b79-7cbecb6a04f7",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 24,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "0d5eb63c-c02e-4f9b-bfd5-920f62566819",
+          "frames": [
+            {
+              "id": "ad17ff9c-42b8-4d08-a94a-f6e7a26ce266",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "30d749d7-8d4f-4f9e-ab86-b65a124c9b94",
+          "frames": [
+            {
+              "id": "1352ec85-71ea-4aa9-8961-8cb1b188e74f",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "aa417326-8e45-4855-975b-d74731233468",
+          "frames": [
+            {
+              "id": "7e60f8ed-2c38-4b98-a04b-4a3c0144a2db",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "1d0edca6-e512-4231-a6e5-ee1859b7ddc2",
+          "frames": [
+            {
+              "id": "c4cb165d-86a3-421e-a7da-d70cd938ee40",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "834962da-ba7a-4ba5-a4ee-e170bde94efd",
+          "frames": [
+            {
+              "id": "99e4b880-8130-4e4b-a6c5-2113685a7d10",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "a0cea2f5-5741-4eec-8d1d-91e8db180376",
+          "frames": [
+            {
+              "id": "ff954d37-4e24-4f74-ba61-3b8af54de1a5",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "0217b2f2-f9ae-407c-aac7-94f526b14644",
+          "frames": [
+            {
+              "id": "3db8cc91-dec2-41c3-a95d-1e4e8d5d0b33",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 2,
+  "canvasWidth": 16,
+  "canvasHeight": 16,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "SD_player_battle.png",
+  "width": 32,
+  "height": 16,
+  "checksum": "f296a1a7e70c526d19f47a0454f5e00c7aec29c6"
+}

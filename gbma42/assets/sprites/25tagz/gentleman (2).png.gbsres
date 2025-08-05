@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "0c106e4f-4ef2-4f96-8091-a61b9815fac5",
+  "name": "25tagz/gentleman (2)",
+  "symbol": "sprite_25tagz_gentleman_2_",
+  "states": [
+    {
+      "id": "3c7295be-a823-4c76-adc4-b086d2dd3a85",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "63a91556-bc04-4273-a38c-b48522ecb845",
+          "frames": [
+            {
+              "id": "f0716b71-4e65-461b-8b5a-da73b8c9c5b0",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "ef4d4423-1b00-4ea7-912b-5e08859a29e7",
+          "frames": [
+            {
+              "id": "27a56ff9-49bb-41f4-b218-cc4b4eca662f",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "4ba63e79-533e-4ba8-a171-d4450cfa694a",
+          "frames": [
+            {
+              "id": "4bb4daae-ae4e-41fe-b9e3-8aa16c24c9b6",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "248d8305-cb7a-4575-8d4e-769ed5929b4b",
+          "frames": [
+            {
+              "id": "6bff533c-833b-454a-90d7-459a1d006e78",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "99a3c6d3-d03c-4db1-9ae6-4a0d01b5146a",
+          "frames": [
+            {
+              "id": "a7f843c3-e771-46d1-ba7d-d14b2b0b5f76",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "bc18ff10-65a1-4492-953c-1884cc2dd789",
+          "frames": [
+            {
+              "id": "503658a2-5a2b-4bfb-99f8-a389a704261f",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "3e417fd9-31dc-4ddd-a461-a7f78af874a6",
+          "frames": [
+            {
+              "id": "f77ce512-4a88-4af5-933d-3a58e42962fd",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "1de4906d-a0be-4fd9-99e0-6dc3e15b7e03",
+          "frames": [
+            {
+              "id": "bb923e25-3dbc-4ef9-b56d-0f39cc142fbf",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "25tagz/gentleman (2).png",
+  "width": 56,
+  "height": 56,
+  "checksum": "a29c4b4890c03a0b3c05a3993201738db490fddd"
+}

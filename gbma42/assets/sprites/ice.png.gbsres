@@ -1,0 +1,127 @@
+{
+  "_resourceType": "sprite",
+  "id": "2e7c6dd7-7454-46cd-aacc-1621a1fcb387",
+  "name": "ice",
+  "symbol": "sprite_ice",
+  "states": [
+    {
+      "id": "1188ae8d-ada5-47e7-876c-12f5a77ca65c",
+      "name": "",
+      "animationType": "fixed",
+      "flipLeft": false,
+      "animations": [
+        {
+          "id": "f8f8210c-5c48-44e4-8afb-452fc23da0ea",
+          "frames": [
+            {
+              "id": "fb01d589-5c79-41e4-ad76-ff45341070e8",
+              "tiles": [
+                {
+                  "id": "eb103f16-2937-42f1-a371-a75e1c599783",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 0,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "e93daf06-0665-4b1e-94f9-4d70ef79106c",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 8,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "a5c61566-92d5-4de8-8811-00a0324ab7e1",
+          "frames": [
+            {
+              "id": "737447a4-dcab-411e-8c0d-533dea1d8b6e",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "02769f85-47a3-41a1-9be9-7976f2f8a327",
+          "frames": [
+            {
+              "id": "3af722f4-2093-436b-94ad-515418716ba4",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "12ca26a4-a96f-4f4d-bf1c-8cd5b9731811",
+          "frames": [
+            {
+              "id": "8196377b-bdd0-43ee-b28d-532599681495",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "b08a0bc2-dfff-4df5-ae50-c47bde5b24b6",
+          "frames": [
+            {
+              "id": "1573b019-90c3-4464-ba00-5577cd14c25b",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "d67c8a1a-1789-42d7-a062-89d7602dcb32",
+          "frames": [
+            {
+              "id": "0dce68cc-9beb-477a-8483-732813691a9c",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "056ce563-fda0-4075-8af5-a40e33ea199f",
+          "frames": [
+            {
+              "id": "9699a039-5424-4a55-8d8c-00f1fd1d7d73",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "8ee04b89-5314-4687-b744-8c3b3e38a42a",
+          "frames": [
+            {
+              "id": "b7edda68-18b3-404e-a8b4-96f0955b4f3a",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 2,
+  "canvasWidth": 16,
+  "canvasHeight": 16,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "ice.png",
+  "width": 16,
+  "height": 16,
+  "checksum": "e2bb5ba0ccb5b8d531b6afce09bf3b73d91971ea"
+}

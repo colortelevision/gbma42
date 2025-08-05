@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "c29c5b9c-6378-4764-9b04-8921368b6364",
+  "name": "25tagz/misty",
+  "symbol": "sprite_25tagz_misty",
+  "states": [
+    {
+      "id": "8456e7c7-be3b-43f0-a5ba-35d70eaa7a8f",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "a4a0f6fa-64b3-47ed-ab24-b2a33e1385d9",
+          "frames": [
+            {
+              "id": "8df2ac55-4f74-4387-827d-9614be13c5cd",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "2d280117-c576-481b-a978-296cd4d2d128",
+          "frames": [
+            {
+              "id": "7237ff5c-42ea-409c-b0e5-faa5c4923ffb",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "c3765c7a-fcbe-422a-ab28-91e8239b637a",
+          "frames": [
+            {
+              "id": "45d297ae-ca18-49ef-867e-9c27a32518ae",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "8e8b6926-cbf8-4ab2-b137-113d9a792a5a",
+          "frames": [
+            {
+              "id": "e65d0e4c-bfbe-4639-b522-23782a15f093",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "3c04f90e-90f4-4128-8a48-ef4195f459e8",
+          "frames": [
+            {
+              "id": "50df9714-5bdb-4ed4-982e-e588d17d30ea",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "f035e9a7-deb8-4aee-8b1e-7f478b4293a2",
+          "frames": [
+            {
+              "id": "337cef64-9c46-4eeb-8812-0c07d28391ea",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "ab096e06-49c5-4f45-ae7a-1eee93dbf366",
+          "frames": [
+            {
+              "id": "a2be7764-3076-4e6f-9b46-81e12e212ffc",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "d164ea6d-7e7c-4537-ae58-405e9289ac31",
+          "frames": [
+            {
+              "id": "5997e683-e807-4961-bcd9-8acd5e952390",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "25tagz/misty.png",
+  "width": 56,
+  "height": 56,
+  "checksum": "2a0e8a8a9c96bf166cbfd1e7809913fd2e6481a3"
+}

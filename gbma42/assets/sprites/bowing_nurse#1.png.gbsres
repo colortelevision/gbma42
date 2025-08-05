@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "0965c3ec-a737-4ae1-9043-3a2b29ab1579",
+  "name": "bowing_nurse#1",
+  "symbol": "sprite_bowing_nurse_1",
+  "states": [
+    {
+      "id": "38e613de-306b-4877-976f-864f641bcd17",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "ca4a05c9-c269-4373-ad53-3502a9aa3bcb",
+          "frames": [
+            {
+              "id": "85842cba-1093-42b3-8ece-c5fda2a80fdc",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "ae4a6640-679a-4830-8b7e-fa91cf891aef",
+          "frames": [
+            {
+              "id": "5424ebdc-62b1-4e43-8f80-1d5b33439c32",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "1a14bee5-077e-4827-ba8c-fef0d2fb7f0a",
+          "frames": [
+            {
+              "id": "779c0c03-17d1-4f9a-a3dd-6323f23bc0a6",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "f77d5dd2-679a-4140-b6fc-47b924aaf8b3",
+          "frames": [
+            {
+              "id": "3baa7847-8952-4985-abe3-c5dfb9a87a60",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "6bf86121-3a79-41ab-9132-7e504986a542",
+          "frames": [
+            {
+              "id": "e8f80c8c-8a6b-4da3-b13d-b32bd06a4b7f",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "bf73383c-93a8-460c-9566-fdf0291933a4",
+          "frames": [
+            {
+              "id": "db23aec3-82f0-4f7d-8476-b471ae8a7a1e",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "c228d1c5-41af-4359-bdcc-a55e319ff174",
+          "frames": [
+            {
+              "id": "039a07e9-d780-4b86-8aaf-2b044ff02068",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "35ace027-6f1e-4231-ae18-2727c03d6706",
+          "frames": [
+            {
+              "id": "27559da2-f0f7-4014-8de2-61cf0dabb5d3",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "bowing_nurse#1.png",
+  "width": 16,
+  "height": 48,
+  "checksum": "8c603307e146dfca29536999925614f38f6e139a"
+}

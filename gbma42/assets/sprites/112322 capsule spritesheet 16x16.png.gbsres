@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "121c8b2d-23d1-4e39-ba59-4f471a6faf98",
+  "name": "112322 capsule spritesheet 16x16",
+  "symbol": "sprite_112322_capsule_sprit",
+  "states": [
+    {
+      "id": "51ddfbc3-fcd1-4a85-919c-0c5c9c160e6f",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "ffefb211-f1ce-4da0-80f0-775a6c48a302",
+          "frames": [
+            {
+              "id": "655d60fd-90b2-4e19-8901-34e18900a92d",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "3cd9455b-a870-4111-9b22-26cdbf5324ca",
+          "frames": [
+            {
+              "id": "126b06c8-083b-41c4-8f55-711c6a49a211",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "84351421-dbc8-41a5-bd5d-5739248b1e31",
+          "frames": [
+            {
+              "id": "e493fe52-a32c-47d0-b9c8-424bf81f6b3a",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "e26f1d00-d655-49de-bbff-a2a44029e666",
+          "frames": [
+            {
+              "id": "6a8982a2-109a-4795-a55a-eaf6e6473e16",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "b0c839ab-8047-45e4-b8f1-511b699e542c",
+          "frames": [
+            {
+              "id": "476cfa69-c313-4eeb-9416-3c42da81db13",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "590265db-aac4-48c4-8bff-3fa844d0b8f9",
+          "frames": [
+            {
+              "id": "27ad4a4a-2a38-4b52-b496-97ad447dc8d3",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "30aa9774-2056-48da-945d-002048b46aad",
+          "frames": [
+            {
+              "id": "c29fcd08-58ab-4c57-8b35-0b79203327fd",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "eb87aa39-f5d5-47ee-b9f1-42e4b8b4ebc2",
+          "frames": [
+            {
+              "id": "a06f3fd9-0c52-4039-aa80-986d7a31c2ba",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "112322 capsule spritesheet 16x16.png",
+  "width": 80,
+  "height": 48,
+  "checksum": "d3212f47b75bafa1f17e5606fbc23347ff98328f"
+}

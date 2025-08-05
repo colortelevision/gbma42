@@ -1,0 +1,127 @@
+{
+  "_resourceType": "sprite",
+  "id": "48731f8c-338c-4a23-8f2b-59aff8647ba6",
+  "name": "25tagz/pokedex",
+  "symbol": "sprite_25tagz_pokedex",
+  "states": [
+    {
+      "id": "e827df47-1932-45c3-99ab-e58f08465152",
+      "name": "",
+      "animationType": "fixed",
+      "flipLeft": false,
+      "animations": [
+        {
+          "id": "a782ec06-952f-4f92-bcc8-937e59d8b81d",
+          "frames": [
+            {
+              "id": "1a69d169-ae66-4230-9861-6d7a68415868",
+              "tiles": [
+                {
+                  "id": "f2f54e50-8558-477d-bafa-c844ea8ba20a",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 0,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "dbf28d7f-ea83-429c-b292-8cf24a82a6bc",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 8,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "6c13ed08-9f95-456b-9cb0-1f408b7a9078",
+          "frames": [
+            {
+              "id": "0aaf9c6b-1954-44af-9979-f6bf0d7ad2d5",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "e44d9691-6148-471a-9ea5-db8dcbc6b7cd",
+          "frames": [
+            {
+              "id": "e52fb32c-5944-41cc-a929-176c1dccdec7",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "9578efa2-af42-4e3c-b247-9fdf3267e767",
+          "frames": [
+            {
+              "id": "803c28c1-e19a-464e-b42d-e110691969f4",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "badac387-39fc-435d-829c-545cb45b3618",
+          "frames": [
+            {
+              "id": "144f4cf1-c058-4db2-9a6e-2ef55afb5ee8",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "9fcef35f-dd6e-415f-95a6-61d000642a42",
+          "frames": [
+            {
+              "id": "048959c3-bfb4-478f-b756-c4865f6a70a4",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "1544ac90-2bb0-45d1-b854-c07df07125e8",
+          "frames": [
+            {
+              "id": "f95fd667-942d-4528-8676-f8db2325fd54",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "17282881-d966-4b58-ac66-c3cf7d9578fd",
+          "frames": [
+            {
+              "id": "56633dfc-3b31-46d9-8196-d193493478d7",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 2,
+  "canvasWidth": 16,
+  "canvasHeight": 16,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "25tagz/pokedex.png",
+  "width": 16,
+  "height": 16,
+  "checksum": "297b2d76d65f34ae696dd7df4238a426d56df785"
+}

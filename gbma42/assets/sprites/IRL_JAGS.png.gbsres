@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "1eb09d2e-6fa2-4de7-841d-d4b458af9a4a",
+  "name": "IRL_JAGS",
+  "symbol": "sprite_irl_jags",
+  "states": [
+    {
+      "id": "b98dfd85-3a07-4bfa-8942-73466bdb5543",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "8d4e2828-0478-4de8-b881-f8026d6ff0b3",
+          "frames": [
+            {
+              "id": "0df2760f-0779-48d5-8602-2db291e06fa8",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "4b1b5be1-7849-4d99-a7b8-c435e5f2e4f0",
+          "frames": [
+            {
+              "id": "bb254fc8-49cf-4ae8-9acf-25d16131552f",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "5b615bec-f717-4edc-ab46-7267602d59db",
+          "frames": [
+            {
+              "id": "baba7ae9-3d67-4d5a-b8e6-0e84f12e97f6",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "faae7e78-d5a8-4969-96d5-d0151bd70772",
+          "frames": [
+            {
+              "id": "7e671abb-104d-4784-addc-117fc51f2b9c",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "8404ea4d-6186-47a2-8aa1-eaeafcac853e",
+          "frames": [
+            {
+              "id": "50fc36ac-8a1d-4df3-8cba-972462003ce8",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "4449d361-08a3-4188-a0e0-a2fcc4cd803a",
+          "frames": [
+            {
+              "id": "8cbf255c-bb2e-43fc-a8cd-215185ef1dfe",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "28b02079-f4d5-4628-805e-8fc3d16826c8",
+          "frames": [
+            {
+              "id": "bd445782-cd8a-40fb-9763-bd8ca76d4c57",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "d921e16d-fd5c-4b51-bc30-6e64020970e9",
+          "frames": [
+            {
+              "id": "999966e4-469e-4fef-878b-f7ef3f1f778e",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "IRL_JAGS.png",
+  "width": 32,
+  "height": 32,
+  "checksum": "4a2d4bd1b7a80235ddf422fde55547f93d95a1cb"
+}

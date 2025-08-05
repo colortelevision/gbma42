@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "be451c16-3997-45a0-bcce-0013e5f57067",
+  "name": "FX_MERKABAH",
+  "symbol": "sprite_fx_merkabah",
+  "states": [
+    {
+      "id": "0d8b94c6-5261-4af6-bc75-6a2368d4bc25",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "92a2230a-3820-4e71-b894-385ab602eef5",
+          "frames": [
+            {
+              "id": "8e830066-a211-49d7-8087-bdbeba5a734d",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "9c7c009f-8e06-437a-a558-25ac26834dec",
+          "frames": [
+            {
+              "id": "b470bb57-0dcd-4cb0-ba96-90326ddd1b6e",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "68201af1-4702-422e-aa9f-4230dab1d493",
+          "frames": [
+            {
+              "id": "447aa2ec-6b97-4899-b18b-0bef0748ef06",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "bb1cb263-bad3-4f14-b9c6-99670950fc4f",
+          "frames": [
+            {
+              "id": "c10b7ff1-4c91-419e-b5b7-c20b9c107999",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "98d39829-968c-4694-a40e-d7f3c750cdfc",
+          "frames": [
+            {
+              "id": "b0b19f4e-64b2-44bf-93c4-a3a2bc8031cd",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "4df53a25-404e-445c-a8ae-6142afbef012",
+          "frames": [
+            {
+              "id": "9a87064b-7605-474e-9b64-8cc2881fedcf",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "518ed702-4dc1-4586-80e7-e0ab550e904a",
+          "frames": [
+            {
+              "id": "ff7b91af-dfec-44ac-be3d-adf64c27fc03",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "aa8489cc-23ed-4386-931b-7b89ab40427a",
+          "frames": [
+            {
+              "id": "6efddf0f-a231-4617-b749-ade0ceaa8bfc",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "FX_MERKABAH.png",
+  "width": 432,
+  "height": 48,
+  "checksum": "fd1161961a381cc9b08a0fe0dae21bd00c308827"
+}

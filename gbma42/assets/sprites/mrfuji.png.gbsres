@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "c12f488e-ce0d-4163-839d-ac669229baf4",
+  "name": "mrfuji",
+  "symbol": "sprite_mrfuji",
+  "states": [
+    {
+      "id": "894436b2-5f0e-43d5-a7f2-cdfc2b4c72c6",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "35e6baa0-ce43-4820-98fc-42ec58103836",
+          "frames": [
+            {
+              "id": "9bf28a91-1625-49eb-b62a-091349807fa9",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "f7d83c6b-bf23-42d9-af35-13866f66f7a2",
+          "frames": [
+            {
+              "id": "5f029d72-e396-4ef7-a0f3-de853666fce7",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "14559eec-1e41-46de-ac70-b6e4dd6e5627",
+          "frames": [
+            {
+              "id": "3f80745b-25ab-48b0-a703-9f734e8b9c3a",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "7adf0208-bcab-4a27-a7f4-af584983bec2",
+          "frames": [
+            {
+              "id": "fafae075-761f-4c29-b154-61059cc0142f",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "8925e253-7198-445e-8e9e-925c659ea504",
+          "frames": [
+            {
+              "id": "fbc530b0-e5c0-4338-a254-ffe196c6251d",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "a62f2299-5cd2-4b86-9284-9f92ae1bab1b",
+          "frames": [
+            {
+              "id": "2e44c5c4-f5cc-42dc-bf21-c6f28cf6e347",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "690e5d0f-24f9-40ab-8dc2-5191731f5253",
+          "frames": [
+            {
+              "id": "fab0c951-89e2-4e15-9154-7a9f051f1e74",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "0ec46c18-f29b-4c50-beb8-acc080c5aebb",
+          "frames": [
+            {
+              "id": "64ebff34-955a-412c-87dd-9071d625c397",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "mrfuji.png",
+  "width": 16,
+  "height": 96,
+  "checksum": "4cc10827ed58e970fad77c81f24f9f254774f38c"
+}

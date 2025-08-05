@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "47661b7c-4443-451e-a8cf-f705d138d3db",
+  "name": "mario",
+  "symbol": "sprite_mario",
+  "states": [
+    {
+      "id": "edaa31bb-2c80-4845-98c6-d78d03afc999",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "79f553a7-ff72-4c5e-8d3a-26735cc6a649",
+          "frames": [
+            {
+              "id": "276f51dd-6dbe-4f33-83fb-a0d95f1dd252",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "613ed087-4865-424b-abdc-dd68e8e8d493",
+          "frames": [
+            {
+              "id": "653f8841-e10d-43c4-9fb8-f33203fce0a8",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "0cf21934-4621-44f5-9227-e2c9b2ad6192",
+          "frames": [
+            {
+              "id": "74e22582-73f8-41c4-b1a0-760280a26d96",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "c5a6f018-b4d1-4a60-bed3-4e35458845f4",
+          "frames": [
+            {
+              "id": "7032b653-b455-441d-ba7f-86a29f8a8c77",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "7e8bc756-f860-490e-b1c6-c910c1ca0e24",
+          "frames": [
+            {
+              "id": "7095fafa-6651-4789-9686-3ba1751130da",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "5c3e85a9-9359-4179-b03d-2f49eaa68af6",
+          "frames": [
+            {
+              "id": "810bc17e-d9bb-4a33-a6d9-71c6937fc361",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "80cf6e41-dec0-42b2-aaae-0459d87336e7",
+          "frames": [
+            {
+              "id": "16c885e3-c1f3-4feb-a67a-b72f4f96b227",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "aec6f2da-a068-4bd5-8a76-bd690c67a7ed",
+          "frames": [
+            {
+              "id": "a6c282a6-73bf-44a5-a547-6e65c6cddb3a",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "mario.png",
+  "width": 96,
+  "height": 32,
+  "checksum": "40366d3dd4fc5234a76f745981cc2d8cd751f786"
+}

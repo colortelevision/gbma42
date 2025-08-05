@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "324ceb23-9bd1-429f-aea1-4f59d2f656f0",
+  "name": "space_mine",
+  "symbol": "sprite_space_mine",
+  "states": [
+    {
+      "id": "41b749b6-d2f7-432c-9713-689c46a5bab7",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "7e8b32bd-7054-4d0b-9a85-ef2f48eb013c",
+          "frames": [
+            {
+              "id": "a82d05c6-2b49-442b-a4b8-252beddb8e26",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "7198bd5e-904d-4c48-b89a-7ca34eb181dc",
+          "frames": [
+            {
+              "id": "c8617810-a8c6-4119-ae75-cdf4fc37ac5c",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "8a9a7e60-5199-4936-9d31-9659e823f837",
+          "frames": [
+            {
+              "id": "39ff5239-f256-446b-8c56-3c21b7593d50",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "fdfd54ee-d481-449a-b47a-5741bb390a68",
+          "frames": [
+            {
+              "id": "618ff432-c266-480a-8f91-4a60c03eaf35",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "5d0ccd18-4c67-4b6a-bfeb-e5ad49b2e656",
+          "frames": [
+            {
+              "id": "b6b9ac9e-61e9-4191-ae52-92fb33d7b598",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "c006862e-aca8-41be-86ed-7403f31d001f",
+          "frames": [
+            {
+              "id": "8eb243e3-c7cc-4c43-9902-082589acf572",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "1aee8a96-3118-430b-9160-ae4f14181698",
+          "frames": [
+            {
+              "id": "70afd76a-35fe-40c2-98e9-9a31644e23a9",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "f8bb9def-f467-4b42-a97a-7f3e93ad49f9",
+          "frames": [
+            {
+              "id": "1892323a-eb95-411d-82c7-c1e53d685eb0",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "space_mine.png",
+  "width": 64,
+  "height": 32,
+  "checksum": "287419e44a11c4a58732ef5ea7b0c51709be3279"
+}

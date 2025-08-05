@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "1a3666c8-0c23-491b-a424-f6812b2e72f5",
+  "name": "25tagz/youngster",
+  "symbol": "sprite_25tagz_youngster",
+  "states": [
+    {
+      "id": "cb60346f-4047-4652-9182-ef45cb9aed4f",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "c559d23e-5edd-4b1d-9648-29d8cfebfea0",
+          "frames": [
+            {
+              "id": "3c984c34-04d0-40cb-adc4-170193311ac3",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "80d1da43-94c8-4410-8218-7e89e41dbf90",
+          "frames": [
+            {
+              "id": "01ff1034-896e-42d3-904a-847b8f0ecc46",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "cfb87542-c1e3-42de-bf6f-29eae7445493",
+          "frames": [
+            {
+              "id": "8d8c4e5b-5b3d-4f3d-ae11-e455cc4b4bff",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "9ed17ca4-cb2a-4e3e-b96e-3c05c436f572",
+          "frames": [
+            {
+              "id": "029503d8-2ad6-4720-97c5-d6fd72cc3a6b",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "2783e98a-869a-4497-be62-1fce907393a5",
+          "frames": [
+            {
+              "id": "f689199c-c771-420e-80ea-bf68956df149",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "014e26dd-2fb4-4a1b-8880-2348eeef184d",
+          "frames": [
+            {
+              "id": "445ad448-460a-43de-91a2-8a60d587aad3",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "e8e6138d-ab1e-488f-9c6d-fe76559b4ccf",
+          "frames": [
+            {
+              "id": "0c4616aa-8563-4803-b1ce-bd308a4ffab6",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "4e4d153e-a3fd-48dd-8d5a-343b81e974b0",
+          "frames": [
+            {
+              "id": "2808546e-e157-4818-abc5-8344551597bb",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "25tagz/youngster.png",
+  "width": 16,
+  "height": 96,
+  "checksum": "f5646f47ed7f6eb94fd5d2b7f85d014292f3edc1"
+}

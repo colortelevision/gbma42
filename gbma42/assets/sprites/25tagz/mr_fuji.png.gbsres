@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "fd18944c-b11c-42f9-b7da-712b2681abf7",
+  "name": "25tagz/mr_fuji",
+  "symbol": "sprite_25tagz_mr_fuji",
+  "states": [
+    {
+      "id": "cc5328ab-ff83-4dc2-97a9-ccfb549cb46d",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "91e9de92-832c-4e26-b18e-cb189b905728",
+          "frames": [
+            {
+              "id": "89fc870a-b3ca-46c1-b1f1-ac5ae731917e",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "a45a504a-f31a-4f6c-b227-cfb376f9e30f",
+          "frames": [
+            {
+              "id": "9ec27a81-f7c1-4de8-912f-f7f20416c2ef",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "79c38582-8552-4386-9897-c302540ca8a3",
+          "frames": [
+            {
+              "id": "0094eb1c-d83a-420a-ab58-63e38290873f",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "b1c12748-1502-4894-be4e-b2d8289e6c13",
+          "frames": [
+            {
+              "id": "bb77eecf-e822-4c99-b82d-0044b5954a9a",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "933ae09e-698c-4143-ba02-4c77f731c9dc",
+          "frames": [
+            {
+              "id": "01f5122a-19a0-4901-b38e-5d50891e79c1",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "90cdfa47-bd7e-4d34-b60f-3f08234301f0",
+          "frames": [
+            {
+              "id": "90e045db-adbf-4018-a0a2-ea41334ef99f",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "ce526e15-36fa-4078-b2dd-86ad4476c045",
+          "frames": [
+            {
+              "id": "7623543b-c68e-4bef-8fef-760c6b3b131f",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "b0e04497-8417-4069-99f6-972d2783a5eb",
+          "frames": [
+            {
+              "id": "df128a12-18a8-44d0-820c-800c5fb9d8ba",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "25tagz/mr_fuji.png",
+  "width": 16,
+  "height": 96,
+  "checksum": "1c064b7c0e7939e30146b9ba11f6728497c4229c"
+}

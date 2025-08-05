@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "24e4aa00-d489-4791-816f-db05349361ab",
+  "name": "SD_102622 stick dueling upgrade ",
+  "symbol": "sprite_sd_102622_stick_duel",
+  "states": [
+    {
+      "id": "d8b20d11-e929-4c93-ae63-4b406e72e095",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "c3f6ba0d-f9b6-486d-ad62-be437ddc7a6a",
+          "frames": [
+            {
+              "id": "48e31047-a500-4a86-977b-2d6ebaeef0a2",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "f60359d4-f67e-4de7-845e-669e073c94bb",
+          "frames": [
+            {
+              "id": "beff2b64-fe4e-40ac-91f6-949eebb09872",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "c17f97c5-db69-473d-a70b-8812a1304895",
+          "frames": [
+            {
+              "id": "76f205cf-61e4-474e-8c27-3d00e4aab8f1",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "42ecc794-cefc-4d70-ae96-31e1492dcf58",
+          "frames": [
+            {
+              "id": "c45fe317-d7ad-4b89-8839-7fd4e541ef79",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "a0216ffb-c4bf-40b6-b54d-9536b01ec9f3",
+          "frames": [
+            {
+              "id": "8270a80c-9943-4502-a33a-768a9749d120",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "9a785adf-7078-4294-95ee-8bb9297bddd7",
+          "frames": [
+            {
+              "id": "95a81ea5-3345-4caa-b948-ae42922b07b1",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "86145f38-054c-4384-bcea-48118fe91a40",
+          "frames": [
+            {
+              "id": "f4f0a4d3-d568-44da-b061-fa0dc0e7cbab",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "39ff486f-f589-4d75-812f-a813d8556278",
+          "frames": [
+            {
+              "id": "f9d6be28-b05b-41da-8075-ab9b2ac7856e",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "SD_102622 stick dueling upgrade .png",
+  "width": 640,
+  "height": 96,
+  "checksum": "5395f54b86b1a4053f9aa17671d3df90f2b05386"
+}

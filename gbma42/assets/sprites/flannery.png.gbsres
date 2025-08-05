@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "3c7e4369-5679-47b7-b897-2a8969e35021",
+  "name": "flannery",
+  "symbol": "sprite_flannery",
+  "states": [
+    {
+      "id": "65018722-c2bd-48d1-ac10-869b7b5aff6f",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "d37e54de-71c1-4601-83ec-f8896f7d212d",
+          "frames": [
+            {
+              "id": "56f2cc6e-c4f9-488c-9705-797e8b727dca",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "ff0daef5-09c8-4d51-b003-870b7ad35532",
+          "frames": [
+            {
+              "id": "24bd6c93-ad1c-40c6-8100-ff42a13dac59",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "bbb2bfc1-14cb-4427-893f-9bdca763576b",
+          "frames": [
+            {
+              "id": "b37b5dfd-9fee-407e-8e04-9d922326518e",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "10d90c32-aa64-48cd-b068-2d68ae3c725b",
+          "frames": [
+            {
+              "id": "b82cdfa8-79a5-4265-96c4-a69fab05ad6c",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "b14c12ee-f101-4450-aba8-3deddf416b90",
+          "frames": [
+            {
+              "id": "1c98593b-409f-4f72-86ac-9b74996b41a2",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "407b7812-c74e-4f96-8abf-c05168825bca",
+          "frames": [
+            {
+              "id": "fe0f0bab-ba41-41e2-9f3e-d0e386c82dbb",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "6fd9f105-3e10-4354-858e-400345707278",
+          "frames": [
+            {
+              "id": "3ff4a917-310f-4551-adb2-721b42ac9094",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "4c3b0149-b8c4-4c04-a498-30062273d83b",
+          "frames": [
+            {
+              "id": "3ab7a687-0e8e-4932-95ec-90fbe8ba4684",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "flannery.png",
+  "width": 16,
+  "height": 96,
+  "checksum": "06936b3fbbc9c5caf90db26ad70954d40e719298"
+}

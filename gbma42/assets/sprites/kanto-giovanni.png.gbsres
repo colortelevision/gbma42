@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "da49588a-8b0f-416c-92b8-a945fbdb90c0",
+  "name": "kanto-giovanni",
+  "symbol": "sprite_kanto_giovanni",
+  "states": [
+    {
+      "id": "f76d12d5-13e1-4c5d-adf4-69b49b540130",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "0d93ded7-68ae-4b4f-8cc0-2091c7b6330c",
+          "frames": [
+            {
+              "id": "2a0cd4ae-7402-4462-a34f-1f999d39900f",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "9e9b476d-cbee-4635-895a-d2ce67bc4e18",
+          "frames": [
+            {
+              "id": "10f86450-4f49-47e5-9d85-ac0b57fffd9f",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "2512329e-a53e-407c-b167-4b63c73b6fb7",
+          "frames": [
+            {
+              "id": "aad98755-bf0b-4347-8770-fac6f885e271",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "502ae01d-924c-4de6-b036-3cf860ddf99c",
+          "frames": [
+            {
+              "id": "2b2740fe-f7df-4b10-8268-376c78f6b2d9",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "f91c64ea-820d-4536-ac55-1279eefdc126",
+          "frames": [
+            {
+              "id": "7f2ebf71-b8d2-4e5d-92ef-94a70ee830bc",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "96fdba26-12b6-4f1f-8d2e-a376300bc231",
+          "frames": [
+            {
+              "id": "9f81b530-8532-4fbb-85c4-a4ee62c10dbb",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "ae58647b-29e1-44c5-b3cb-aed38906272d",
+          "frames": [
+            {
+              "id": "99262c8a-baab-482c-ad62-a2e2d943476d",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "39920f0c-6b60-493e-92c4-886989f6b853",
+          "frames": [
+            {
+              "id": "610dbd15-a044-463a-846f-d0ba0d1da108",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "kanto-giovanni.png",
+  "width": 16,
+  "height": 96,
+  "checksum": "c277c7f3c738d2760726b2bdd7ead8232a9ecdb7"
+}

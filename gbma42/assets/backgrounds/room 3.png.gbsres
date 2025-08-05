@@ -1,0 +1,12 @@
+{
+  "_resourceType": "background",
+  "id": "3d940bb9-befe-4107-bb35-cec76dbb69d5",
+  "name": "room 3",
+  "symbol": "bg_room_3",
+  "tileColors": "",
+  "filename": "room 3.png",
+  "width": 16,
+  "height": 16,
+  "imageWidth": 128,
+  "imageHeight": 128
+}

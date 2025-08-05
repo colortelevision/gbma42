@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "2059d596-ac74-4f98-9ede-d9ebfb2d61e6",
+  "name": "lawrence",
+  "symbol": "sprite_lawrence",
+  "states": [
+    {
+      "id": "172340c7-9035-440d-b51c-6e44d57ce64c",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "80338cb2-6d7b-488b-9262-89ded8589b61",
+          "frames": [
+            {
+              "id": "9aca28ec-8bed-4093-ae6c-ce0755b3846c",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "82898982-bd35-444d-9a30-d647f4f209d1",
+          "frames": [
+            {
+              "id": "eddc3c0d-99db-4222-8262-212f1a6cb7a5",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "46830b44-f48c-4eec-84e4-314f2274dac5",
+          "frames": [
+            {
+              "id": "6355dc7c-1e80-4b57-9c6e-d4f2af9df1ef",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "c19e026c-66e5-4fca-bae6-10b189d04d6a",
+          "frames": [
+            {
+              "id": "e9f18500-c82a-420a-97ea-e414cee0dcce",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "7797b2d5-3169-40b6-be48-c0c069948460",
+          "frames": [
+            {
+              "id": "bf7db57a-9128-4070-aeca-db3d3c41bdce",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "2982556a-edde-4fb3-9f5d-cb4518ba67e5",
+          "frames": [
+            {
+              "id": "14fc10d7-43a8-4772-a2a1-90add2786cf4",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "c0575040-9ed8-4891-b6fb-14f177c7fccd",
+          "frames": [
+            {
+              "id": "a4d341dc-f68c-4821-af5f-9bb091bc1fc8",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "3e637c6a-2923-4bd9-9870-9c88acddf866",
+          "frames": [
+            {
+              "id": "e113be16-37b1-435d-ac8d-39a0bd0fc215",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "lawrence.png",
+  "width": 16,
+  "height": 96,
+  "checksum": "ab33d41a04cfcd38a767d4a9fb775edf9be0fc9a"
+}

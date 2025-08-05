@@ -1,0 +1,158 @@
+{
+  "_resourceType": "sprite",
+  "id": "9acd5d62-08a6-4fb0-95ef-9bcdb6b79b23",
+  "name": "savepoint",
+  "symbol": "sprite_savepoint",
+  "states": [
+    {
+      "id": "03a38864-1533-4048-afe9-1dd773fd12de",
+      "name": "",
+      "animationType": "fixed",
+      "flipLeft": false,
+      "animations": [
+        {
+          "id": "cdbdb3bd-3a36-4b0a-92da-2944076f64ba",
+          "frames": [
+            {
+              "id": "1f074bf2-d64e-4bb6-b80f-fd2e721a1c1a",
+              "tiles": [
+                {
+                  "id": "40fec405-7b8a-4539-b5db-b5058db21536",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 0,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "2adffd09-7b01-4d82-a12a-9b78dfe7c4f0",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 8,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            },
+            {
+              "id": "88034d98-f66d-4cb6-862c-c33f49cfa983",
+              "tiles": [
+                {
+                  "id": "6892e3bc-244e-4498-9ac5-2700e09a2398",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 16,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "8211e401-0530-4cd9-9c4c-44a6b5d722d9",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 24,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "468cd6c5-3b42-4ee4-bb70-80ae28385439",
+          "frames": [
+            {
+              "id": "1b875fe0-038b-47d8-b02a-c66e5799b608",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "9a014409-95e1-4695-8959-940b9a97f03a",
+          "frames": [
+            {
+              "id": "dc6eca30-acd0-4575-9cbc-ecf9132239c7",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "5cfd03e0-df3b-4fac-9465-e595ac7204c9",
+          "frames": [
+            {
+              "id": "83fc2d1b-651a-4f6b-a791-e5728d3eacdd",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "7a9caa95-5401-4b0c-991f-061beae987be",
+          "frames": [
+            {
+              "id": "ba307651-5a98-4687-91e1-54ad1948e87f",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "8577dac9-7f7a-4ed7-9942-410e6a5ad04b",
+          "frames": [
+            {
+              "id": "6b9f68b2-71ea-44be-a376-5b141bd7238a",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "5049bd0b-3bff-42dc-a413-2e0a937a62d4",
+          "frames": [
+            {
+              "id": "ecac87cf-4481-47ae-be8e-ee4cecb8d3c7",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "66ba39c2-0687-439a-a81f-8270328adcdb",
+          "frames": [
+            {
+              "id": "cff0127f-4d33-4af4-a001-dd5de49d0353",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 2,
+  "canvasWidth": 16,
+  "canvasHeight": 16,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "savepoint.png",
+  "width": 32,
+  "height": 16,
+  "checksum": "574e3cac02d25e70610a13feba0783d7635bb839"
+}

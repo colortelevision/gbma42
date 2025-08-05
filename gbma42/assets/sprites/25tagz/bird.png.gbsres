@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "02f0b98e-ebc3-491a-a390-b697a4c4eeb2",
+  "name": "25tagz/bird",
+  "symbol": "sprite_25tagz_bird",
+  "states": [
+    {
+      "id": "9c8c79b9-c66f-4809-8d1a-4a5d925305c9",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "44471450-abd4-4532-a24b-3d638f402f14",
+          "frames": [
+            {
+              "id": "6fcfb6e8-91ae-43f1-9082-4d4a52859564",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "2f6dc276-8077-490f-a1ad-b84e1f8477d0",
+          "frames": [
+            {
+              "id": "e2031692-9d18-4dd8-acfa-25aa9e7a6e8e",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "d86513db-cf6f-495e-a557-26650198c456",
+          "frames": [
+            {
+              "id": "6189b522-be24-49f2-aa41-4987db3348df",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "5d39b068-5781-4e17-a995-d3984b313dde",
+          "frames": [
+            {
+              "id": "affdb12b-4c1e-4522-af81-e76cf21dd2f0",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "959f3252-6c1c-4c5b-a1b7-6708b7c912d9",
+          "frames": [
+            {
+              "id": "bc37e9ca-a028-4b77-8eef-ab285a1b5302",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "38a29173-6e93-4aae-83bb-cb66f850c451",
+          "frames": [
+            {
+              "id": "719e900e-5572-4e82-89b9-77f1fea19bc5",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "a29db461-f930-469d-a663-86d65b9c2767",
+          "frames": [
+            {
+              "id": "160b0852-d2f3-4e87-9e7e-1bc4c4536610",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "7e908051-5bca-4190-8b0a-c6a4fb92ff80",
+          "frames": [
+            {
+              "id": "a3179138-00b7-40bd-a202-3a081fc4e0c2",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "25tagz/bird.png",
+  "width": 16,
+  "height": 96,
+  "checksum": "2d8b2d4d9059178364fe28e88ea2d07351537620"
+}

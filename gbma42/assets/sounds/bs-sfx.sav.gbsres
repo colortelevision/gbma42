@@ -1,0 +1,9 @@
+{
+  "_resourceType": "sound",
+  "id": "e08dbd0a-1983-427d-8a14-bd839fff050c",
+  "name": "bs-sfx.sav",
+  "symbol": "sound_bs_sfx_sav",
+  "type": "fxhammer",
+  "numEffects": 43,
+  "filename": "bs-sfx.sav"
+}

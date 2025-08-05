@@ -1,0 +1,158 @@
+{
+  "_resourceType": "sprite",
+  "id": "936afbe7-d46f-42f6-a219-9347dd40576d",
+  "name": "drumkit",
+  "symbol": "sprite_drumkit",
+  "states": [
+    {
+      "id": "7bde6707-f2db-4f2e-8525-c160c335ee9f",
+      "name": "",
+      "animationType": "fixed",
+      "flipLeft": false,
+      "animations": [
+        {
+          "id": "9960dc25-8b4f-4a1e-85aa-afdb758fb6d3",
+          "frames": [
+            {
+              "id": "47e973e7-bdf9-4ce4-a12e-b7dbce3c2061",
+              "tiles": [
+                {
+                  "id": "0c208025-0ed6-4b40-ba51-7a69f841f47b",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 0,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "533db491-e7ba-4eee-9659-1b5ff589bb74",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 8,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            },
+            {
+              "id": "eb2e8adc-ac5e-4c90-9523-a6a785bf946f",
+              "tiles": [
+                {
+                  "id": "35a8ee3b-9b46-44ec-a300-49ff1caa8e48",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 16,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "dbdee5d7-f5d6-4eb8-ac63-11d4a259193b",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 24,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "12403886-2d2c-470f-9ab0-0334af983e86",
+          "frames": [
+            {
+              "id": "0d1854d2-d10d-4f81-8fab-9327a6c9f845",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "40ed7074-14f9-4946-892a-77953dbeb792",
+          "frames": [
+            {
+              "id": "2db3cc4f-1085-4044-b310-17443a892c6b",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "d091ac0d-2bbb-4eef-9851-e0e84874ec6e",
+          "frames": [
+            {
+              "id": "8fb789ed-9c15-4c7f-a6a5-c47cff451281",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "40ed697b-c500-4445-b1be-a3720d2b0771",
+          "frames": [
+            {
+              "id": "98008b62-b8b9-4ffa-954e-5845ac15dccc",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "d3237c3f-3198-4e96-80b8-8569e024f68f",
+          "frames": [
+            {
+              "id": "83d2b1e2-d8e7-4dbf-aacc-e7bcf96fd468",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "7207ef29-873e-4c2b-aa7a-40c193d2151e",
+          "frames": [
+            {
+              "id": "b5c0ae43-b786-439f-9666-5b9353cee1e4",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "e040ff3e-6465-430c-997a-4e701e794be8",
+          "frames": [
+            {
+              "id": "30721264-20c9-4038-890b-28773df3a4a8",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 4,
+  "canvasWidth": 16,
+  "canvasHeight": 16,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "drumkit.png",
+  "width": 32,
+  "height": 16,
+  "checksum": "5fcf7c764346d545dc96b54ec1516c73569d081e"
+}

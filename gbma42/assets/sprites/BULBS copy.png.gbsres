@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "808c99d4-693a-4f13-99e3-f03fd5bc70ea",
+  "name": "BULBS copy",
+  "symbol": "sprite_bulbs_copy",
+  "states": [
+    {
+      "id": "886ac234-f561-4edb-abc3-d0b845881e25",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "d396afbd-116e-497a-8b26-6d1730097ea9",
+          "frames": [
+            {
+              "id": "a6fa5f94-4240-430a-8da6-4e8780608922",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "3f92556b-eabc-4312-9d82-d2c792fb5b72",
+          "frames": [
+            {
+              "id": "11728af6-c3a2-424f-a277-9b083ea3962e",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "400f27d6-732d-4c74-b791-30a73597e50f",
+          "frames": [
+            {
+              "id": "052e89a9-7094-4bd2-b002-722b3298ffac",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "548bdba6-9a06-46f5-af50-0441205a8bd4",
+          "frames": [
+            {
+              "id": "ce34a11a-dbcd-4b31-a120-3e9266ceb652",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "bb2badd8-4cd7-4c89-916f-51c47c5e9a40",
+          "frames": [
+            {
+              "id": "7e73d19c-143e-4270-8dbc-d7b0834f9695",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "53c8e61c-2e21-499d-b710-e1fdc99c9134",
+          "frames": [
+            {
+              "id": "88cdfada-b405-4f56-8538-fcaa91a3db1a",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "8bef2db5-8e8d-4af7-ac22-4f875c17d32b",
+          "frames": [
+            {
+              "id": "154ed535-4450-4371-a31e-62528a2f9204",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "7b6371b9-467e-4c81-bf65-d66925883b02",
+          "frames": [
+            {
+              "id": "26b0587f-ea25-473e-a461-0dae603000c1",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "BULBS copy.png",
+  "width": 112,
+  "height": 64,
+  "checksum": "9e1b537153664b62c8034ad82ea10ca4e79d7659"
+}

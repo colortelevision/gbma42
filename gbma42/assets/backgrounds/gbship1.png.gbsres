@@ -1,0 +1,12 @@
+{
+  "_resourceType": "background",
+  "id": "e07414ba-7336-4109-ac03-a6cb34c3e4bb",
+  "name": "gbship1",
+  "symbol": "bg_gbship1",
+  "tileColors": "",
+  "filename": "gbship1.png",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144
+}

@@ -1,0 +1,23 @@
+{
+  "_resourceType": "scene",
+  "id": "077d2ea3-36f3-4b7b-aa10-4abce7d6e0d4",
+  "_index": 0,
+  "name": "Scene 1",
+  "backgroundId": "f14391bb-d947-4514-b2aa-418cfadec946",
+  "tilesetId": "",
+  "width": 20,
+  "height": 48,
+  "type": "TOPDOWN",
+  "colorModeOverride": "none",
+  "paletteIds": [],
+  "spritePaletteIds": [],
+  "collisions": "",
+  "autoFadeSpeed": 1,
+  "symbol": "scene_1",
+  "x": 123.02081298828125,
+  "y": 46.01041030883789,
+  "script": [],
+  "playerHit1Script": [],
+  "playerHit2Script": [],
+  "playerHit3Script": []
+}

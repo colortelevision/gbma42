@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "219a89ec-0b7a-4387-8a32-8139c8a6ff07",
+  "name": "merkabah",
+  "symbol": "sprite_merkabah",
+  "states": [
+    {
+      "id": "f2926f47-4beb-4f67-bb1e-74b0277fdeaf",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "f68d6b51-a107-49f4-995b-19606109ff78",
+          "frames": [
+            {
+              "id": "73525c70-f28b-466b-a3b5-b193f87e1d76",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "664ac515-ca1a-4bbb-9fc1-9b289623369d",
+          "frames": [
+            {
+              "id": "ad09ae1c-6247-4585-acf0-8ac01041ece4",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "a9a14216-2129-4432-abd1-f5a61adc9c18",
+          "frames": [
+            {
+              "id": "368fddc4-b61a-4229-bc99-03f426eb60bd",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "208f513e-0b0c-4500-9b92-1bacf763cb2c",
+          "frames": [
+            {
+              "id": "7f49c221-3a6c-49b4-a0e1-82451e8b50ae",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "8d176d84-fc59-40e3-873a-41061bdaeccc",
+          "frames": [
+            {
+              "id": "3471f817-3278-4fbe-8c5f-374a655dcfcf",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "0a7cd224-4ab6-4664-b8aa-d067f5e0ef30",
+          "frames": [
+            {
+              "id": "cf585603-2c00-468a-85a6-f112aa75d8a0",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "edfd5f2f-8ff4-4e47-ac3c-8d92d21f7966",
+          "frames": [
+            {
+              "id": "b0b71760-6131-476f-a320-59eb3e08d830",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "3a090516-46c2-4fb9-a8c4-de10e8b9c60e",
+          "frames": [
+            {
+              "id": "8adf2715-c970-4633-94d4-c499d67f1f94",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "merkabah.png",
+  "width": 192,
+  "height": 192,
+  "checksum": "6687fc84f40677351260ecf9da8e01e40ef8c7cf"
+}

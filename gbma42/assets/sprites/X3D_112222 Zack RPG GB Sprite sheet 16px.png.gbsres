@@ -1,0 +1,355 @@
+{
+  "_resourceType": "sprite",
+  "id": "99bc1a27-084e-4a58-9309-e174c34f0911",
+  "name": "X3D_112222 Zack RPG GB Sprite sheet 16px",
+  "symbol": "sprite_x3d_112222_zack_rpg_",
+  "states": [
+    {
+      "id": "df83479a-2151-4d62-a538-0b37ebc3d813",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "52824e70-586a-4742-b6ee-f547c440980f",
+          "frames": [
+            {
+              "id": "813b8553-23d2-40c8-b416-e1ff8e83f647",
+              "tiles": [
+                {
+                  "id": "1a7a6d28-fe54-4d06-81e4-b226afa95e6d",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 64,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "d26fcebd-e689-4ccd-8524-db1f057544cd",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 72,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "d40a31e6-e06d-4e27-b368-76bda719e0fe",
+          "frames": [
+            {
+              "id": "f422fc9a-f7c9-44ca-97bf-725cf0e9c4d8",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "a6673c7e-6dec-4b39-be4c-efa4fc7299bb",
+          "frames": [
+            {
+              "id": "e3631fe2-0aed-46a6-86e3-894a1905dae0",
+              "tiles": [
+                {
+                  "id": "6d5f6d40-46a2-40ea-924d-24abdef6edbb",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 32,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "47606724-160f-48ff-a71b-2fbb400a8eb1",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 40,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "3687b642-d6ab-4825-b0f9-dec8c6efcf8a",
+          "frames": [
+            {
+              "id": "cecb8139-bf0a-4d69-ad1f-a213b0e0c9cc",
+              "tiles": [
+                {
+                  "id": "d13dbc7f-adf2-4a81-b24a-f3cee2c630e6",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 0,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "14b3813c-4df3-40af-bcf4-0bfc5aeb7afa",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 8,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "97c5bd45-d2f6-4eee-8c80-199c4cc51dd3",
+          "frames": [
+            {
+              "id": "c0f5991e-6c68-4f9a-ba48-bbee3ee3d881",
+              "tiles": [
+                {
+                  "id": "e9290fe0-04af-4391-a01e-2c58a4191829",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 80,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "53432fee-07a1-4a79-9fa5-d2d37290c2be",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 88,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            },
+            {
+              "id": "d613c9ce-51f5-4a26-bb9c-9c548811085a",
+              "tiles": [
+                {
+                  "id": "fb6cb78e-f253-4463-adad-280d1f9760b8",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 64,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "1f7286ab-befc-4c24-b989-d05d4998bcb9",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 72,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "0467a7a8-bfbd-432e-a44d-c465148142cf",
+          "frames": [
+            {
+              "id": "193d7b8e-4a36-40e4-986c-6240cb99b08d",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "2842bb9f-c8fb-45f1-b12e-18317430d41f",
+          "frames": [
+            {
+              "id": "96650425-c93b-4cee-a268-1f31eb24a092",
+              "tiles": [
+                {
+                  "id": "790b086f-25d0-406b-93d6-b214e27980be",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 48,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "262ee6b8-aaa9-45f4-b9a9-8dca54553abb",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 56,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            },
+            {
+              "id": "c2114363-64fc-497f-91b9-90c8a9069508",
+              "tiles": [
+                {
+                  "id": "bc677c8c-f6a6-492c-ba48-5a5de62a39c0",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 32,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "817dc339-479f-4e0b-8e05-a990dc078bc0",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 40,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "c12f4ab4-ff2f-458e-b2f9-e73bdeccfe81",
+          "frames": [
+            {
+              "id": "388f5ee5-a761-4fa2-8d1f-ea5d6079bdbf",
+              "tiles": [
+                {
+                  "id": "3a5f7d9f-2b14-4148-b992-76e27fc90eb8",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 16,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "73e98273-85c8-4efe-837f-fbe89ea9e0b2",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 24,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            },
+            {
+              "id": "29d617c5-3488-4ebf-837d-f65f24904bf1",
+              "tiles": [
+                {
+                  "id": "c656aa40-1075-4e47-ac31-b2e5535a21f6",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 0,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "ec3bba85-f09f-44f1-8460-97b2204698ef",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 8,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 12,
+  "canvasWidth": 16,
+  "canvasHeight": 16,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "X3D_112222 Zack RPG GB Sprite sheet 16px.png",
+  "width": 96,
+  "height": 16,
+  "checksum": "5c19ed252943f928c25148ba781a54aa1d164303"
+}

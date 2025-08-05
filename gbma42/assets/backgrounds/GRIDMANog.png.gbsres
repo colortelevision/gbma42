@@ -1,0 +1,12 @@
+{
+  "_resourceType": "background",
+  "id": "eee147f5-9dc5-4e03-92f3-1ab7345179cc",
+  "name": "GRIDMANog",
+  "symbol": "bg_gridmanog",
+  "tileColors": "",
+  "filename": "GRIDMANog.png",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144
+}

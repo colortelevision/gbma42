@@ -1,0 +1,12 @@
+{
+  "_resourceType": "background",
+  "id": "85c1f77e-a705-4831-a8ba-6e9aebcd2c85",
+  "name": "ctvg",
+  "symbol": "bg_ctvg",
+  "tileColors": "",
+  "filename": "ctvg.png",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144
+}

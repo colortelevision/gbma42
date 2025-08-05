@@ -1,0 +1,127 @@
+{
+  "_resourceType": "sprite",
+  "id": "c3b40798-5ccf-40c7-a49a-73686ba77059",
+  "name": "X3D_112022 zak sprite art",
+  "symbol": "sprite_x3d_112022_zak_sprit",
+  "states": [
+    {
+      "id": "6a044dcd-658f-47d2-9e28-0e29156b59f4",
+      "name": "",
+      "animationType": "fixed",
+      "flipLeft": false,
+      "animations": [
+        {
+          "id": "f1ffcb11-020b-4fe2-82f1-7f3643981e5f",
+          "frames": [
+            {
+              "id": "8c6528de-21ee-4d43-bc09-2fc4c0801f02",
+              "tiles": [
+                {
+                  "id": "b7d91f6a-46ed-4eb7-8648-5a395a28b437",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 0,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "2a3054fa-f479-4436-98e2-d1192e7537f6",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 8,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ad783158-25e5-413b-a47d-a7b00640273f",
+          "frames": [
+            {
+              "id": "2360942c-6848-46fa-a4cb-91b24c5bdf97",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "4f3d0ee1-4139-4d46-afba-6ee672017ad1",
+          "frames": [
+            {
+              "id": "980332ef-4435-4f75-92fc-e8816041c7dc",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "78079c9e-7790-475d-98e1-3ad39e194960",
+          "frames": [
+            {
+              "id": "6edabf3d-b64a-448e-a12d-c084a818422b",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "2344107c-fb68-4dcd-a62e-0503798a85be",
+          "frames": [
+            {
+              "id": "7b2189d9-5f3f-43cd-8b41-ab673e06832b",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "2515f079-1cc0-48f2-be41-3fdf91059192",
+          "frames": [
+            {
+              "id": "b89331d1-c304-4d34-8bb9-c19ad8047a53",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "913e4633-413d-4619-a05d-ccba9189fed6",
+          "frames": [
+            {
+              "id": "8b3a2ace-0f9b-4c11-a013-4833b037e264",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "e0220bcd-fe52-42fd-a586-41d30d4ee9da",
+          "frames": [
+            {
+              "id": "a47a9474-f944-4790-b3e8-182b0dad6d9b",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 2,
+  "canvasWidth": 16,
+  "canvasHeight": 16,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "X3D_112022 zak sprite art.png",
+  "width": 16,
+  "height": 16,
+  "checksum": "c8ef3f8ebdf6fae02963c5f5ba42bd0bc58b49d8"
+}

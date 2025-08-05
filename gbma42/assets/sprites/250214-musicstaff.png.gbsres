@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "a52aad5f-e038-4225-a263-9c0cc4795821",
+  "name": "250214-musicstaff",
+  "symbol": "sprite_250214_musicstaff",
+  "states": [
+    {
+      "id": "ffa3ac0a-e451-4b25-bef3-17564aa780cd",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "9d685a5b-16a0-4b9b-ae41-b8cc19b99a1a",
+          "frames": [
+            {
+              "id": "1efa69e9-1427-4266-b980-f4ab6e004bd7",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "a3db30ed-0cbb-4e1c-8993-66bc3ee3d13f",
+          "frames": [
+            {
+              "id": "1ebba522-56f8-48c8-9418-4318e3a947b8",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "e6d3382e-e323-4745-92e0-6744476e081b",
+          "frames": [
+            {
+              "id": "73f1ea1e-fae6-4419-a0d3-4d1ccfeb7c99",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "7ce20334-2859-4b9c-ad37-94362dd241c1",
+          "frames": [
+            {
+              "id": "199844d4-ecfe-4b21-9e7d-e18e466e3f8d",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "61dcb77f-ec15-459b-8705-fc23523c7fa1",
+          "frames": [
+            {
+              "id": "58a07d21-5b8e-4031-bceb-8c29450befcd",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "868fe31e-d87e-4f67-888e-e327a9a102f1",
+          "frames": [
+            {
+              "id": "65b1dc6d-f56f-418c-86a4-347c3eb1f9f2",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "f56be934-5e8e-4327-8773-43854e5db059",
+          "frames": [
+            {
+              "id": "2b137c18-2b2a-4196-9c06-14ca5515f6e1",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "d3c9609b-4328-44db-9318-d1a328736bc1",
+          "frames": [
+            {
+              "id": "a2a287f4-17b9-40d5-9866-f8296022aeb6",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "250214-musicstaff.png",
+  "width": 320,
+  "height": 302,
+  "checksum": "3798a099e95104aedeb00667bd26441cd1ec92b7"
+}

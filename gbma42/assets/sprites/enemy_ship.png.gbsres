@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "0bdb9e55-d474-4173-8bae-b2172783a3b8",
+  "name": "enemy_ship",
+  "symbol": "sprite_enemy_ship",
+  "states": [
+    {
+      "id": "9e936a94-b992-4d90-a0da-297e9fa45406",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "60a434eb-1333-4cf2-8c68-17469416a390",
+          "frames": [
+            {
+              "id": "d2bbbf2e-3e55-44f3-8531-d6b188a3f9cf",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "c4de5840-b06a-4b96-a411-3614fa10acf6",
+          "frames": [
+            {
+              "id": "68f6508e-0f7b-476a-928d-6ea03c2c3695",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "eadb284c-2661-4e86-ac44-8d21b0173ce6",
+          "frames": [
+            {
+              "id": "008ac9e2-8d58-4141-b149-207fc280cd3e",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "36da1f04-47f3-457d-8b54-6b1cc729b5ca",
+          "frames": [
+            {
+              "id": "f8264144-4a9f-4d58-951e-cffd41f173a8",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "0f430941-8964-4ed1-b051-73fc74de71bc",
+          "frames": [
+            {
+              "id": "2b3a1f72-b09c-4b65-893c-1b77c8575a08",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "23989246-00f0-4ce2-b7a3-8ebeaf05cf45",
+          "frames": [
+            {
+              "id": "5700c2a6-0668-4216-800f-d7baf3eefe22",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "2112f223-37c4-4024-942d-ec17638fdec1",
+          "frames": [
+            {
+              "id": "7e439aa1-0be6-44e5-8977-76b1dcbd831c",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "e50e5c6c-4825-424f-b019-5ca5174f2949",
+          "frames": [
+            {
+              "id": "70d4e62f-5e63-427c-9583-17b4e4451557",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "enemy_ship.png",
+  "width": 96,
+  "height": 80,
+  "checksum": "b4139a29d8a47fefbf1bcf706baa94180caafa0e"
+}

@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "0f206af6-9640-4565-9ff6-1412fd40c5a9",
+  "name": "dragonite",
+  "symbol": "sprite_dragonite",
+  "states": [
+    {
+      "id": "07949d9a-f775-42b1-ad1f-f13675429124",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "06321b80-d45b-4a41-b011-f55803dec84e",
+          "frames": [
+            {
+              "id": "f1dbbf96-9a10-4e04-bf84-7becd00a83d6",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "9644adf0-b554-49a6-8630-3529aeeb46ef",
+          "frames": [
+            {
+              "id": "5b9f2745-1637-4507-af01-ea4f06865328",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "3c3f3cb8-be5e-40e0-9470-b046e0adcec8",
+          "frames": [
+            {
+              "id": "76a9f252-45c6-46bb-a2b8-1ac2699c22ed",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "ada4bc80-fc4a-4b47-a9f7-f1b84b31ff1a",
+          "frames": [
+            {
+              "id": "89d092eb-f4a9-44e0-a02b-ada09c95be5c",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "558678be-5488-4a51-b20d-e05201af3d37",
+          "frames": [
+            {
+              "id": "8118b139-d4af-4181-844d-ad74bc676833",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "aabb45b5-0ffd-410b-b0bc-6e34d5807540",
+          "frames": [
+            {
+              "id": "94af9ef9-98c2-4fa9-973b-bc1005335574",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "d069b957-0e1a-4ee2-b448-997c600e52b4",
+          "frames": [
+            {
+              "id": "aa194d0b-d690-421c-b087-230bf5dafd29",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "d0abdaad-01be-4645-b5fb-c03d23149566",
+          "frames": [
+            {
+              "id": "be2e6784-7faf-4295-83a5-bb80f5a4d228",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "dragonite.png",
+  "width": 16,
+  "height": 96,
+  "checksum": "380c9138338eb0e0e7263a445c6438689bdc003a"
+}

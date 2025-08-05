@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "6e2c81b4-8be5-4049-ab62-eb7872609e8d",
+  "name": "25tagz/engineer",
+  "symbol": "sprite_25tagz_engineer",
+  "states": [
+    {
+      "id": "a4ba7dc2-5d5c-40c5-929a-6c515d285252",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "f129ae70-895d-46f9-846f-09d7b7cacd3a",
+          "frames": [
+            {
+              "id": "89c14e40-ec98-4528-8322-04c06ea42c9e",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "0b9c736f-9332-4e43-beab-4e5df3bdf58c",
+          "frames": [
+            {
+              "id": "5ac1c14b-c6ef-418f-994b-cc471a51863a",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "41adbac0-39a4-4674-82d2-d3f0f5465b40",
+          "frames": [
+            {
+              "id": "34b775a6-9242-4762-b628-167b830ade4a",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "ef3916dc-9f44-4570-a2b2-ed7a23196b5e",
+          "frames": [
+            {
+              "id": "d67d5b93-1e50-42bf-bb19-c32aef4e9ccc",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "c6ce23a8-5c3b-4aaa-9cae-7950defc27e8",
+          "frames": [
+            {
+              "id": "b74632ba-1a9b-457f-890f-3e0d875608f9",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "f80a8d48-90ee-4195-8f64-56f5fc55aeff",
+          "frames": [
+            {
+              "id": "dae5d1ca-10f7-488a-92c1-8aa8666c3b0b",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "c24b5e2b-e06c-4cdc-badc-0f5cf6aee018",
+          "frames": [
+            {
+              "id": "70ca400e-c234-467e-905e-2e98e39cdee8",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "81cc845f-aea2-427a-b60e-83694b2aa433",
+          "frames": [
+            {
+              "id": "ec5ef82d-bc6c-48f7-90a1-e82d08924559",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "25tagz/engineer.png",
+  "width": 56,
+  "height": 56,
+  "checksum": "39efd6ec138cc7f9305e987048b4852f23f643da"
+}

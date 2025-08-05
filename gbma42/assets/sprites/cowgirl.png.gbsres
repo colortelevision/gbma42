@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "cacbef14-81f1-4d60-8298-ef4f9ed3116c",
+  "name": "cowgirl",
+  "symbol": "sprite_cowgirl",
+  "states": [
+    {
+      "id": "db40acca-60a2-4014-9638-acfc904f3d83",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "25c2608a-9d8f-492a-895b-4cedc4895bd0",
+          "frames": [
+            {
+              "id": "3b03a8cd-82b0-4d3d-9731-bbb4d45ec135",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "5894c4fc-4797-4270-add3-ed3e8cfca904",
+          "frames": [
+            {
+              "id": "7baac6ec-0a44-40bf-b8b5-180fe6d6fcc4",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "8e4747f2-b13f-4924-9358-92c5735c8f4a",
+          "frames": [
+            {
+              "id": "f0ef34f5-5764-45c6-be9e-b46a1cabb40f",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "58f5e7d8-bdcf-4989-a725-41d039ecf12a",
+          "frames": [
+            {
+              "id": "f26fe64e-ec66-46a3-9141-6b707441b7c0",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "053e7bdf-b5d1-45dd-bc88-5d318d86fcc0",
+          "frames": [
+            {
+              "id": "6bf072bb-4d8e-43ff-9dec-6865649d5f52",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "45b9298e-c7b8-4e1b-af73-ac539b814edd",
+          "frames": [
+            {
+              "id": "54ddaaf3-a729-415c-b231-4f50f5809de8",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "41df9535-e52d-4ac5-9c11-b077a360ddbe",
+          "frames": [
+            {
+              "id": "bb00a9d5-e50e-43c2-8ffd-4d99ef3f13d2",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "89618869-a814-4ed2-a685-e4daa97231dc",
+          "frames": [
+            {
+              "id": "46f658d6-48fd-4238-997c-574665ebc53c",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "cowgirl.png",
+  "width": 16,
+  "height": 96,
+  "checksum": "1b053b7f1b8b2ba36e67defc929c7dda73b1a705"
+}

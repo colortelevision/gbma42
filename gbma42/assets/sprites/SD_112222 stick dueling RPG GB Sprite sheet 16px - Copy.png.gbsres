@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "f60ae5f1-1fba-4485-963f-53228e049da3",
+  "name": "SD_112222 stick dueling RPG GB Sprite sheet 16px - Copy",
+  "symbol": "sprite_sd_stick_duel_1",
+  "states": [
+    {
+      "id": "2e147e1b-f342-4441-acb2-d400eedb0de3",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "8185ff37-c0a7-4240-83d5-4d5256a6cd29",
+          "frames": [
+            {
+              "id": "5ba96159-4ab3-482c-99d8-405e66c59c81",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "0663757d-5386-4227-8ec1-68665d4c3473",
+          "frames": [
+            {
+              "id": "eb942a8c-f47c-4e2d-910a-b0254df643c5",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "dc31138d-069e-4e6c-b354-9bf9dec32c9b",
+          "frames": [
+            {
+              "id": "6c2bb089-d571-47b1-8f4e-1f77a15c95de",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "5a35d581-e89c-44e0-8ca3-aa72cad642f8",
+          "frames": [
+            {
+              "id": "3cf741ee-e431-4b19-85be-2aa0bec0d47c",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "a1a9b154-d990-46d4-82c3-11dbdf98e24d",
+          "frames": [
+            {
+              "id": "8b4e5ee9-4b2e-4309-bfe3-fe33e2c16431",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "9382fd6e-195f-4e95-b77e-83a744d83592",
+          "frames": [
+            {
+              "id": "0008e733-5826-4437-9ff5-da9994bb0ee6",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "8abec93b-926d-4a95-9752-8a5fe3aca502",
+          "frames": [
+            {
+              "id": "99408139-08cd-47ef-ac67-93e9f3e6089b",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "227597e7-99ad-4272-851c-a3a12601c842",
+          "frames": [
+            {
+              "id": "dc2a7799-e8aa-4435-8764-83731e7cbcc1",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "SD_112222 stick dueling RPG GB Sprite sheet 16px - Copy.png",
+  "width": 96,
+  "height": 32,
+  "checksum": "b97189fae0fc876046cb5da8bf768b233672a11e"
+}

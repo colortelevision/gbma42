@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "4a100e04-9db4-4b1e-b802-872b06aa0ac6",
+  "name": "25tagz/rocket",
+  "symbol": "sprite_25tagz_rocket",
+  "states": [
+    {
+      "id": "ca095ba7-89b6-400f-bbda-b91ee7107e8f",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "481ba0ad-60a1-4014-981a-3f765465af78",
+          "frames": [
+            {
+              "id": "2c3c0279-05a6-4a4a-b65e-59d51af6382e",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "ade4c794-bc2f-4df8-a213-470ee513fa9c",
+          "frames": [
+            {
+              "id": "7a0663da-33ee-4369-a935-2fba9f436034",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "e61b4ed8-6f03-42a3-9b28-441c450c1303",
+          "frames": [
+            {
+              "id": "0ddb0a8c-2285-4fb9-bcaa-54bb989f80cd",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "993436ae-5f1f-46fb-aadd-7fc77a231381",
+          "frames": [
+            {
+              "id": "0137c899-fa35-4c10-9e31-24c6617cf00c",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "9ef9824c-30e7-4980-87c9-b1c012deebc1",
+          "frames": [
+            {
+              "id": "10d7d99b-3c32-4874-b631-f663c2147eed",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "e2c1def2-4651-4f89-97e3-1c56e0a37d2c",
+          "frames": [
+            {
+              "id": "049d494d-db2a-459f-a472-ca643b56fe71",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "86d3f99d-46ed-4bf6-9074-4c8802c0d84a",
+          "frames": [
+            {
+              "id": "44e666f8-ee9f-49c0-920c-951139bf1d10",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "dd47ed09-527f-4f8a-b1bc-3e6506017ed9",
+          "frames": [
+            {
+              "id": "30b95f51-b3f7-4bbc-8786-cdd014ac13e4",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "25tagz/rocket.png",
+  "width": 16,
+  "height": 96,
+  "checksum": "0970a0830d9f11b9ccf2886f01eb3b3c4bd0aa94"
+}

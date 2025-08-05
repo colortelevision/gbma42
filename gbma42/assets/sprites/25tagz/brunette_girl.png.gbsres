@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "7571f7a5-29c4-4833-acec-ad7d4cf4012d",
+  "name": "25tagz/brunette_girl",
+  "symbol": "sprite_25tagz_brunette_girl",
+  "states": [
+    {
+      "id": "75ebb79a-d0d3-4336-a407-153e2f0dfb05",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "5370d513-c7ef-47cf-baf7-b16efb9de066",
+          "frames": [
+            {
+              "id": "393264e7-ef69-41af-9d50-76da3b4ae96b",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "681b453f-3fbe-4dd9-89c5-4411c11660d1",
+          "frames": [
+            {
+              "id": "46cced29-6b7f-4877-a3cd-6960cb2852c6",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "88d4539f-5cd9-4d3a-b069-812f05f0c718",
+          "frames": [
+            {
+              "id": "8ccb2ce0-016c-4f7a-a34d-21d77a52c6e8",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "c80690a1-27a1-4827-8d4c-dd2d20458ca4",
+          "frames": [
+            {
+              "id": "87f38887-fab3-42ab-a609-1147cc8bc11b",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "8c1a10f6-a84a-463e-8518-1e901f6ffc25",
+          "frames": [
+            {
+              "id": "00a4cea5-cbec-4a37-9677-8ab616bb0b68",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "f1a4d896-9dba-449f-a9ee-4c797cda1d21",
+          "frames": [
+            {
+              "id": "de5bedc6-4ae3-44dc-a0dd-a58ee0947f37",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "b3e49672-026f-4333-a7a4-c70d77ed8c24",
+          "frames": [
+            {
+              "id": "c5791537-9427-4162-aebd-c7336644f10d",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "ac3aa2bc-06ad-4529-9e31-39bb5122ca6b",
+          "frames": [
+            {
+              "id": "f36e6991-4069-4677-8c15-1f9ebd5d5a1e",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "25tagz/brunette_girl.png",
+  "width": 16,
+  "height": 96,
+  "checksum": "c13cd6f29de23a8a929d0d62db510c231c6dc09e"
+}

@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "a4077544-3fc5-438b-9f6e-098daf71463d",
+  "name": "accountable ant animation",
+  "symbol": "sprite_accountable_ant_anim",
+  "states": [
+    {
+      "id": "2dc4ab2a-564c-4378-b294-e690c4cd4dd8",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "2a952e1f-430b-4607-9fb2-4dcf314666b8",
+          "frames": [
+            {
+              "id": "e5bbb47d-6bf3-4ca1-a395-6919684237cf",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "04346294-0c21-4767-8885-6976e79dea78",
+          "frames": [
+            {
+              "id": "712f1e7b-c9fc-40f2-a105-2777605db8c3",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "4c92e56c-7714-4b9e-b73a-69b2498b1cd9",
+          "frames": [
+            {
+              "id": "f507247d-93d3-42c6-aa09-c4dc0982a941",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "60df2aee-469c-47bb-9e3d-cad8db86dc04",
+          "frames": [
+            {
+              "id": "5b025390-fdf6-4dee-bc94-302b0212130b",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "2a3fd278-642d-4963-b387-58bf79ca4312",
+          "frames": [
+            {
+              "id": "b713dd70-561e-4b43-bdb3-3933e68d8fde",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "5f3ad06e-2d4e-41b2-8647-c677fc9eeb08",
+          "frames": [
+            {
+              "id": "063ac96f-55ed-4944-8c60-df1da2ce8622",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "71d79d86-59da-4a55-85af-2aac687c72ff",
+          "frames": [
+            {
+              "id": "e5fd4bac-55fc-42ed-806f-d03dfe517a83",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "2acef004-ddf4-47e1-8c97-906e1155cdf3",
+          "frames": [
+            {
+              "id": "a6187281-3349-40ae-a00c-70e321ce0cf3",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "accountable ant animation.png",
+  "width": 96,
+  "height": 64,
+  "checksum": "23e5b99649b747090d4b29630a71cd5088029c70"
+}

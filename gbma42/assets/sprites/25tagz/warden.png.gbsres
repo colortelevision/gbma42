@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "fbe396e2-86fd-446f-9ba6-9b224c4e8e63",
+  "name": "25tagz/warden",
+  "symbol": "sprite_25tagz_warden",
+  "states": [
+    {
+      "id": "59d84e33-8db9-44bd-9d80-107aae235731",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "9894f295-dce8-4757-8a22-bbe0c32f87c7",
+          "frames": [
+            {
+              "id": "b3d77671-8245-4fad-8d08-afb7d3c2d437",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "b3ded993-06a2-4714-aefa-c3edd82a1f4d",
+          "frames": [
+            {
+              "id": "ee2ac2d4-f09a-4613-91ad-3b40a9bbba45",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "8e2b0dc2-81a8-4572-b386-6f23ff98bab3",
+          "frames": [
+            {
+              "id": "4a854ae1-2434-4019-89c8-c545fe51dca4",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "a0ad4037-407e-4e62-affb-4d483a131fff",
+          "frames": [
+            {
+              "id": "d36ccf4a-ac7c-4a2a-8d51-a0fdde0fb1e8",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "e5827e45-4810-48a8-a219-deafbac32bfc",
+          "frames": [
+            {
+              "id": "80193962-3a3e-448e-ab91-e064a4ad9dab",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "4daf3c9c-6a4a-4264-913d-be05dc06af5b",
+          "frames": [
+            {
+              "id": "b419aee5-9b32-4ede-93f3-326836f4fffa",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "4ce67d6d-2171-4702-bdae-16550605932d",
+          "frames": [
+            {
+              "id": "4469b263-922b-4b11-b9d4-34cf670975a0",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "df6f501d-4ae8-45c5-b537-2e20c4418775",
+          "frames": [
+            {
+              "id": "1b33840b-f27e-4ac5-8813-21df58bc51a9",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "25tagz/warden.png",
+  "width": 16,
+  "height": 48,
+  "checksum": "c00aca21374fe20d1504063ca7f55dad76996d74"
+}

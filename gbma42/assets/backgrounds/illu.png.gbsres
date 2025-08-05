@@ -1,0 +1,12 @@
+{
+  "_resourceType": "background",
+  "id": "d4b3bb5c-3aa3-4aa6-8c77-aef681f7827d",
+  "name": "illu",
+  "symbol": "bg_illu",
+  "tileColors": "",
+  "filename": "illu.png",
+  "width": 40,
+  "height": 18,
+  "imageWidth": 320,
+  "imageHeight": 144
+}

@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "380ba7af-4e71-4c53-ac9a-67fb2cb201c5",
+  "name": "25tagz/attack_anim_2",
+  "symbol": "sprite_25tagz_attack_anim_2",
+  "states": [
+    {
+      "id": "dd415027-61c8-4cd4-80d8-b20c10a3a45f",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "51fd24ef-ca2b-4b5e-9771-b5f3880893af",
+          "frames": [
+            {
+              "id": "6853ebff-0b66-4e58-b821-8398b827371e",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "bb9b9b83-1510-4fc8-ac20-35a3d566dcd1",
+          "frames": [
+            {
+              "id": "d3810fd6-2a6c-48fe-85a7-6313f02e4cc3",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "ec8bdcb5-4666-4d37-af4f-fce09c670189",
+          "frames": [
+            {
+              "id": "4a99ab53-a96a-423f-bb59-bf323f28989f",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "92c3072f-cb41-4b07-8a5e-a9cb9d5627d4",
+          "frames": [
+            {
+              "id": "0f2f25bb-918c-4dbf-b4ee-fc492532b583",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "85852457-ed59-47e4-893e-c5499033c2b7",
+          "frames": [
+            {
+              "id": "557a153d-604d-4812-923e-f833b44f55dd",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "cca35e23-bbf2-4abf-b9b5-71e1f9ee0ccf",
+          "frames": [
+            {
+              "id": "78adb255-fb91-493d-beba-95a3fad684f1",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "74fb3257-944b-4fde-8994-578c0c88cd93",
+          "frames": [
+            {
+              "id": "b554a0c5-072a-47d1-a539-7e44abd5a30a",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "14d768ff-d613-4706-8679-1ab12b82f1f3",
+          "frames": [
+            {
+              "id": "7e41168f-c111-4b3f-8f2b-fe3caac4e089",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "25tagz/attack_anim_2.png",
+  "width": 128,
+  "height": 40,
+  "checksum": "ec0378f206a9f4e21cd09acbfc57005ec4f1260f"
+}

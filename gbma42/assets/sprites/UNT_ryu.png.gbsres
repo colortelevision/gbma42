@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "0dd0285e-aa87-4940-b9c5-0c1dddc3b067",
+  "name": "UNT_ryu",
+  "symbol": "sprite_unt_ryu",
+  "states": [
+    {
+      "id": "0f08d1fe-fa84-4fc9-97db-f7741bd9d51a",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "1c5e097b-4a19-41de-a5ca-3615d7d5e639",
+          "frames": [
+            {
+              "id": "3101030a-18d7-4367-b94b-852f8da0894c",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "eae1ab38-5f36-4c5b-88a6-238616e95ec8",
+          "frames": [
+            {
+              "id": "f705885b-b517-4bd7-b361-3812aee0e8c8",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "5e878857-92ac-4392-909f-a8da99dfdeff",
+          "frames": [
+            {
+              "id": "b11612da-0028-4949-a92a-8a9da6d6373c",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "01345c12-365b-4b5f-94db-d8bdbcf9fcda",
+          "frames": [
+            {
+              "id": "07604dee-e363-4d31-b658-cf2b89bb7d60",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "57025bc0-0b16-4b96-8e67-8371ef0fb80f",
+          "frames": [
+            {
+              "id": "24e36df3-dedc-462f-b044-0b8057aa0301",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "df10680b-62d9-439c-96b9-146111ab5e29",
+          "frames": [
+            {
+              "id": "16f53f99-a36b-42c1-be42-8ab93c03f97f",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "78440302-9504-406a-bd69-78f454b72faa",
+          "frames": [
+            {
+              "id": "a1e8cc26-c778-4e18-bd60-ff06db185b96",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "5c2bca25-9871-4665-897f-f0ae91b14f83",
+          "frames": [
+            {
+              "id": "93d7a9b8-d61b-41e2-9905-14ef0b1b4a7d",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "UNT_ryu.png",
+  "width": 43,
+  "height": 56,
+  "checksum": "c5b0fd145c0b20b51e2bd624327cdbb564d7c100"
+}

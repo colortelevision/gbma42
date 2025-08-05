@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "e335b0ed-cc74-49d0-9800-7151401790d0",
+  "name": "103122 singer ",
+  "symbol": "sprite_103122_singer_",
+  "states": [
+    {
+      "id": "300238d0-804c-435a-94a0-3f9879476173",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "48748b81-cbdf-4a90-aee7-ab132f1431cf",
+          "frames": [
+            {
+              "id": "47e30cd1-ff79-4121-93ec-29eea5157885",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "a4fffcd2-9abe-4cfe-8eb1-e815ecb83819",
+          "frames": [
+            {
+              "id": "86006880-1784-4546-9903-0e51a82e0546",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "cde9424f-0bcb-4e1b-8da3-fbaa62407712",
+          "frames": [
+            {
+              "id": "2f467f81-109e-4b53-b369-e0a0467d4973",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "99b8e208-ba65-45f7-9431-9e61888e8ce7",
+          "frames": [
+            {
+              "id": "52c2f71c-de60-4566-bbc7-b2bfa5ed1ecc",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "05841a09-b6a5-4a3a-b148-19c323620111",
+          "frames": [
+            {
+              "id": "b63b1800-04c4-47a3-9906-1222a2d21a66",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "56f67bc8-d91e-41c7-96b5-bbf74ca24cb9",
+          "frames": [
+            {
+              "id": "d8fff79b-afa9-4186-9afd-146a607e2f0f",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "7bc3d925-254d-474d-927c-10c6d45a207b",
+          "frames": [
+            {
+              "id": "348ed467-2d03-4172-b1f4-ab2ccf3c6dbc",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "6daa2f54-6549-4145-83dd-0fc4fcb4ba48",
+          "frames": [
+            {
+              "id": "1167c6f2-1d72-42e8-ad4c-41b90535ace7",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "103122 singer .png",
+  "width": 36,
+  "height": 64,
+  "checksum": "dc719a5a00e8cb2492508fac235f15825c8de598"
+}

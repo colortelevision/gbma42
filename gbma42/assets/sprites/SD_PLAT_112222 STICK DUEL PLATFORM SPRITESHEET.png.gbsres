@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "14367d1b-5315-42cb-90c9-160d972a0591",
+  "name": "SD_PLAT_112222 STICK DUEL PLATFORM SPRITESHEET",
+  "symbol": "sprite_sd_plat_112222_stick",
+  "states": [
+    {
+      "id": "5c47193e-652f-48d4-aab2-c92aa2291642",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "9a791741-db96-4854-b5c1-350789c18d31",
+          "frames": [
+            {
+              "id": "dc184fd8-d329-4893-898a-a3cf7882313e",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "eefaadad-9bbe-4384-8d9b-d88a03fefb1d",
+          "frames": [
+            {
+              "id": "454072e7-fa7a-4d30-aa46-ac66dab4f360",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "9656ccd0-40a6-4b2d-bf40-41e205fda72d",
+          "frames": [
+            {
+              "id": "b1cf8b0e-9702-4665-b981-05e9dd0fffd0",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "e37b3a1a-fbfa-4d13-b0d2-0c4aa5e2695e",
+          "frames": [
+            {
+              "id": "bd94b4fb-4723-4b83-bf57-131be8defc78",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "a95043be-1eb1-468c-9b4c-2016b9c34268",
+          "frames": [
+            {
+              "id": "86ab7007-8dbd-43a0-9682-e457024878a4",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "2c91eea1-3f7b-4364-a427-2d6105b7f7bd",
+          "frames": [
+            {
+              "id": "b02f8173-a27b-471e-8c40-fe3e756340f5",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "347861a5-6bbe-4b31-82c9-73b04c5224c5",
+          "frames": [
+            {
+              "id": "3f22cc5c-f9ed-40ef-913a-d46398b9d851",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "af6e37c6-8215-4b18-a1bd-7ab6ade1a23c",
+          "frames": [
+            {
+              "id": "a6d6ffa4-ba60-4757-8cb6-d1a955bdd1b7",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "SD_PLAT_112222 STICK DUEL PLATFORM SPRITESHEET.png",
+  "width": 88,
+  "height": 160,
+  "checksum": "19e376e57c886e9f36e84b11fdd759cbe1a942b2"
+}

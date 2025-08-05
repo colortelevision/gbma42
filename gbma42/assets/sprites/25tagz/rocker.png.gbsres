@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "2181f421-51f2-4360-8313-8bd855fb8965",
+  "name": "25tagz/rocker",
+  "symbol": "sprite_25tagz_rocker",
+  "states": [
+    {
+      "id": "5116dbd5-eb6a-42f4-917f-6d3f4eb7c166",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "69e9c3ce-950a-4c82-8d72-2a08d5c83ee4",
+          "frames": [
+            {
+              "id": "2e8e962b-5c49-4e93-b332-1fce9468243e",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "1cf4b8d0-7f00-4820-917f-80f3e933d519",
+          "frames": [
+            {
+              "id": "008507ec-b855-4b11-993b-8af232415223",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "c65118f3-1dcd-4a04-8dc4-d5c0f31d4999",
+          "frames": [
+            {
+              "id": "86b99759-6ba6-4ace-9d41-83aba91905d1",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "3a405a9b-f120-4465-8239-4af2faac70f7",
+          "frames": [
+            {
+              "id": "1957e30b-78e6-4d45-9589-77f6eb3512b9",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "4fabe02e-b746-4aec-86a2-3a48a4b03d54",
+          "frames": [
+            {
+              "id": "6a581962-e763-4351-8c34-025dabc973ea",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "096804b1-786a-4714-9bc4-9c4b15526102",
+          "frames": [
+            {
+              "id": "bad6a563-1eeb-4885-8d83-f6707f9bcae4",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "7330bbd4-c117-4d5b-b1b0-4fe9f4cff1d3",
+          "frames": [
+            {
+              "id": "fb27ae5f-f4b1-45b3-8034-a0ca842a375a",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "fb7ceff2-a3ca-4117-aada-209c4c729e0f",
+          "frames": [
+            {
+              "id": "4a344721-c98c-4b61-b982-1e61b8d8b496",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "25tagz/rocker.png",
+  "width": 16,
+  "height": 96,
+  "checksum": "6c8c7c710d52178b0d54ba74ea75b8b398ab1755"
+}

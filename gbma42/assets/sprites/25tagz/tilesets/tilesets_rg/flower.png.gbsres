@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "a283ff2f-c41f-489c-a5b8-afa4afe557d4",
+  "name": "25tagz/tilesets/tilesets_rg/flower",
+  "symbol": "sprite_25tagz_tilesets_tile",
+  "states": [
+    {
+      "id": "b482ed2f-2106-44d3-829a-1cfa8f9810b9",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "4e1970e8-4d73-40e2-bb2c-320b982009da",
+          "frames": [
+            {
+              "id": "a0d1db73-eb74-4e9c-85ee-af0be3ad4840",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "f6073ca6-22e5-447a-a2c9-d80418fad987",
+          "frames": [
+            {
+              "id": "eae1bf6f-4909-4590-b69b-178a22f936f0",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "587f79f7-2ed9-4ab8-b636-890243a31630",
+          "frames": [
+            {
+              "id": "dd1f7dae-91e4-459d-a594-7b7f9c106024",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "ac810e9d-5908-4b5b-a8b4-4fde2436a67d",
+          "frames": [
+            {
+              "id": "2115ae22-0ecd-4703-9442-e1ad0d791100",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "3ed93122-3d59-416b-bdd3-ea2a3424326e",
+          "frames": [
+            {
+              "id": "102cabb9-51ba-4efa-b564-83dbc2734808",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "5a0de22a-5c97-4319-bd51-9202fe3ab3fe",
+          "frames": [
+            {
+              "id": "e92272b4-1bf9-4a93-8eba-3e12221b5015",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "c1746e0e-07f3-4744-afeb-4a536a4d9727",
+          "frames": [
+            {
+              "id": "1fdbc9d1-6bc8-4eca-8f02-6435382acc3e",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "c22e1715-093e-427d-a753-492ffd1ddfd9",
+          "frames": [
+            {
+              "id": "62fcdda3-c96d-4559-babd-5bef38b21111",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "25tagz/tilesets/tilesets_rg/flower.png",
+  "width": 16,
+  "height": 8,
+  "checksum": "df145cb0bc196672ffe991e5a4d9dff939321e6e"
+}

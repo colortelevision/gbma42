@@ -1,0 +1,12 @@
+{
+  "_resourceType": "background",
+  "id": "9a0601ec-d40d-4387-9afc-74bdbf10a4fa",
+  "name": "cave",
+  "symbol": "bg_cave",
+  "tileColors": "",
+  "filename": "cave.png",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144
+}

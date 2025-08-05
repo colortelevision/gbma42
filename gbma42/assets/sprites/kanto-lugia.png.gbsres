@@ -1,0 +1,158 @@
+{
+  "_resourceType": "sprite",
+  "id": "c78773bb-30cb-4b76-af40-a94dd2a5223d",
+  "name": "kanto-lugia",
+  "symbol": "sprite_kanto_lugia",
+  "states": [
+    {
+      "id": "709f3cc2-4b63-4cb2-9cfb-9445e860f356",
+      "name": "",
+      "animationType": "fixed",
+      "flipLeft": false,
+      "animations": [
+        {
+          "id": "3192ff38-f626-4b57-ac34-d1e0a5b0877b",
+          "frames": [
+            {
+              "id": "4798bebb-f8af-4f74-a802-e59cede15ade",
+              "tiles": [
+                {
+                  "id": "57eaefe6-e405-40c0-ac6e-96587760c687",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 0,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "6a241807-ad59-466e-b72a-c994ef8d4d62",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 8,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            },
+            {
+              "id": "72d1812d-56b1-4d15-b52b-ff2cd9fc9196",
+              "tiles": [
+                {
+                  "id": "d790ecd3-2771-47cf-9519-42e1fc63e2f4",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 16,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "ee69cd60-77dd-4a5f-827d-6654c2752b71",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 24,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "d4253185-6738-476e-ad76-488b97d27080",
+          "frames": [
+            {
+              "id": "ac62dbec-d41a-4db0-a2ed-b2a2b5f97ef2",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "03aa61c5-54ff-4ea0-8180-fdf3aa70dc7f",
+          "frames": [
+            {
+              "id": "2e4ad2b3-3ecc-4272-81eb-430d5c7f6122",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "6921f36f-5314-4150-b0e5-c309ab40a640",
+          "frames": [
+            {
+              "id": "eb697d23-9b0f-4a00-adf3-277065dcd273",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "9371ff9c-a836-4ab0-a212-5ccaf09778a3",
+          "frames": [
+            {
+              "id": "b9019ce7-3c9f-498b-8624-f7d09b34d834",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "f655f5a0-9913-4f6b-a623-c68602de4661",
+          "frames": [
+            {
+              "id": "570f5ea2-db13-4c13-a287-d0ef12c48687",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "872a0b2e-df75-4857-abe0-7269835f0f9b",
+          "frames": [
+            {
+              "id": "57dc542e-fea0-4a6a-98aa-de3e48813e69",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "041109ed-c7af-471d-b040-7c3bf18df84d",
+          "frames": [
+            {
+              "id": "1caae5eb-4d77-4b29-b6d6-14fcfcdb2aef",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 4,
+  "canvasWidth": 16,
+  "canvasHeight": 16,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "kanto-lugia.png",
+  "width": 32,
+  "height": 16,
+  "checksum": "120fadf6873c4b265c250da5b8451db991b762af"
+}

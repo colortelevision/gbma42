@@ -1,0 +1,12 @@
+{
+  "_resourceType": "background",
+  "id": "9786ce8b-49dc-428b-8368-b2030aefe3e2",
+  "name": "space_platformer",
+  "symbol": "bg_space_platformer",
+  "tileColors": "",
+  "filename": "space_platformer.png",
+  "width": 150,
+  "height": 18,
+  "imageWidth": 1200,
+  "imageHeight": 144
+}

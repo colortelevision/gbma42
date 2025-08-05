@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "550bdb63-87f5-4456-99b5-c01eaf45e66f",
+  "name": "101622 pixel 3 stack hakusho style transparency enabled",
+  "symbol": "sprite_101622_pixel_3_stack",
+  "states": [
+    {
+      "id": "4717cb51-c072-4933-8497-e58621ebb25e",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "4e48a489-c7e1-4874-8ada-ca8b221180f7",
+          "frames": [
+            {
+              "id": "57f3bdc5-134e-4dde-94d8-4eea38b36151",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "2973aedf-79e3-4c98-a3e6-68b1adee025a",
+          "frames": [
+            {
+              "id": "f840247e-4fc3-473b-a84a-b473fb4f4406",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "0116053f-f11a-4640-8e71-f89730e1b171",
+          "frames": [
+            {
+              "id": "ac145564-5edc-4942-b3b8-0844d583b194",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "6c60b614-127c-487d-b392-53951fa73d21",
+          "frames": [
+            {
+              "id": "b691a1dd-e1cd-4aa2-9cc3-fd2d59cafafc",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "01519ddd-b96e-4fa3-80e0-ddab2c65fb85",
+          "frames": [
+            {
+              "id": "d55650af-c18d-4774-9597-3f9353a25ec3",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "22fa1f6d-2aca-4f1f-a911-51f73034b25b",
+          "frames": [
+            {
+              "id": "ad829c5f-8c90-4762-824e-ee3e67f2470a",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "2c9b5d54-6d7c-4a9c-9e37-96cef93887fe",
+          "frames": [
+            {
+              "id": "3ce19af4-31f8-42bf-8a60-9609bd8d55ec",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "f7f5b573-e145-4f6f-8f50-b93188a381f5",
+          "frames": [
+            {
+              "id": "8b5965cb-a566-45fd-a19f-685ebaa6ef97",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "101622 pixel 3 stack hakusho style transparency enabled.png",
+  "width": 160,
+  "height": 144,
+  "checksum": "daac0aff1a9d0a8ed6b3a11221767033f78a8dea"
+}

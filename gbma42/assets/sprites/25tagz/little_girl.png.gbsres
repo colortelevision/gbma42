@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "d802e81d-e714-4440-baf8-bf47dcc8ea53",
+  "name": "25tagz/little_girl",
+  "symbol": "sprite_25tagz_little_girl",
+  "states": [
+    {
+      "id": "fd3fa0a2-d099-4e67-bf8b-0a1ad278926b",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "43fe5a3e-b802-4b1f-b2aa-1b4a279fbc55",
+          "frames": [
+            {
+              "id": "f9925a81-811a-42fc-b10f-5910b4eb5336",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "15a1c46d-7873-43e1-a684-999b1f673949",
+          "frames": [
+            {
+              "id": "78c1efe6-2089-4b0b-8746-beeb64c29bf8",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "2b465834-1114-483f-97d8-ef4d6803653c",
+          "frames": [
+            {
+              "id": "a5e0ac79-1755-4931-a565-18fb5e1f9a6a",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "a51fd98f-bcae-4188-afbb-bc2aa5ddb30b",
+          "frames": [
+            {
+              "id": "ee3a7385-49a9-44c9-a301-4c339a0ca78c",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "587cd739-00dd-491b-a194-e2f22a51e9f1",
+          "frames": [
+            {
+              "id": "a9a274e5-df85-4c40-a8d3-c941e09ca003",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "ccb3d125-7d7d-43a7-8683-ce2f146d4143",
+          "frames": [
+            {
+              "id": "4305669f-8d1b-49c4-a5b8-2a31f7a8ca6f",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "f96709fd-f855-4e1d-bc52-84fa67718f40",
+          "frames": [
+            {
+              "id": "fe506d60-2b21-4189-8c95-428f0a562f69",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "6f02b744-db52-4d69-8c62-87f69ef16910",
+          "frames": [
+            {
+              "id": "8552b849-15d7-4830-99ec-6d7a7584359c",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "25tagz/little_girl.png",
+  "width": 16,
+  "height": 96,
+  "checksum": "30956ef2b7c271b9df18fc1ae354734dc6bdd6b4"
+}

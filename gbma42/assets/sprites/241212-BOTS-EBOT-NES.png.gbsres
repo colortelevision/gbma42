@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "9fec2c0e-15d4-464c-9d5a-f8ea36173341",
+  "name": "241212-BOTS-EBOT-NES",
+  "symbol": "sprite_241212_bots_ebot_nes",
+  "states": [
+    {
+      "id": "2992e64e-3169-4704-a4ea-f95fdd9dc641",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "7f5fb31b-f0b0-4428-aff5-522c5b9f59f7",
+          "frames": [
+            {
+              "id": "f98c1337-f21f-43d2-8187-7337b7da68c2",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "616f25a1-2b57-4ef0-bc7b-83ab434fd23f",
+          "frames": [
+            {
+              "id": "a071299b-0dfd-4ccd-9e9b-cbe94fe722e5",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "73d2057c-6417-41d6-beef-5b788c2acedd",
+          "frames": [
+            {
+              "id": "1983ede8-bc90-442d-9ad7-1b86b86a68e4",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "723c8de7-1e6b-416a-948f-b823e53b6abc",
+          "frames": [
+            {
+              "id": "13e6319b-85ad-4539-a4c6-d8e9e01d9683",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "825d5f12-5338-4c5e-ba1d-ab52ffb2d59f",
+          "frames": [
+            {
+              "id": "e71b36e0-814a-4e01-87a0-d022c2f29d6c",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "70c8fcdb-6be3-4798-ae07-88aaa05ee952",
+          "frames": [
+            {
+              "id": "8e0a52ce-d39d-45f4-ad14-2f3565647744",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "694c8e4e-965e-48ac-bb39-f7e33ed18816",
+          "frames": [
+            {
+              "id": "75c913f4-d8a2-4851-9827-874eab4ce5c9",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "b9cd2ccf-e933-4bcd-bbbf-b2cfb082b404",
+          "frames": [
+            {
+              "id": "99faa087-81a6-4f54-ae06-ef8e4ca0c770",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "241212-BOTS-EBOT-NES.png",
+  "width": 360,
+  "height": 360,
+  "checksum": "2c1d288d49395d8d8be19fa4104f6677a3610ae7"
+}

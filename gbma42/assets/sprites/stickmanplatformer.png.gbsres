@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "886140b1-c347-4e44-addf-9668be4355c4",
+  "name": "stickmanplatformer",
+  "symbol": "sprite_stickmanplatformer",
+  "states": [
+    {
+      "id": "14ce3275-9100-43ed-8ab0-41f5515538ed",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "243d6f9c-c759-4047-b829-4e409663a293",
+          "frames": [
+            {
+              "id": "bf20a221-946c-4122-ad19-57d2b8c9ec3c",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "0ac4c197-3f77-4cd9-babe-f93d49e40496",
+          "frames": [
+            {
+              "id": "f79e51a3-c2e5-45bd-97cf-c4c6155cfc56",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "36342397-f09f-4f85-a743-414a73a826f3",
+          "frames": [
+            {
+              "id": "74ade01b-c4ec-4bb3-bc2c-4f56c5b80e9c",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "3e52e9f5-8dbd-42a3-a16c-19ca81ed7db6",
+          "frames": [
+            {
+              "id": "d126110f-42f4-49cc-ae21-4801fb513715",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "de3ed01f-ceba-4258-8f85-4eb8a9688502",
+          "frames": [
+            {
+              "id": "338cba0c-884e-431d-a744-237dd1bfe726",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "87c85c09-a802-41bc-99e4-637e8dee6456",
+          "frames": [
+            {
+              "id": "6a19c357-a74f-45c7-a98f-50f5114c2459",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "f69a6ad3-5a3d-42a5-9bc9-39678ffd0711",
+          "frames": [
+            {
+              "id": "2c122d7a-9d86-4ca8-8c46-05bda1b56b13",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "12956e75-2955-4cdc-8dd4-75fa8d948342",
+          "frames": [
+            {
+              "id": "0b3904bc-6969-4c77-ac6b-7c803c518402",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "stickmanplatformer.png",
+  "width": 416,
+  "height": 91,
+  "checksum": "a88f4722ae8c8bdb7d65c84b193b8e372fa033a9"
+}

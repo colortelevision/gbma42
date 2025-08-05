@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "5059fa14-c62f-4b38-a541-03f29e9b8c5d",
+  "name": "092422 pokemon style UNTITLED sprites 5",
+  "symbol": "sprite_092422_pokemon_style",
+  "states": [
+    {
+      "id": "674e6705-6a15-4b4c-a477-6fa712e59947",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "e6debff4-4c9c-4464-9180-4a20c41ddc7f",
+          "frames": [
+            {
+              "id": "1ec5a810-3395-41c8-9c27-bf1f9f2f80ec",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "e0c9ca8a-215f-4820-ad72-a316201e819f",
+          "frames": [
+            {
+              "id": "35f87172-5a3a-48b5-936e-5c305689f97f",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "3db80ba8-2269-4bd9-8035-530cdf5a0a2d",
+          "frames": [
+            {
+              "id": "876368d8-d8c1-4b91-a3ea-ac4ff0bf1037",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "4cc15ab8-a4f8-4b0c-b92e-423ca49eac40",
+          "frames": [
+            {
+              "id": "657a0cc3-9a83-40e4-a4d8-11edcf6ea397",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "651d1e6a-71ae-4edb-9cb4-d860b3032928",
+          "frames": [
+            {
+              "id": "ff19cb87-8df5-48d7-a218-037b1e799d0e",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "946b6635-a675-499e-862a-e8e73e7b3de7",
+          "frames": [
+            {
+              "id": "a944d2b8-4d09-49c3-b8b0-093c81927157",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "beb46288-4a1f-42ff-9590-b67725bf2098",
+          "frames": [
+            {
+              "id": "d0a08be1-22a7-4371-8709-732b26de733d",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "79845a6f-8dec-4a20-9e22-649799826164",
+          "frames": [
+            {
+              "id": "de43311a-2076-42c8-abbf-5c0f186eed0e",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "092422 pokemon style UNTITLED sprites 5.png",
+  "width": 160,
+  "height": 144,
+  "checksum": "4dfb241d796e65df001c61e074a093b16aa16c7e"
+}

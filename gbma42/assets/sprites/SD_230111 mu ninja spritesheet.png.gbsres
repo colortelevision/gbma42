@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "d408f1ec-2442-46da-8a9d-a8578a18fb0a",
+  "name": "SD_230111 mu ninja spritesheet",
+  "symbol": "sprite_sd_mu_ninja_s_0",
+  "states": [
+    {
+      "id": "3f6df05e-442f-4e5d-9e30-26db402d823c",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "00570579-9c38-411c-8730-16b4a5e43d89",
+          "frames": [
+            {
+              "id": "58a5bd93-715a-408d-ae82-46c66d6c4ef3",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "80894add-e333-44a1-bc58-99f0707f141f",
+          "frames": [
+            {
+              "id": "2c3f066d-6e5b-42a1-ac5f-754952dcf5e5",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "a164d77c-fd6b-4929-946b-e98cbfbd9c74",
+          "frames": [
+            {
+              "id": "edc472ab-283c-4be6-8025-736f39566653",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "73785d42-f597-45d2-8b9c-52cc4eeec7bb",
+          "frames": [
+            {
+              "id": "0b601772-1d87-4c46-a85d-d7ce0e982840",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "87c68960-dcb1-4d71-936b-ac223dc66966",
+          "frames": [
+            {
+              "id": "6be8ba9e-4be8-4d84-90b6-189e513628c5",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "1a6962b4-4298-4705-baf0-e710c9f61f88",
+          "frames": [
+            {
+              "id": "693ac6e2-b3f2-4b11-bfa5-1bf366e7ebe7",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "f8230209-8210-4e57-ae21-469b65e8964f",
+          "frames": [
+            {
+              "id": "f0f72563-7078-48f1-9138-bbb00702b3be",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "99a982d6-acb5-4155-86b6-7bfe008457fb",
+          "frames": [
+            {
+              "id": "26565f36-64ef-4cba-927a-ea854454a46b",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "SD_230111 mu ninja spritesheet.png",
+  "width": 64,
+  "height": 32,
+  "checksum": "c5d611435d0251ed7530a80a7b14ac86613da1e6"
+}

@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "f2b7358c-5a07-462d-a864-44b0d198daba",
+  "name": "IRL_110622 beach dinosaur pixel sprite",
+  "symbol": "sprite_irl_110622_beach_din",
+  "states": [
+    {
+      "id": "1b74f48f-6d4f-4076-bd9c-973a85ca46ee",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "877dd171-0518-4594-ae0d-be7dc567811a",
+          "frames": [
+            {
+              "id": "1862ac02-92c7-4090-b85a-844aeff74283",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "4400ef88-a323-44be-b5c8-2dc48e3e7174",
+          "frames": [
+            {
+              "id": "3f2df3f2-296f-471d-af26-8f786aa97ad5",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "76f389e3-31a1-496f-bf12-22a53b05125b",
+          "frames": [
+            {
+              "id": "56ce2458-f73c-424a-80ad-6f669be1f590",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "70f8f7f9-0008-44d6-be34-d0e830342989",
+          "frames": [
+            {
+              "id": "50fc7eca-bc1c-44c1-af76-5dbb0335df27",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "61f24511-ff00-4a67-8a4f-3e1c0923a118",
+          "frames": [
+            {
+              "id": "1d3d3d9e-0f5f-480b-9dfd-55a6b9953b52",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "767ac73d-ca8d-4427-9420-01850864b5a8",
+          "frames": [
+            {
+              "id": "f89e192e-68df-4b80-a5bf-352d8eade117",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "85db0456-b102-4fac-93dd-325099d4a183",
+          "frames": [
+            {
+              "id": "8f6b4e2a-9248-406b-85d2-b57c3b8725bd",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "73bd25a1-46a9-4342-88cb-8340dea39513",
+          "frames": [
+            {
+              "id": "dde4aa10-1d98-4f25-b8cf-d052066ca1a3",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "IRL_110622 beach dinosaur pixel sprite.png",
+  "width": 64,
+  "height": 64,
+  "checksum": "4c91ec2b676ff775fc85272d28dd22f7a0df39bd"
+}

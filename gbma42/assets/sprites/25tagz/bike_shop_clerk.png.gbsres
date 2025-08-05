@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "4d843fa5-bc18-4b7d-b1db-16d6a64af191",
+  "name": "25tagz/bike_shop_clerk",
+  "symbol": "sprite_25tagz_bike_shop_cle",
+  "states": [
+    {
+      "id": "748f1341-9b39-42c9-8819-0638c02e373a",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "4ec72e0c-c1b6-4df2-b1d8-3c4fdbc07d5c",
+          "frames": [
+            {
+              "id": "39f7183a-259e-4117-ab59-ef9041e1d13e",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "273817ed-0ff3-469c-b3bc-f2a4bceca03b",
+          "frames": [
+            {
+              "id": "31164a02-9398-4de5-a7c4-6ff45b3b046e",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "a3f7b790-6809-49ff-9231-8cd0fb4ce971",
+          "frames": [
+            {
+              "id": "cf457a09-e48d-4d5a-80a2-a33506a94b02",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "313bd4e4-d7e4-4a8b-b052-50a7b599cf80",
+          "frames": [
+            {
+              "id": "cda17195-47d1-4323-b2f9-ce8889129f5e",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "09a6b07c-d853-4da8-991d-71d6e13234fc",
+          "frames": [
+            {
+              "id": "88fb6e23-9ea1-40ee-af1c-f104b86eac4a",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "5b0d1254-de90-4b00-9341-c2289ea2456b",
+          "frames": [
+            {
+              "id": "21081271-002b-4547-b7ce-4c277385c1c1",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "7c51e837-f5fb-4b4d-bbb5-a565708002d1",
+          "frames": [
+            {
+              "id": "092a040d-c790-427c-8ca7-2f67a26e16c3",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "1a464b4e-52aa-4105-b350-cff121194370",
+          "frames": [
+            {
+              "id": "f2459e5c-07c0-4fbe-86da-4ce0fa099aa6",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "25tagz/bike_shop_clerk.png",
+  "width": 16,
+  "height": 48,
+  "checksum": "2ff3dbb0f54f57689ca518ee0ef24e2e2dbb248e"
+}

@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "0366df8e-ed40-4c40-9cbc-02a91b5e5cf7",
+  "name": "25tagz/biker",
+  "symbol": "sprite_25tagz_biker",
+  "states": [
+    {
+      "id": "0a377cd2-582a-4de6-be71-90d9c8839c0a",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "2a3b5bcd-a44c-4a5f-85bf-4665de009f5f",
+          "frames": [
+            {
+              "id": "793be367-d6f4-4135-82d1-11e8fc6573a5",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "a4989b70-88f8-4278-9964-ba2a7867226d",
+          "frames": [
+            {
+              "id": "733716d2-2612-416f-89a4-3a3a9cedb73f",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "2d1302db-a3ef-475b-b5bd-edc38b9ea105",
+          "frames": [
+            {
+              "id": "20152ff2-f30a-4fbd-8d9e-9b015439bd57",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "107fae72-9369-441e-97a9-36489e6e344a",
+          "frames": [
+            {
+              "id": "12d41b74-b2ea-4a48-b454-71d04f84c39f",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "918722ca-46d1-4228-9c1a-168469fd4788",
+          "frames": [
+            {
+              "id": "84d1a8db-980a-4636-a24d-31bb6472e332",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "284641cf-e61c-4ab5-86df-5e1a55d0b8b1",
+          "frames": [
+            {
+              "id": "6242b50b-b229-42df-8d17-4652b6727fe7",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "867a7257-661a-4608-ab3d-dfa911799b35",
+          "frames": [
+            {
+              "id": "b39321e6-8170-4829-ba81-75175757c1e0",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "91b625d6-fe47-4cea-969b-7a0575406176",
+          "frames": [
+            {
+              "id": "1a7a3782-e88d-40f3-a312-2b08c31252b0",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "25tagz/biker.png",
+  "width": 16,
+  "height": 96,
+  "checksum": "f5eafce08d5bd37ab59cfc21d3e058da1f8f0765"
+}

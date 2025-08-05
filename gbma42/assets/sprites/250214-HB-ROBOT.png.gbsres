@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "5e2b9dbd-9e98-4567-9463-5612049466cf",
+  "name": "250214-HB-ROBOT",
+  "symbol": "sprite_250214_hb_robot",
+  "states": [
+    {
+      "id": "0671fb1d-fe39-4a4f-8cd7-733588c3f055",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "71b316d7-7c01-462f-baac-1e1208e7922a",
+          "frames": [
+            {
+              "id": "659c6bd3-cd87-4766-b90c-bf363badf7c1",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "3b718c65-922d-4c41-9539-232625442081",
+          "frames": [
+            {
+              "id": "1439bab5-e5a9-410a-aba5-4686c65e943e",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "c7d10fca-c290-45eb-932d-9b34d5f82874",
+          "frames": [
+            {
+              "id": "79b76441-540f-441f-ae52-fd03b87b28c6",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "6fe30c9d-1f53-40cf-9a14-77141aa22aa2",
+          "frames": [
+            {
+              "id": "a60c6764-8101-4546-b27b-e4434e1b50aa",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "7bac4883-cacc-43ed-8896-dd2d7a664504",
+          "frames": [
+            {
+              "id": "41c948c9-3c51-48d6-9e44-bf204e05e4b1",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "38b3d8c5-3c7a-4f6f-b8c8-b5ff0ba0e248",
+          "frames": [
+            {
+              "id": "c36951d4-ce6d-49d4-9d55-49a08c22d295",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "f30a7a94-26b3-4c80-948b-9d0c93ad7601",
+          "frames": [
+            {
+              "id": "da986dd9-1a52-42c3-be95-f846dd8784db",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "20fda7b1-c59e-456b-92b4-db417abec99f",
+          "frames": [
+            {
+              "id": "823a49b1-42cf-4b7d-859c-161e509b1817",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "250214-HB-ROBOT.png",
+  "width": 64,
+  "height": 64,
+  "checksum": "d8753a66d937d471affaf95efc8933d98376413a"
+}

@@ -1,0 +1,127 @@
+{
+  "_resourceType": "sprite",
+  "id": "f8c02ce7-be3d-4f60-851b-3125980c4bc7",
+  "name": "torch",
+  "symbol": "sprite_torch",
+  "states": [
+    {
+      "id": "ea338b13-8dc9-4b6a-a8e9-d07339364824",
+      "name": "",
+      "animationType": "fixed",
+      "flipLeft": false,
+      "animations": [
+        {
+          "id": "685af9db-01ad-4e41-be70-2b2aab3b88c2",
+          "frames": [
+            {
+              "id": "57cb537a-08fe-4c4c-84f8-f466b88e8efb",
+              "tiles": [
+                {
+                  "id": "4939a773-55e7-4b7a-aea8-c7dd90bb1626",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 0,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "c9906cd9-f9b5-4038-a055-8f540b470509",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 8,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "05dc22dc-8e3a-4a86-86d4-52e2bddd788b",
+          "frames": [
+            {
+              "id": "bfb03956-16ee-4e06-900c-e6ea781ce362",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "2c6e7aa0-13a1-489d-a955-7b950885dc24",
+          "frames": [
+            {
+              "id": "39f79cb8-b981-4582-a277-6cae6982367f",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "9d122ddf-8607-4d3c-b663-cc167098a5ba",
+          "frames": [
+            {
+              "id": "18206660-de4c-4d71-960d-fdfbf7377d32",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "d367eda9-aa51-4aa0-b12a-7e9238f9a322",
+          "frames": [
+            {
+              "id": "b9e5bdda-5968-4f35-a9d8-4a6ddf4bf8b0",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "ab5c133f-fc21-4333-ac4f-76c32dc9746c",
+          "frames": [
+            {
+              "id": "3974fcde-f2ae-4276-9f88-d821979d82b3",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "30cb9f04-8a1d-44a7-80cd-9a9ab9172bd7",
+          "frames": [
+            {
+              "id": "02af74a0-8a45-4805-8eb0-9c98018746ab",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "16b56a85-dab6-4dc1-a3fa-0d41e432001c",
+          "frames": [
+            {
+              "id": "1addea1e-48fc-442b-a82d-2adde5f5f9f8",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 2,
+  "canvasWidth": 16,
+  "canvasHeight": 16,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "torch.png",
+  "width": 16,
+  "height": 16,
+  "checksum": "7115d29144680ee075cf63709a5bd562d327b0a4"
+}

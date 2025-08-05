@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "7c54cf02-6f85-4cbf-906a-7e49128288fb",
+  "name": "hex_maniac",
+  "symbol": "sprite_hex_maniac",
+  "states": [
+    {
+      "id": "0210759f-a4da-4674-990f-f12c9b054b17",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "0906040b-4497-4711-bda7-ec333a80cf20",
+          "frames": [
+            {
+              "id": "cf3025a9-4e5b-4c8e-ad36-b224d0e4ab4d",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "83efb0c9-8f1d-466f-80ed-322a7caeb3f8",
+          "frames": [
+            {
+              "id": "d708c45c-da93-494c-9092-83816dbb4486",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "81fe1546-ea27-4ca2-ba41-67cdb92d0a19",
+          "frames": [
+            {
+              "id": "e213c2e6-1012-4180-b62f-75b2911ef79f",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "a81d90ab-7804-4238-95f2-ec368bf3d7ea",
+          "frames": [
+            {
+              "id": "21ff38f6-2afd-46fd-b0d8-728e49f8c785",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "d814596d-5f9c-4f09-8c12-4aa35fb0b799",
+          "frames": [
+            {
+              "id": "6fa67664-f124-47ba-a7a5-8e2d59a7d870",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "cd42e7b3-86df-4b01-9ae7-57514c421892",
+          "frames": [
+            {
+              "id": "0a2875a0-c5e8-485a-b651-ce6b4e05386c",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "137dc77c-1f53-42bd-a352-8756447c8911",
+          "frames": [
+            {
+              "id": "c4a5c302-06c9-4db6-aed8-d552acb192dc",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "6398ece0-fbd7-440c-8358-7d6524760ab7",
+          "frames": [
+            {
+              "id": "380ea845-c15f-417b-a425-801c8d5ff598",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "hex_maniac.png",
+  "width": 16,
+  "height": 96,
+  "checksum": "9f20c07bcb2b4845755ad74b2e0b9202cb496761"
+}

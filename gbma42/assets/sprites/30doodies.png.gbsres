@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "b8656219-7f47-4631-80cf-0e7e519e74c3",
+  "name": "30doodies",
+  "symbol": "sprite_30doodies",
+  "states": [
+    {
+      "id": "541e0538-ceb7-47ca-bb46-19414dfc4edb",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "f9d553d3-f846-47d7-964a-cd955e15fc0f",
+          "frames": [
+            {
+              "id": "200ab9b0-2d32-42dc-81ed-bc35c7b177dd",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "059fc3c0-a526-46b8-9c11-7ced4d77cae5",
+          "frames": [
+            {
+              "id": "b3df934f-f73f-4491-814c-5620397efc37",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "a098c5fd-65fb-4e46-9a36-65bec94a3285",
+          "frames": [
+            {
+              "id": "83c7a5e0-ea6c-4fc8-a689-15bd080d0333",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "4fb04c46-b3d7-49ec-baaa-0f25a05c70aa",
+          "frames": [
+            {
+              "id": "b7c23a85-1c22-46ce-92d2-9d934d37df5b",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "b0772329-7c6e-476f-913f-22a49aba6b14",
+          "frames": [
+            {
+              "id": "3510d16b-3131-4f09-8109-76f0857b0722",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "6e70281b-0462-4734-ba2d-5b0c0ad37e8c",
+          "frames": [
+            {
+              "id": "067105d0-be67-4520-bd7f-560c4b8e28c4",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "fb547a11-b749-4774-9071-464f767d5c99",
+          "frames": [
+            {
+              "id": "3ae35e8e-595f-43ca-a026-6be024241727",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "2f70f563-80dd-4373-91fa-736d99994ce1",
+          "frames": [
+            {
+              "id": "c3a890ae-996b-46da-b402-5cab50ad4a46",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "30doodies.png",
+  "width": 48,
+  "height": 40,
+  "checksum": "739c9e46feeb7dea7cf95b9fae48718940f25da7"
+}

@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "17db1b97-1e2e-4b75-90fe-05237e2db1b9",
+  "name": "Matt",
+  "symbol": "sprite_matt",
+  "states": [
+    {
+      "id": "1ec7434c-e3ed-4b3f-a0c6-e57f40a136a8",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "4a80a1a6-5c1a-4b04-8e9c-787ee8725015",
+          "frames": [
+            {
+              "id": "81904167-676e-4bf9-a6cc-6ab98afe8722",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "8c5b187b-41cc-4173-a8ac-3f20de0ffe33",
+          "frames": [
+            {
+              "id": "9e17edd6-e69e-4b8c-bbcb-712fdd9082f6",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "247b4390-4b33-44a3-8e30-24114d31e44f",
+          "frames": [
+            {
+              "id": "035f4e30-c6f4-41c1-b164-cfec1619aec1",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "b8f29eb1-d517-469a-aaad-39407437e473",
+          "frames": [
+            {
+              "id": "5cc4b8fe-04c5-45fb-9366-0359b55331ab",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "a90afef8-cfed-442b-b838-8d15d87aeb5a",
+          "frames": [
+            {
+              "id": "695bf234-9a03-4282-8217-8cc175037309",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "56d32dd9-65a6-4c73-ab53-69b42c3a4df1",
+          "frames": [
+            {
+              "id": "9dc89785-651f-428e-a83b-8db930dddb10",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "51020557-5b61-428d-be97-b22c01acb994",
+          "frames": [
+            {
+              "id": "56303711-68f1-4414-952e-a6c1383e32ee",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "39111e91-aca9-494c-88a8-6f621defdcea",
+          "frames": [
+            {
+              "id": "82346e8d-8890-46f5-b39e-b3acceee9491",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "Matt.png",
+  "width": 27,
+  "height": 56,
+  "checksum": "7d185aac6c7574428e4b1328818520c78311ac00"
+}

@@ -1,0 +1,12 @@
+{
+  "_resourceType": "background",
+  "id": "76c08ced-aca3-42d5-af6d-640e7c11608f",
+  "name": "holo",
+  "symbol": "bg_holo",
+  "tileColors": "",
+  "filename": "holo.png",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144
+}

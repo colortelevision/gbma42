@@ -1,0 +1,12 @@
+{
+  "_resourceType": "background",
+  "id": "9a2fecc6-6832-45df-b323-12d0a8e147e4",
+  "name": "shipbattle",
+  "symbol": "bg_shipbattle",
+  "tileColors": "",
+  "filename": "shipbattle.png",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144
+}

@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "45cd3c2c-7e25-4991-b5f9-dbce4fd5019e",
+  "name": "250211-peach-gb",
+  "symbol": "sprite_250211_peach_gb",
+  "states": [
+    {
+      "id": "fe78e9ce-9185-4994-83e2-1454251ff796",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "08459b16-5fea-4c73-b3c9-251994e434d0",
+          "frames": [
+            {
+              "id": "a4d34adf-176c-46e2-99b7-7aa011200bd9",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "5a0b3724-823d-40af-8b21-c8dbe8b48c64",
+          "frames": [
+            {
+              "id": "b60b34e4-99ea-4c9d-9181-50a5bb722ff9",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "5f9d06f5-1123-4447-b3fb-e568bbdaca7d",
+          "frames": [
+            {
+              "id": "d6987351-6d53-4b01-9b35-be792dd8abae",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "995a2cc8-8a83-4e2b-8738-9a898d913ad4",
+          "frames": [
+            {
+              "id": "9f71003d-839c-4ab8-a5c5-0d100aa19582",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "b04b604a-e3a0-4d51-bc02-938160db9b58",
+          "frames": [
+            {
+              "id": "324424ce-3152-4c4b-8235-d9b043b81d3d",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "c956ffa8-9d3e-4ce5-9408-778fa8c4ff82",
+          "frames": [
+            {
+              "id": "c4011d5f-b2ce-4959-adb4-50621c2a2d3b",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "3f1dcf80-0336-4c6b-9c04-688594c08138",
+          "frames": [
+            {
+              "id": "96e6fca4-d6c5-4b26-9194-e2330f89a85c",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "b722b638-d8a8-4a0c-90af-cf814b52a71a",
+          "frames": [
+            {
+              "id": "43233dd6-5d41-452d-843d-aeaafd769a7b",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "250211-peach-gb.png",
+  "width": 48,
+  "height": 32,
+  "checksum": "8a7e944bf48acd06b1143bc2018f0ae23f3ca542"
+}

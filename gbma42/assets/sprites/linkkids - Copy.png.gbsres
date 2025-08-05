@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "8252642e-94c7-491f-95a4-7c620a7d739e",
+  "name": "linkkids - Copy",
+  "symbol": "sprite_linkkids_copy",
+  "states": [
+    {
+      "id": "34b76498-d852-4ad8-8f46-704ecb07a0b7",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "d4dff73b-de68-47d4-8feb-f91dc4f15a4e",
+          "frames": [
+            {
+              "id": "c308e20e-c3a0-4545-bb64-631dab53317c",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "f0ddcd0f-adb0-4b4c-87cf-af1a7401e4a5",
+          "frames": [
+            {
+              "id": "8dc0a1fe-3f6a-498b-b617-4f596b86fcc0",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "7babe3c5-9652-4933-8e4f-41ec7d25b5a0",
+          "frames": [
+            {
+              "id": "78b0aff8-30e3-404b-8683-b015612cb86b",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "c0323ac5-4fd1-45e8-9df5-7e4af43f87cd",
+          "frames": [
+            {
+              "id": "b746b6c3-b8fc-48eb-a667-73c20aa257ce",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "36f2e943-7f01-47b3-bd4c-d0b6df630916",
+          "frames": [
+            {
+              "id": "8534613b-638d-468c-8f95-ddb3ee19b47c",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "edf8e137-8abe-4776-85fb-ded002eff89d",
+          "frames": [
+            {
+              "id": "fbf77a7b-0cc2-4915-a0fb-d63d800ea529",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "e14c23c5-bb0e-45a6-a60d-6d765fb7898d",
+          "frames": [
+            {
+              "id": "74af74c5-7240-4bac-ac2c-5a26b07f9674",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "393e05a9-30f2-4eab-8c9d-a3140de1491c",
+          "frames": [
+            {
+              "id": "10d3881d-5b35-4af7-9da3-d20555c8f568",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "linkkids - Copy.png",
+  "width": 16,
+  "height": 32,
+  "checksum": "48db2fd48a96ace61213c006e78693072fe4f246"
+}

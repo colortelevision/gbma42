@@ -1,0 +1,12 @@
+{
+  "_resourceType": "background",
+  "id": "890e7a92-06b9-4050-9aea-0983af4e69c0",
+  "name": "machinery01",
+  "symbol": "bg_machinery01",
+  "tileColors": "",
+  "filename": "machinery01.png",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144
+}

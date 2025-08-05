@@ -1,0 +1,127 @@
+{
+  "_resourceType": "sprite",
+  "id": "84ec1fd9-e789-4f5d-8e4d-8cc9453d1ad9",
+  "name": "112022 max sprite art",
+  "symbol": "sprite_112022_max_sprite_ar",
+  "states": [
+    {
+      "id": "d2056924-b4b0-459b-84ee-d0560f5bf89b",
+      "name": "",
+      "animationType": "fixed",
+      "flipLeft": false,
+      "animations": [
+        {
+          "id": "503305d4-b0c8-4dbd-a63e-c64939261c32",
+          "frames": [
+            {
+              "id": "36e272cc-1d4a-4bf2-a514-f36fed4fbdcd",
+              "tiles": [
+                {
+                  "id": "37d9a5a5-70b3-487e-8cca-3e802024d583",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 0,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "a23c3ade-bbec-4220-b18b-cce72067ec57",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 8,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "1532631c-daf7-469d-9d01-4b2d6329430f",
+          "frames": [
+            {
+              "id": "44c7be19-e864-4f65-91c2-9d78beb482de",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "e69776da-a67b-4392-b696-c2da964a0da1",
+          "frames": [
+            {
+              "id": "6b762117-c8ee-43a2-988f-6225e12ca5e5",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "61a4dce9-c82d-43fd-ac55-a36ce625f64c",
+          "frames": [
+            {
+              "id": "50fcb435-bf70-4b9d-8983-02bc569e0b90",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "47e760b4-6146-4b9e-b1de-46f27656b850",
+          "frames": [
+            {
+              "id": "5b1dd900-2865-4f50-8622-648550a7e93a",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "d9fac08f-1062-4abe-b2b8-7d9f3bdb990e",
+          "frames": [
+            {
+              "id": "fc349e42-b667-4ff4-bf59-b6a0808494d9",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "b8c35c49-9751-4dac-92ed-517767ea86c7",
+          "frames": [
+            {
+              "id": "70e38fb2-c8f5-415e-bf57-98e754bd7659",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "43fbd0c6-b929-47a5-b7b4-c51e242ded62",
+          "frames": [
+            {
+              "id": "4f9d3705-6a3b-47b3-bad5-74c4cae2951c",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 2,
+  "canvasWidth": 16,
+  "canvasHeight": 16,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "112022 max sprite art.png",
+  "width": 16,
+  "height": 16,
+  "checksum": "1da96d17f82637dfc87cacedb62812d2362802a5"
+}

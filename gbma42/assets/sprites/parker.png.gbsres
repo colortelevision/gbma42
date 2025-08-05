@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "4f090808-d2f0-47ff-a22e-44abc56a053f",
+  "name": "parker",
+  "symbol": "sprite_parker",
+  "states": [
+    {
+      "id": "53dbf2d3-3538-4588-a8d4-f8bffde88ec2",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "8f8a4206-2c14-437e-b213-107729d5c5c9",
+          "frames": [
+            {
+              "id": "2c1401d2-ffaa-4c15-b8c0-d945e461f442",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "4b39464e-45e9-4149-8040-9b21a1bc75e0",
+          "frames": [
+            {
+              "id": "51825982-aed4-4c28-9b48-bc3a8151c544",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "d0b74f38-3d08-4781-be54-ca69db84449d",
+          "frames": [
+            {
+              "id": "b52c01ea-bef7-4816-ba03-78bb29c59098",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "375d2ad2-b9d1-4f14-a4b1-8b5a66cc07af",
+          "frames": [
+            {
+              "id": "881e3726-fcd0-4cda-b13b-6956d30df070",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "5b578cc6-970e-4712-9d48-164eeda48102",
+          "frames": [
+            {
+              "id": "3128a678-562e-4d34-a7bf-87a82df5401f",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "c8d60e72-d393-4795-894f-4893f8f6851c",
+          "frames": [
+            {
+              "id": "528942b8-691a-4437-aee3-097688503ef9",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "5da85445-f5e4-44f3-bcda-d4a808101b69",
+          "frames": [
+            {
+              "id": "3683e12c-4ab5-4158-928a-8984fe69ad20",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "465a63ce-9c2e-4f0c-9116-acccf9a7ec68",
+          "frames": [
+            {
+              "id": "e747b54f-2b3a-4892-9c05-f2d9b0ac2d09",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "parker.png",
+  "width": 20,
+  "height": 54,
+  "checksum": "fec0514c4104ae852c45bb7bff617baf4a6970e0"
+}

@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "4a624879-9056-4db2-a167-6dae96cca14b",
+  "name": "UNT_matt mouth spritesheet",
+  "symbol": "sprite_unt_matt_mouth_sprit",
+  "states": [
+    {
+      "id": "c2bbd6a8-f671-44bc-869d-f6d2d073ca57",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "5d304597-c2c8-418b-bff4-13c5d899f648",
+          "frames": [
+            {
+              "id": "ec7c7f09-708e-43c9-909d-396d8a481c41",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "4f8a5b02-6d3e-4139-b8f1-6dd39cae885b",
+          "frames": [
+            {
+              "id": "e8665735-c6d8-4373-892f-242f4ff0884a",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "f65c0655-4e65-4576-a231-517851ed8583",
+          "frames": [
+            {
+              "id": "841269b1-88c6-4cff-baf4-add07c648650",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "7eaf7809-2334-47e0-b571-1dc7a8cd0da5",
+          "frames": [
+            {
+              "id": "ea250a4d-2f17-40b6-88f1-24ca8c925abd",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "14c55e22-f1f0-44ee-80d5-dfd39461ce36",
+          "frames": [
+            {
+              "id": "4aa03cc4-8f81-4c45-97cb-5b0c97e4a566",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "12210b3d-7419-4b92-a284-66f5027abc6c",
+          "frames": [
+            {
+              "id": "9aed41d5-e3fe-49a1-a29c-7af25349d9e1",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "e9088ce2-9b49-44e2-b7cb-19702fc16bed",
+          "frames": [
+            {
+              "id": "7f18d136-21dc-456b-9150-127485e08a05",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "8ca22844-4012-4c54-9c04-6fde314511ea",
+          "frames": [
+            {
+              "id": "9de7ee15-66e9-4043-92c5-f14641c5e08a",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "UNT_matt mouth spritesheet.png",
+  "width": 32,
+  "height": 32,
+  "checksum": "c3988bb9bfda1808f6bbbff98749ecd7b45c7d7c"
+}

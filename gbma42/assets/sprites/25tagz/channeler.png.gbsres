@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "4df89767-dd0a-4ee6-a8b9-957684b58e6f",
+  "name": "25tagz/channeler",
+  "symbol": "sprite_25tagz_channeler",
+  "states": [
+    {
+      "id": "aedd58fb-28b2-41d0-8b7e-f5fb1a953736",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "7a37a3a3-b822-4f39-88c7-29d091aa4ea7",
+          "frames": [
+            {
+              "id": "a3216c3f-b882-4153-9119-5a6a2416a094",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "0a207b2c-fd3e-4dd1-bd88-a12853f30d4f",
+          "frames": [
+            {
+              "id": "93fdd28a-90cb-43e2-8c90-d44c420120df",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "c23a993c-8775-4a61-9b1c-d643b3b71eb2",
+          "frames": [
+            {
+              "id": "53cb417d-f48c-46be-b5c9-ed2a1cf55be5",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "4f8d6c08-091b-4976-992f-1b5f86470d27",
+          "frames": [
+            {
+              "id": "62e78815-79f4-4990-92b6-c119a1602e58",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "f0fd5558-0418-44a9-812e-bbc4eee1b4b8",
+          "frames": [
+            {
+              "id": "3313da62-1a31-47a5-8557-8da36578878e",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "4400c394-9673-45d7-9193-d0a6d829a734",
+          "frames": [
+            {
+              "id": "d8088173-81fa-4cde-b961-a10fde473488",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "36f90e72-128b-4c86-a9d4-399569f2896d",
+          "frames": [
+            {
+              "id": "505ed069-a49d-420b-9b2c-ba0c71c858a1",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "40ea19b2-fa93-4258-ac0e-7c11676c1789",
+          "frames": [
+            {
+              "id": "86a648a9-1b4f-4bcb-8b1a-97760658f449",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "25tagz/channeler.png",
+  "width": 16,
+  "height": 96,
+  "checksum": "7aae9b4f2e1ea0ec5719c690e69fc518210a5268"
+}

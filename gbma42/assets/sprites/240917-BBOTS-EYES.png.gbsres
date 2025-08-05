@@ -1,0 +1,220 @@
+{
+  "_resourceType": "sprite",
+  "id": "6ae2c2ab-91d2-4ce8-81fc-f863e8b009e0",
+  "name": "240917-BBOTS-EYES",
+  "symbol": "sprite_240917_bbots_eyes",
+  "states": [
+    {
+      "id": "d712afa8-4b77-4305-925d-9dadb19be453",
+      "name": "",
+      "animationType": "fixed",
+      "flipLeft": false,
+      "animations": [
+        {
+          "id": "f79ecaf0-c457-448f-a7c2-beb3f0033c4a",
+          "frames": [
+            {
+              "id": "7afc5aac-4940-4cec-9437-63ce48135041",
+              "tiles": [
+                {
+                  "id": "b7054ea5-b5dd-4eed-a379-6aec19949d22",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 0,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "b48219c3-34da-43fa-940e-08ae9e59ac53",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 8,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            },
+            {
+              "id": "772ad6f0-df32-4bb7-9678-c08d8dd41e0d",
+              "tiles": [
+                {
+                  "id": "6bc90776-7bab-4f1f-8002-942c3c3af97b",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 16,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "f046ecee-404f-42d4-be9b-e01c1fa85abb",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 24,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            },
+            {
+              "id": "793b67b0-7fa8-4b0f-99f0-635eed6d1089",
+              "tiles": [
+                {
+                  "id": "83045534-3b08-4c0c-9e76-e44a4e901321",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 32,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "cc698635-c0cd-4113-9e43-4f4ea817aa01",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 40,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            },
+            {
+              "id": "da791101-208f-4d0e-a096-74397e24127b",
+              "tiles": [
+                {
+                  "id": "13ae4fd7-db21-412d-9e00-db1ef0a5e108",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 48,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "ba938315-737b-471a-ab66-83b987b5e89c",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 56,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "a45910e8-5835-4976-8471-800963c853b2",
+          "frames": [
+            {
+              "id": "7ffd180a-eb46-49f5-84c4-d782587022e4",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "fe3f5a75-b5e6-44ab-a5d9-d2b7dfa22b66",
+          "frames": [
+            {
+              "id": "ae8a13f3-a5cd-47bb-987f-859c0c9c77fa",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "5ab25ba2-2a0d-418c-9e52-69091196b8f8",
+          "frames": [
+            {
+              "id": "96c78f3f-cad2-461c-ae57-770c214beacb",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "048418e6-cd83-4468-a12f-a571d0c5383c",
+          "frames": [
+            {
+              "id": "5a170466-3013-4bdb-8565-53139d8b0cd9",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "8acd0c74-7041-41b7-9934-c7304af462f1",
+          "frames": [
+            {
+              "id": "06be1db2-7a3e-4adc-b422-ab8deedac93e",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "6c58835b-b7af-43dc-af96-e0fe4eadeb10",
+          "frames": [
+            {
+              "id": "b8a6695c-afc5-4c69-aaf8-e50c51b31b50",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "8be4a5c0-d390-463b-a04e-08ad91551fe0",
+          "frames": [
+            {
+              "id": "e422f448-2bc0-4622-9cc6-c04bc46778fd",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 8,
+  "canvasWidth": 16,
+  "canvasHeight": 16,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "240917-BBOTS-EYES.png",
+  "width": 64,
+  "height": 16,
+  "checksum": "892262875308eb060dd4ab891d205daefb224716"
+}

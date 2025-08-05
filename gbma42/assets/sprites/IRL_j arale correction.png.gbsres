@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "1d815e8f-20f1-4353-b36b-82bf5de18617",
+  "name": "IRL_j arale correction",
+  "symbol": "sprite_irl_j_arale_correcti",
+  "states": [
+    {
+      "id": "d0bad3e4-6571-4262-8a7b-d6d2f7248f3b",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "e3239748-ae76-4dec-9bd7-a9b69519b015",
+          "frames": [
+            {
+              "id": "01a691e3-986b-4f96-9bcb-98740e39e3f9",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "5168b6e2-438c-4a58-93aa-f9eca8705b8e",
+          "frames": [
+            {
+              "id": "2cff6904-5bb7-4eda-9402-358f663adaa2",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "a76eb19d-15d7-4825-a402-c7478facf4cd",
+          "frames": [
+            {
+              "id": "559d017b-26ff-4c15-8699-61b9bf74c316",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "e3bd98db-9862-4e0e-8a2a-fd9943ffffb2",
+          "frames": [
+            {
+              "id": "1763397a-5b51-4eed-ab79-11cbdf17e438",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "8c9eb207-39d3-4903-9813-2aecc73f2e2a",
+          "frames": [
+            {
+              "id": "05e6bf1f-b6d0-476b-a191-90fd17758762",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "165b4c77-d4d2-4649-8f75-6888c503c36c",
+          "frames": [
+            {
+              "id": "33916019-7905-4e61-a916-529fc134059e",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "0ff5648e-b428-496b-b76d-fb87efb4dffa",
+          "frames": [
+            {
+              "id": "6b5e6122-35a3-41b2-bf35-262fc8495c35",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "4c77c665-29b4-44fc-8b9a-9c96bfe91a8c",
+          "frames": [
+            {
+              "id": "488bb0d8-b06f-4b89-9a96-63a0d2104d79",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "IRL_j arale correction.png",
+  "width": 200,
+  "height": 50,
+  "checksum": "f4c719eced5254e3492dfa17fa7aaf426f8b7bd0"
+}

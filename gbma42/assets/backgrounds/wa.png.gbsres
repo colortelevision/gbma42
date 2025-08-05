@@ -1,0 +1,12 @@
+{
+  "_resourceType": "background",
+  "id": "9f54c9d2-dc25-4284-8e2c-1ea07979999a",
+  "name": "wa",
+  "symbol": "bg_wa",
+  "tileColors": "",
+  "filename": "wa.png",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144
+}

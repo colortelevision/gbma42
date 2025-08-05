@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "ca5c9195-23b2-48ea-9506-d20cd1aa1acb",
+  "name": "25tagz/tilesets/mansion",
+  "symbol": "sprite_25tagz_tilesets_mans",
+  "states": [
+    {
+      "id": "9aedd256-28a6-4598-b82a-0545b67db399",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "77acfe89-d9af-41fd-ae8b-adf979926a14",
+          "frames": [
+            {
+              "id": "4c1f337f-27d1-401a-9e6c-83a681bab367",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "e43b9048-caf5-466f-8f53-0c139a92c5e7",
+          "frames": [
+            {
+              "id": "7cd10a43-cd60-4c4b-a55d-73f48c4cdfe1",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "6157881b-29b2-4328-901c-342ecc5f82a0",
+          "frames": [
+            {
+              "id": "d0b0d6ec-dbd1-4eba-8626-0484da246fd7",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "da87585b-301b-4c87-b37a-b8d7065f5828",
+          "frames": [
+            {
+              "id": "68803087-0d26-4a5f-909a-274a8be49cb7",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "f0bbd65e-1411-48da-ad87-ee33ad7f1fa5",
+          "frames": [
+            {
+              "id": "f051404f-29fa-4a91-900e-fdd8307023c6",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "203b4c82-2ef9-46fa-b0b6-7a81472a719e",
+          "frames": [
+            {
+              "id": "02db0e57-db87-4e5f-8258-9c073ba80a6d",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "1b8ed620-7d8c-4862-9208-061928016bd5",
+          "frames": [
+            {
+              "id": "c73a6964-54cd-4202-ae63-00e32c762d47",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "972ee529-7db4-4d43-a840-3338b7c713af",
+          "frames": [
+            {
+              "id": "fac4afef-f1f1-4b20-8c29-c5468635f36a",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "25tagz/tilesets/mansion.png",
+  "width": 128,
+  "height": 48,
+  "checksum": "439ea7973e4ea19d0f06f7a9c8748821350136de"
+}

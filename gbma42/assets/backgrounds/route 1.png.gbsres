@@ -1,0 +1,12 @@
+{
+  "_resourceType": "background",
+  "id": "4cb047c6-4cdf-4900-90b7-9b18159465c6",
+  "name": "route 1",
+  "symbol": "bg_route_1",
+  "tileColors": "",
+  "filename": "route 1.png",
+  "width": 40,
+  "height": 255,
+  "imageWidth": 320,
+  "imageHeight": 2304
+}

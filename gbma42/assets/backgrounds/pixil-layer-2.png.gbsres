@@ -1,0 +1,12 @@
+{
+  "_resourceType": "background",
+  "id": "aac723c7-4519-429f-8f10-1e89de321bc2",
+  "name": "pixil-layer-2",
+  "symbol": "bg_pixil_layer_2",
+  "tileColors": "",
+  "filename": "pixil-layer-2.png",
+  "width": 60,
+  "height": 36,
+  "imageWidth": 480,
+  "imageHeight": 292
+}

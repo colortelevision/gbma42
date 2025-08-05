@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "941b208d-1ad3-4713-81ad-0271c3501edf",
+  "name": "25tagz/gramps",
+  "symbol": "sprite_25tagz_gramps",
+  "states": [
+    {
+      "id": "76dd3059-6c3c-44e0-8153-ee5af5c6129d",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "825303cc-0c9a-413b-b380-58e7c872c250",
+          "frames": [
+            {
+              "id": "9d466c64-8ab9-4ef6-9688-39dfb27a42fa",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "f72704be-2ec5-4eef-bb58-d792dfe7485a",
+          "frames": [
+            {
+              "id": "f194cf6c-8817-4213-9ac1-5159b5a90f5e",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "dd1aff9e-bbde-4a23-bd41-e92ec3322c20",
+          "frames": [
+            {
+              "id": "5e34e32b-4859-4cce-b502-1575dffe6817",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "c7f624e5-7311-4c29-8169-d5d6281f539c",
+          "frames": [
+            {
+              "id": "ef973e71-78b9-447a-8366-c35ad8387fd4",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "92e10bfe-2fea-4567-9086-164c9dd3de51",
+          "frames": [
+            {
+              "id": "e5569679-88fe-4f7f-b1f3-c5079500a3bc",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "807c7fde-cd85-431b-aca6-5fbb26595f91",
+          "frames": [
+            {
+              "id": "669ba6d4-97c6-41d4-9160-9f96c0d7aaff",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "77e06dbd-0d07-412d-a2ac-6250f0060a7e",
+          "frames": [
+            {
+              "id": "485fb02c-809b-415b-8cce-5ef98c1946e2",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "2a116882-494e-40c5-9c5a-735d0a11eb13",
+          "frames": [
+            {
+              "id": "6c02c9dd-ff7c-4bb5-a513-a2c2ef05099d",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "25tagz/gramps.png",
+  "width": 16,
+  "height": 48,
+  "checksum": "01403741d51d71057f9c9bbd84708c65a1827cb9"
+}

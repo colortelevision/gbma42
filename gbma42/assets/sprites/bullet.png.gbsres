@@ -1,0 +1,127 @@
+{
+  "_resourceType": "sprite",
+  "id": "8a39ed8f-086c-4d90-96e6-8327209f3adc",
+  "name": "bullet",
+  "symbol": "sprite_bullet",
+  "states": [
+    {
+      "id": "7dcd869c-145c-4cf6-9e91-287e50752bbf",
+      "name": "",
+      "animationType": "fixed",
+      "flipLeft": false,
+      "animations": [
+        {
+          "id": "193be9f4-1600-4cf8-b47d-820f8e7f9289",
+          "frames": [
+            {
+              "id": "3cf8118a-f238-48b7-b75c-d8204ccc9bdf",
+              "tiles": [
+                {
+                  "id": "bf555ef5-a69f-4c98-9ee0-8ef9fcef102c",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 0,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "3c781d08-37d6-40d5-9b58-57ad2c9b1f7e",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 8,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "798fe539-c353-44fa-9881-c4da2711148d",
+          "frames": [
+            {
+              "id": "43ad24ab-fc8c-4593-84ad-fe7b94118c8e",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "d510093d-72d7-4431-935f-65b304881102",
+          "frames": [
+            {
+              "id": "8d20030d-953f-4747-b24b-8832ae053bd7",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "992abf7e-5e27-4415-932e-e8373e03d244",
+          "frames": [
+            {
+              "id": "96922692-a5f6-4afe-81ee-6e01234b4a5a",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "1aca723b-9645-4eca-9479-13ceedeaae05",
+          "frames": [
+            {
+              "id": "c3cc106b-ea4a-4167-9e8d-3965f8795dde",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "a2a148a6-b9e4-4a9c-91e0-473b516e7243",
+          "frames": [
+            {
+              "id": "4f49366d-8da1-4bea-9a42-c37016f20ccf",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "a5f212d3-8241-4eb4-a003-a0bef1b2bc11",
+          "frames": [
+            {
+              "id": "dcf6654f-3160-4f9d-bdaa-3fcf7ea20acb",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "5873e789-d0d0-4d30-9078-f05633ba0a64",
+          "frames": [
+            {
+              "id": "597bb77c-3f87-4911-8ed5-26265c9ae7f4",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 1,
+  "canvasWidth": 16,
+  "canvasHeight": 16,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "bullet.png",
+  "width": 16,
+  "height": 16,
+  "checksum": "20f72d8c2befb3e03da3f64a307172a5d95853d1"
+}

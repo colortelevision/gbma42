@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "de7de8b9-25b6-4f82-a3a6-aa2c0c0916ee",
+  "name": "241107-BOTS-GBOT-CB",
+  "symbol": "sprite_241107_bots_gbot_cb",
+  "states": [
+    {
+      "id": "c58faba3-8c14-47db-ba11-bdc5aa561c8a",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "f40e0e98-c492-4f20-8f8c-4463b1f0de0a",
+          "frames": [
+            {
+              "id": "8a17482c-bde4-4027-9024-2be67a5d9777",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "b7fc16d7-546e-4464-9fa3-f690025a64f3",
+          "frames": [
+            {
+              "id": "04e3ceec-7cdf-4527-b990-2e01faea0fc3",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "cd0ff812-ca12-4d03-b80a-f16c9e4a81dc",
+          "frames": [
+            {
+              "id": "3d848da0-3dc0-4f23-a588-97a2d9065062",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "4046cb2e-e8a0-4f72-a3f3-b9ec7a0a5d9c",
+          "frames": [
+            {
+              "id": "3ae893c5-4755-4020-88f3-e17f828833f3",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "24e2cbb9-32e1-44d4-8248-fcbf384a24b2",
+          "frames": [
+            {
+              "id": "7e3f4fe0-2e5b-4eb2-858e-129f78d7fc80",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "384ee464-d535-4bed-b1c5-f22e80e21349",
+          "frames": [
+            {
+              "id": "5a4060c3-50f9-4517-a074-033b5e38dffe",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "32fd6ccc-3e2a-4c8b-8f22-590798647d39",
+          "frames": [
+            {
+              "id": "f8d97d9f-c7d8-45b5-b849-52db1c9a506c",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "f038456c-8660-483c-832a-120bebe7db92",
+          "frames": [
+            {
+              "id": "848be604-61d2-4e6b-ab88-46fea4aee749",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "241107-BOTS-GBOT-CB.png",
+  "width": 851,
+  "height": 851,
+  "checksum": "4ffdf267019e3a8ab9bcc950af5920bb18887574"
+}

@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "7f59dcaa-c6e7-4fe5-b331-9183709f8b3a",
+  "name": "230310_MAURICIO_RUNNING",
+  "symbol": "sprite_230310_mauricio_runn",
+  "states": [
+    {
+      "id": "3c8ef46b-02af-49a3-b1f4-fda0a10eac41",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "cb77f545-8ad4-459b-9363-1046078f1306",
+          "frames": [
+            {
+              "id": "e9970a40-d2c7-4c3c-913a-f32c4768ea3e",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "12a6589a-e953-45d6-98e2-50b418f9f311",
+          "frames": [
+            {
+              "id": "277e0b9e-044c-471e-9329-2ae85771e58a",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "5e4dc5fb-631f-4760-8666-416d13739772",
+          "frames": [
+            {
+              "id": "c0b383e4-78ce-49af-b894-0f6f27ca7d32",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "5a12c2bd-77d7-49f0-86e8-e97bb9892753",
+          "frames": [
+            {
+              "id": "f22e76c2-e992-4aee-b6f8-85fe52422ea4",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "5585c666-329b-454a-bc51-a3b3355f5a30",
+          "frames": [
+            {
+              "id": "dfa03a49-0629-4e97-a5a4-1d89f116da57",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "540b70ab-1a0f-4c09-9fa4-a92d0ece6257",
+          "frames": [
+            {
+              "id": "75147e16-93ed-4851-8483-b5ff1c70fc0c",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "56f451e9-e0a4-4b7e-8048-7625d800db07",
+          "frames": [
+            {
+              "id": "beec8e3a-b141-442a-8411-7b10ae1142c8",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "9dbbc395-e7e0-4dbe-a27f-120d29bc980a",
+          "frames": [
+            {
+              "id": "db6cddbc-17b3-46f8-b5cc-4cc4f48311a8",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "230310_MAURICIO_RUNNING.png",
+  "width": 64,
+  "height": 64,
+  "checksum": "74fc6bdc84069f0301760210933becdc0c504eb8"
+}

@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "46c365c9-f571-46eb-b092-9ccc399150a1",
+  "name": "pixel 112022 geeker2",
+  "symbol": "sprite_pixel_112022_geeker2",
+  "states": [
+    {
+      "id": "ed03f15f-cafd-4350-bbe2-69ad711dd4ff",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "6c403ef3-98bf-4910-8e0a-069755c159b3",
+          "frames": [
+            {
+              "id": "96a18ee5-521d-438d-9f44-3688973432ad",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "cdd159e7-5210-4286-aa27-b60622bb8444",
+          "frames": [
+            {
+              "id": "888da91c-e5ad-4a63-a831-c9169043b047",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "b87c6c67-a66f-4ac2-8cbe-50523d7f3076",
+          "frames": [
+            {
+              "id": "c8cf49cb-e9a0-42ad-b583-ff7b8f3dd271",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "69be708c-13d4-4e98-ba0c-766b69a5425c",
+          "frames": [
+            {
+              "id": "f36e43e7-67ec-42c2-ab18-068bf1f8c7c7",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "41585c4c-145b-4eea-8adf-2621c67d0839",
+          "frames": [
+            {
+              "id": "42d6dd6f-c4f8-4871-b21c-5ce480854544",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "7c55d695-dba1-4485-aec2-ad8792aa4a5a",
+          "frames": [
+            {
+              "id": "52774c6e-8e6b-4574-b2dc-7d853911f3ed",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "6439070b-93c6-4af4-a2de-dda8d348efc3",
+          "frames": [
+            {
+              "id": "0d908f3d-e878-4870-ba16-2333143ac179",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "9b6284e6-642d-46a3-9906-9a144ace01f4",
+          "frames": [
+            {
+              "id": "059efeda-6699-4cab-b0d0-d609c562a880",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "pixel 112022 geeker2.png",
+  "width": 171,
+  "height": 170,
+  "checksum": "22fda987e66d4569467c371ee0d3f15b9ad6094f"
+}

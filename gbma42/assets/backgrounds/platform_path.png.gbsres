@@ -1,0 +1,12 @@
+{
+  "_resourceType": "background",
+  "id": "3e3abd12-3120-4c36-8f0f-90f9cd04b0a0",
+  "name": "platform_path",
+  "symbol": "bg_platform_path",
+  "tileColors": "",
+  "filename": "platform_path.png",
+  "width": 161,
+  "height": 18,
+  "imageWidth": 1288,
+  "imageHeight": 144
+}

@@ -1,0 +1,12 @@
+{
+  "_resourceType": "background",
+  "id": "71e5b70a-8746-412e-85b6-bca9645a1cd5",
+  "name": "colortv homepage tileset",
+  "symbol": "bg_colortv_homepage_tileset",
+  "tileColors": "",
+  "filename": "colortv homepage tileset.png",
+  "width": 20,
+  "height": 18,
+  "imageWidth": 160,
+  "imageHeight": 144
+}

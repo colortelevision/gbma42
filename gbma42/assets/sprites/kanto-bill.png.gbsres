@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "5375f82f-a591-4a45-bb03-51452678e7d3",
+  "name": "kanto-bill",
+  "symbol": "sprite_kanto_bill",
+  "states": [
+    {
+      "id": "297317cf-468b-4830-84ba-02f9169695eb",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "61ca4dd0-0394-4af5-a5cf-fece2c4dd2e3",
+          "frames": [
+            {
+              "id": "11adb967-65ef-4ca7-bc74-0522b5d59eed",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "e0f0617d-dd7e-472a-8587-7e764da0abac",
+          "frames": [
+            {
+              "id": "32a9a008-eaa2-4bb4-8a1f-a1a95617ba6a",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "e6d2b509-d79d-432e-97fe-c63c76a78c60",
+          "frames": [
+            {
+              "id": "5229d921-31dd-428e-93f3-dbd6c1225ef2",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "584fe581-8e52-4259-af0c-4ea0e25abb60",
+          "frames": [
+            {
+              "id": "12cf2ee5-77e0-47d3-bb73-f31b121505ca",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "c0bedb6d-9a1f-4053-b499-81600ac140fc",
+          "frames": [
+            {
+              "id": "d7045f7f-1b06-40e9-bcc1-7f9ae462291d",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "763088c1-4e69-48c4-9d17-475fbfd53878",
+          "frames": [
+            {
+              "id": "fb2f492a-067c-44c6-a69b-01086e25c407",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "ba28bfc0-3e8e-4ee4-88e3-5a0bd8fe5efd",
+          "frames": [
+            {
+              "id": "ef1e35b0-2377-4996-b419-ead35177deb5",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "7d10cf9e-ca95-4a3c-a6c0-03321b8870f4",
+          "frames": [
+            {
+              "id": "494e13dd-baa2-4e2d-a70b-ddc6e50cadb0",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "kanto-bill.png",
+  "width": 16,
+  "height": 96,
+  "checksum": "6292b000ea4e7c8dc70091592e3da32fa9606544"
+}

@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "78bdbfdc-2439-49b7-895a-1770ae748961",
+  "name": "STICKDEATHSTAB",
+  "symbol": "sprite_stickdeathstab",
+  "states": [
+    {
+      "id": "82280166-9e79-4d71-8def-942f83be56d1",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "193b63cd-1d09-47a2-8a15-3a5e5e94de00",
+          "frames": [
+            {
+              "id": "48d35e1c-761e-45d7-82f7-5f776a4f23b7",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "b955cd19-979b-4f4c-9e17-dccc39144768",
+          "frames": [
+            {
+              "id": "094958c1-bf57-47df-b17e-9a4d05e3fc3f",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "10bc6313-5eb7-48fa-a67a-649e93ce6241",
+          "frames": [
+            {
+              "id": "bcfa5411-f69f-4dbe-8ce4-27268c6d843b",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "0b8880b5-0cc3-4932-b901-9b5c5448c53f",
+          "frames": [
+            {
+              "id": "9e0931b7-fd6b-4b0b-9df1-9c96c85b5b5e",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "2172ec8a-b108-4796-b2e3-882d996f5eb2",
+          "frames": [
+            {
+              "id": "99a423fc-ed35-491b-882f-24c13a6912f9",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "26cee29c-11d0-4c50-aa03-1f1764412c6c",
+          "frames": [
+            {
+              "id": "57c92e37-8fb3-4662-9530-693851e8c7ac",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "543b3d46-f956-489b-b71c-1786650654d5",
+          "frames": [
+            {
+              "id": "84997123-e5c1-4dc5-9e2f-5da139f62d30",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "5096fdeb-a10f-4c60-99b1-02658ddec385",
+          "frames": [
+            {
+              "id": "8d52e7d6-7a59-4194-9e30-d1cd3c3d2b38",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "STICKDEATHSTAB.png",
+  "width": 96,
+  "height": 32,
+  "checksum": "8e2ab3396380eb02c9b5d5b5db53c1745d0b206f"
+}

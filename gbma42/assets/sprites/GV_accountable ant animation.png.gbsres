@@ -1,0 +1,100 @@
+{
+  "_resourceType": "sprite",
+  "id": "3cf368e1-216c-412e-a92b-90755a76ca88",
+  "name": "GV_accountable ant animation",
+  "symbol": "sprite_gv_accountable_ant_a",
+  "states": [
+    {
+      "id": "533fab8d-3e7e-4548-867b-007d5ff166b4",
+      "name": "",
+      "animationType": "multi_movement",
+      "flipLeft": true,
+      "animations": [
+        {
+          "id": "e81093ec-f734-49b3-85eb-eccb864c5fe5",
+          "frames": [
+            {
+              "id": "d4cc819f-1697-4752-a247-b16f97848a0f",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "feb734f2-7744-426c-8162-97bb604b24f8",
+          "frames": [
+            {
+              "id": "f57fcf36-02ed-49d7-9df8-cea2bcaa7317",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "2cdc2d5a-d6a2-4f3f-8755-9300c43a6c70",
+          "frames": [
+            {
+              "id": "b3e90cc5-58a2-4594-a17a-5e110b50db29",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "dfe44ca6-d76c-414f-9fc9-3e3a15f880f3",
+          "frames": [
+            {
+              "id": "1a36e67c-db69-4bc7-8aa4-fb3f3f5ac13f",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "330c4295-7342-402e-86a4-99a01775244f",
+          "frames": [
+            {
+              "id": "0290f8f2-001c-46fb-a4f3-74705d540c11",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "578819fb-0c32-4952-9a30-4b358e5a8478",
+          "frames": [
+            {
+              "id": "e68eba53-757d-4b12-9065-48780555100a",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "ed42679c-0666-4b6f-b439-761663891e13",
+          "frames": [
+            {
+              "id": "052c9a01-effa-4c18-b8a1-ed9cf3378144",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "86fb1bd9-8156-4048-9e17-9ae4236f4ff5",
+          "frames": [
+            {
+              "id": "7b17f2a5-0e47-4c01-a0d3-d6dd80334947",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 0,
+  "canvasWidth": 32,
+  "canvasHeight": 32,
+  "boundsX": 0,
+  "boundsY": 0,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "GV_accountable ant animation.png",
+  "width": 96,
+  "height": 64,
+  "checksum": "23e5b99649b747090d4b29630a71cd5088029c70"
+}
